@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" font-family="IBM Plex Sans, system-ui, sans-serif">
+  <rect width="800" height="200" fill="#FFFFFF"/>
+  <g font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" fill="#6B6B6B">
+    <text x="16" y="36">1  COPY</text>
+    <text x="216" y="36">2  MEASURE</text>
+    <text x="416" y="36">3  EDIT</text>
+    <text x="616" y="36">4  PUBLISH</text>
+  </g>
+  <g fill="#F5F5F3" stroke="#E2E2E0">
+    <rect x="16" y="56" width="168" height="112" rx="2"/>
+    <rect x="216" y="56" width="168" height="112" rx="2"/>
+    <rect x="416" y="56" width="168" height="112" rx="2"/>
+    <rect x="616" y="56" width="168" height="112" rx="2"/>
+  </g>
+  <g font-size="16" font-weight="600" fill="#111111">
+    <text x="30" y="90">Your builder site</text>
+    <text x="230" y="90">DESIGN.md</text>
+    <text x="430" y="90">Coding agent</text>
+    <text x="630" y="90">Static host</text>
+  </g>
+  <g font-size="14" fill="#6B6B6B">
+    <text x="30" y="116">Copied as HTML,</text>
+    <text x="30" y="136">CSS, images, fonts</text>
+    <text x="230" y="116">Colors, type and</text>
+    <text x="230" y="136">spacing, as rules</text>
+    <text x="430" y="116">Changes pages,</text>
+    <text x="430" y="136">then runs the check</text>
+    <text x="630" y="116">Your domain, with</text>
+    <text x="630" y="136">forms reconnected</text>
+  </g>
+  <g stroke="#111111" stroke-width="1.5" fill="none">
+    <path d="M184 112 H208"/><path d="M200 106 L208 112 L200 118"/>
+    <path d="M384 112 H408"/><path d="M400 106 L408 112 L400 118"/>
+    <path d="M584 112 H608"/><path d="M600 106 L608 112 L600 118"/>
+  </g>
+</svg>
