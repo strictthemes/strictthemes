@@ -1,6 +1,6 @@
 ---
 title: "Cold emails or Outlook sends going to spam? A diagnostic checklist and the tools that help"
-description: Why cold emails and Outlook sends land in spam, checked in order (authentication, blacklists, content, volume, Microsoft filtering), then the tools for each problem with prices in 2026.
+description: Why cold emails and Outlook sends land in spam, checked in order (authentication, blacklists, content, volume, Microsoft filtering), then the tools for each problem with prices in 2027.
 kind: Roundup
 date: 2026-11-24
 checked: 2026-11-24
@@ -155,7 +155,7 @@ Warmup tools connect your mailbox to a network of other mailboxes, which exchang
 
 [MailReach](https://www.mailreach.co/) prices its All-In-One plan per mailbox: €25 a mailbox a month as shown to us, with 20% off on yearly billing. Each mailbox gets automated warmup of up to 100 emails a day, 20 spam test credits, a reputation dashboard and health checks for blacklists, SPF, DKIM and DMARC. Extra test credits are sold separately, and agencies can ask for custom pricing.
 
-What it does not do: it will not repair a failing DKIM record or get you off a blacklist, and the per-mailbox price adds up if you run many mailboxes. For more warmup tools, see [email warm-up tools in 2026](/guides/email-warm-up-tools/).
+What it does not do: it will not repair a failing DKIM record or get you off a blacklist, and the per-mailbox price adds up if you run many mailboxes. For more warmup tools, see [email warm-up tools in 2027](/guides/email-warm-up-tools/).
 
 **Good for:** new domains and mailboxes that need sending history before cold outreach.
 

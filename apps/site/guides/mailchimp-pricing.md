@@ -1,6 +1,6 @@
 ---
-title: "Mailchimp pricing in 2026: Free, Essentials, Standard and Premium by contacts"
-description: What Mailchimp costs in 2026. The free plan's 250 contacts and 500 sends, Essentials, Standard and Premium prices by list size, send limits, overages, and the 15% offers.
+title: "Mailchimp pricing in 2027: Free, Essentials, Standard and Premium by contacts"
+description: What Mailchimp costs in 2027. The free plan's 250 contacts and 500 sends, Essentials, Standard and Premium prices by list size, send limits, overages, and the 15% offers.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -22,7 +22,7 @@ This guide is for anyone who sends newsletters or marketing email with Mailchimp
 - **Each plan's monthly email limit is a multiple of your contacts:** 10 times on Essentials, 12 on Standard, 15 on Premium.
 - **Paid plans bill overages automatically** if you go over your contacts or sends.
 
-## Mailchimp plans in 2026
+## Mailchimp plans in 2027
 
 | | Free | Essentials | Standard | Premium |
 | --- | --- | --- | --- | --- |
@@ -68,9 +68,9 @@ Since the price follows your contact band, check how many contacts your audience
 
 ## Is Mailchimp expensive?
 
-For a newsletter of a few thousand people, it is in the middle. At 5,000 contacts, Mailchimp Essentials is $75 a month. Brevo prices mainly by the emails you send, and each email volume comes with a contact allowance, so compare both numbers for your list. See [Brevo pricing in 2026](/guides/brevo-pricing/).
+For a newsletter of a few thousand people, it is in the middle. At 5,000 contacts, Mailchimp Essentials is $75 a month. Brevo prices mainly by the emails you send, and each email volume comes with a contact allowance, so compare both numbers for your list. See [Brevo pricing in 2027](/guides/brevo-pricing/).
 
-Mailchimp's case is its tools: automation, templates, AI help and 300+ integrations. If you only send transactional email from an app, an email API costs far less; see [Resend pricing in 2026](/guides/resend-pricing/) and [Amazon SES pricing in 2026](/guides/amazon-ses-pricing/).
+Mailchimp's case is its tools: automation, templates, AI help and 300+ integrations. If you only send transactional email from an app, an email API costs far less; see [Resend pricing in 2027](/guides/resend-pricing/) and [Amazon SES pricing in 2027](/guides/amazon-ses-pricing/).
 
 ## Before you send: check where your email lands
 

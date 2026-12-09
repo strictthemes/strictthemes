@@ -1,5 +1,5 @@
 ---
-title: "Uptime.com alternatives in 2026: what the add-ons really cost"
+title: "Uptime.com alternatives in 2027: what the add-ons really cost"
 description: Uptime.com now sells monitoring, status pages, real user monitoring and extra probe locations as separate modules. Four alternatives that bundle more into one price, with what each costs.
 kind: Roundup
 date: 2026-11-25
@@ -21,7 +21,7 @@ This guide is for Uptime.com customers, and people comparing it, who want to kno
 - **Best free plan for many monitors: UptimeRobot.** 50 monitors free at a 5-minute interval.
 - **Best for on-call and transaction checks: Better Stack.** Monitoring, on-call and status pages in one place, with browser-based transaction checks.
 
-## What Uptime.com costs in 2026
+## What Uptime.com costs in 2027
 
 Uptime.com's calculator prices each module by tier. These are the first tiers, from the pricing data on its page:
 
@@ -136,7 +136,7 @@ Solo includes 5 check regions, 30 SMS or call alerts, 10,000 real user monitorin
 
 ## FAQ
 
-### How much does Uptime.com cost in 2026?
+### How much does Uptime.com cost in 2027?
 
 Website monitoring starts at $9 a month, or $84 a year, for 10 Basic Checks, 1 Advanced Check and 25 SMS alerts. Status pages start at $13 a month and real user monitoring at $7 a month. Extra probe locations start at $38 a month.
 

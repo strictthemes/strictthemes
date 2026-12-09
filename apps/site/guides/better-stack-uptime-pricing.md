@@ -1,5 +1,5 @@
 ---
-title: "Better Uptime pricing in 2026: what Better Stack's uptime monitoring costs"
+title: "Better Uptime pricing in 2027: what Better Stack's uptime monitoring costs"
 description: Better Uptime is now Better Stack. What its uptime monitoring costs per responder, per monitor and per status page, monthly and yearly, with a worked example and cheaper options.
 kind: Pricing
 date: 2026-11-25

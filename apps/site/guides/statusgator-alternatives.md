@@ -1,5 +1,5 @@
 ---
-title: "StatusGator and IsDown alternatives in 2026: tools that watch the services you depend on"
+title: "StatusGator and IsDown alternatives in 2027: tools that watch the services you depend on"
 description: Five ways to know when Stripe, AWS or GitHub has an incident before your team starts debugging. Prices, catalogue sizes and limits for StatusGator, IsDown, Pulsetic, StatusPal and Atlassian Statuspage.
 kind: Roundup
 date: 2026-11-25

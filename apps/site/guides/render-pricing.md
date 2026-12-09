@@ -1,6 +1,6 @@
 ---
-title: "Render pricing in 2026: the free tier, workspace plans and compute"
-description: What Render costs in 2026. The free tier's sleep, hours and database limits, the Hobby, Pro and Scale workspace plans, compute prices, bandwidth and build minutes.
+title: "Render pricing in 2027: the free tier, workspace plans and compute"
+description: What Render costs in 2027. The free tier's sleep, hours and database limits, the Hobby, Pro and Scale workspace plans, compute prices, bandwidth and build minutes.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -107,7 +107,7 @@ What it does not do: it runs no server code, so an API stays on Render. There is
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/render-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** developers who want to pay nothing for static traffic and are at home in Cloudflare's dashboard. See [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** developers who want to pay nothing for static traffic and are at home in Cloudflare's dashboard. See [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 
@@ -117,7 +117,7 @@ What it does not do: it runs no server code, so an API stays on Render. There is
 
 **Good for:** documentation and open source projects that already live on GitHub.
 
-For other app hosts, see the [Render alternatives](https://bootstrap.build/articles/render-alternatives/) and [Heroku alternatives](https://bootstrap.build/articles/heroku-alternatives/) on bootstrap.build. To compare with paying per machine, see [Fly.io pricing in 2026](/guides/fly-io-pricing/), and for the other app platforms, [Heroku pricing](/guides/heroku-pricing/) and [Railway pricing](/guides/railway-pricing/).
+For other app hosts, see the [Render alternatives](https://bootstrap.build/articles/render-alternatives/) and [Heroku alternatives](https://bootstrap.build/articles/heroku-alternatives/) on bootstrap.build. To compare with paying per machine, see [Fly.io pricing in 2027](/guides/fly-io-pricing/), and for the other app platforms, [Heroku pricing](/guides/heroku-pricing/) and [Railway pricing](/guides/railway-pricing/).
 
 ## Which Render plan should you choose?
 

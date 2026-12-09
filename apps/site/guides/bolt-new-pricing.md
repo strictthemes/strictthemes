@@ -1,6 +1,6 @@
 ---
-title: "Bolt.new pricing in 2026: Free, Pro, Teams and how tokens work"
-description: What Bolt.new costs in 2026. The free plan's daily and monthly token limits, Pro at $25 a month with 10 million tokens, Teams per member, token rollover, hosting limits and yearly prices.
+title: "Bolt.new pricing in 2027: Free, Pro, Teams and how tokens work"
+description: What Bolt.new costs in 2027. The free plan's daily and monthly token limits, Pro at $25 a month with 10 million tokens, Teams per member, token rollover, hosting limits and yearly prices.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -21,7 +21,7 @@ This guide is for anyone building with Bolt.new, from a first prototype to a sit
 - **Teams is $30 per member a month,** or $27 billed yearly. Tokens are not shared between members.
 - **Unused paid tokens roll over** and stay in your balance for up to two months.
 
-## Bolt.new plans in 2026
+## Bolt.new plans in 2027
 
 | | Free | Pro | Teams | Enterprise |
 | --- | --- | --- | --- | --- |
@@ -83,7 +83,7 @@ What it does not do: it runs no server code, so a Bolt app that needs its databa
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/bolt-new-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** free static hosting with no request limit, if you are at home in Cloudflare's dashboard. See [Cloudflare Pages and Workers pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** free static hosting with no request limit, if you are at home in Cloudflare's dashboard. See [Cloudflare Pages and Workers pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 
@@ -93,7 +93,7 @@ What it does not do: it runs no server code, so a Bolt app that needs its databa
 
 **Good for:** open source projects and personal sites already on GitHub.
 
-For more on where AI-generated sites can live, see [hosting an AI-generated website](https://bootstrap.build/articles/host-ai-generated-website/) on bootstrap.build, and for other AI builders, [Bolt.new alternatives in 2026](/guides/bolt-alternatives/) and [v0 alternatives in 2026](/guides/v0-alternatives/). Before you publish, [check the live page against your design](/guides/publish-and-check-live-page/).
+For more on where AI-generated sites can live, see [hosting an AI-generated website](https://bootstrap.build/articles/host-ai-generated-website/) on bootstrap.build, and for other AI builders, [Bolt.new alternatives in 2027](/guides/bolt-alternatives/) and [v0 alternatives in 2027](/guides/v0-alternatives/). Before you publish, [check the live page against your design](/guides/publish-and-check-live-page/).
 
 ## Which Bolt.new plan should you choose?
 

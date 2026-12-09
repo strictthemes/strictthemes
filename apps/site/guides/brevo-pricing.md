@@ -1,6 +1,6 @@
 ---
-title: "Brevo pricing in 2026: the free plan, Starter, Standard and email credits"
-description: What Brevo costs in 2026. The free plan's 300 emails a day, Starter and Standard prices by email volume, Professional, pay-as-you-go email credits, and transactional email.
+title: "Brevo pricing in 2027: the free plan, Starter, Standard and email credits"
+description: What Brevo costs in 2027. The free plan's 300 emails a day, Starter and Standard prices by email volume, Professional, pay-as-you-go email credits, and transactional email.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -22,7 +22,7 @@ This guide is for anyone who sends marketing or transactional email through Brev
 - **Pay-as-you-go credits** are $32 for 5,000 emails, with no daily limit and no expiry.
 - **Transactional email, by API and SMTP, is on every plan,** including the free one.
 
-## Brevo plans in 2026
+## Brevo plans in 2027
 
 | Plan | Monthly billing | Yearly billing, per month | Emails a month | What it adds |
 | --- | --- | --- | --- | --- |
@@ -68,7 +68,7 @@ Brevo's FAQ says every plan includes transactional email: a REST API, SMTP relay
 
 Brevo's transactional page says dedicated IPs are available for high-volume senders. On the pricing page, a dedicated IP is listed under Enterprise.
 
-For developers who only need transactional email, an email API priced for that job can cost less. At 50,000 emails a month, Resend Pro is $20 and SendGrid Essentials is $19.95, against $56 for Brevo Starter. Brevo's case is that the same account runs your newsletters, forms and automation. See [Resend pricing in 2026](/guides/resend-pricing/) and [SendGrid pricing in 2026](/guides/sendgrid-pricing/). For a contact-priced newsletter tool, see [Mailchimp pricing in 2026](/guides/mailchimp-pricing/).
+For developers who only need transactional email, an email API priced for that job can cost less. At 50,000 emails a month, Resend Pro is $20 and SendGrid Essentials is $19.95, against $56 for Brevo Starter. Brevo's case is that the same account runs your newsletters, forms and automation. See [Resend pricing in 2027](/guides/resend-pricing/) and [SendGrid pricing in 2027](/guides/sendgrid-pricing/). For a contact-priced newsletter tool, see [Mailchimp pricing in 2027](/guides/mailchimp-pricing/).
 
 ## Before you send: check where your email lands
 

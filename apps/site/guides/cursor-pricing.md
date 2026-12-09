@@ -1,6 +1,6 @@
 ---
-title: "Cursor pricing in 2026: now Grok Build, with weekly usage and third-party models"
-description: What Cursor costs in 2026, now that it is called Grok Build and sold as part of The X Subscription. Free, Plus, Premium, Super, Ultra and Teams, the weekly usage pool, and how third-party models are billed.
+title: "Cursor pricing in 2027: now Grok Build, with weekly usage and third-party models"
+description: What Cursor costs in 2027, now that it is called Grok Build and sold as part of The X Subscription. Free, Plus, Premium, Super, Ultra and Teams, the weekly usage pool, and how third-party models are billed.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-12-09
@@ -22,7 +22,7 @@ This guide is for developers who use Cursor or are choosing a coding agent. We r
 - **Usage refreshes weekly,** not monthly. When the pool runs out, you wait, pay from prepaid credit, or upgrade.
 - **Third-party models are never in the pool.** On Premium and up they are billed at API list price from the first request.
 
-## Cursor plans in 2026
+## Cursor plans in 2027
 
 | Plan | A month | A year | Usage pool | Third-party models |
 | --- | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ What it does not do: it runs no server code, so a Next.js app with server render
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/cursor-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** developers who want free static hosting and are at home with Cloudflare's command line. See [Cloudflare Pages and Workers pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** developers who want free static hosting and are at home with Cloudflare's command line. See [Cloudflare Pages and Workers pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 
@@ -115,7 +115,7 @@ What it does not do: it runs no server code, so a Next.js app with server render
 
 **Good for:** documentation and open source projects already on GitHub.
 
-However you publish, check the live page against your design. [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/) shows how. For other coding tools, see [Windsurf pricing in 2026](/guides/windsurf-pricing/) and [Bolt.new pricing in 2026](/guides/bolt-new-pricing/), or compare them in [v0 alternatives in 2026](/guides/v0-alternatives/).
+However you publish, check the live page against your design. [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/) shows how. For other coding tools, see [Windsurf pricing in 2027](/guides/windsurf-pricing/) and [Bolt.new pricing in 2027](/guides/bolt-new-pricing/), or compare them in [v0 alternatives in 2027](/guides/v0-alternatives/).
 
 ## FAQ
 

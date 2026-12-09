@@ -1,5 +1,5 @@
 ---
-title: "Litmus vs Email on Acid in 2026 (and a cheaper third option)"
+title: "Litmus vs Email on Acid in 2027 (and a cheaper third option)"
 description: Litmus is now sold inside Validity Engage on a sales quote. Email on Acid has become Mailgun Inspect, from $99 a month. What each covers, what moving to Inspect means, and when a pay-per-preview tool costs less.
 kind: Roundup
 date: 2026-11-25

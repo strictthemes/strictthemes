@@ -1,6 +1,6 @@
 ---
-title: "Email warm-up tools in 2026: what they cost, and when a placement test is enough"
-description: Six email warm-up tools compared in 2026 with their prices, plus how inbox placement testing differs, what each costs per mailbox or per test, and which one you actually need.
+title: "Email warm-up tools in 2027: what they cost, and when a placement test is enough"
+description: Six email warm-up tools compared in 2027 with their prices, plus how inbox placement testing differs, what each costs per mailbox or per test, and which one you actually need.
 kind: Roundup
 date: 2026-11-20
 checked: 2026-11-20
@@ -127,7 +127,7 @@ What it does not do: pricing is spread across several products, so it is harder 
 
 The Free plan is $0 and includes 21 tests a month, with 3 inbox placements. The Custom plan is a monthly plan you size by test type: the page priced a default mix of 25 tests at $6.40 a month, with $0.50 for an inbox placement and $0.18 for a spam test. It never charges per inbox or per seat. DMARC monitoring is free for the first domain, then $6 for each extra domain. The pricing page runs a Black Friday offer of 35% off new subscriptions until 1 December; see [Black Friday 2026 deals](/guides/black-friday-2026-deals/).
 
-What it does not do: it does not warm up mailboxes, send conversations or repair a reputation. It tells you where you land, so you can decide whether a warm-up tool is needed. For how it works with a sender, see [Resend pricing in 2026](/guides/resend-pricing/).
+What it does not do: it does not warm up mailboxes, send conversations or repair a reputation. It tells you where you land, so you can decide whether a warm-up tool is needed. For how it works with a sender, see [Resend pricing in 2027](/guides/resend-pricing/).
 
 **Good for:** newsletter and product senders who want to check placement before and after a change, without a per-mailbox bill.
 

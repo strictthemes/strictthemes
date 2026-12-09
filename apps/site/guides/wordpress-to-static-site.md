@@ -1,6 +1,6 @@
 ---
-title: "How to turn a WordPress site into a static site in 2026: plugins, costs and hosting"
-description: How to turn a WordPress site into static HTML in 2026. Simply Static and Staatic compared with their prices, what stops working once the site is static, and where to host the files.
+title: "How to turn a WordPress site into a static site in 2027: plugins, costs and hosting"
+description: How to turn a WordPress site into static HTML in 2027. Simply Static and Staatic compared with their prices, what stops working once the site is static, and where to host the files.
 kind: Roundup
 date: 2026-11-20
 checked: 2026-11-20
@@ -109,7 +109,7 @@ What it does not do: it runs no PHP, so nothing dynamic from WordPress will work
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/wordpress-to-static-site/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** developers who want free hosting and are at home in Cloudflare's dashboard. See [Cloudflare Pages and Workers pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** developers who want free hosting and are at home in Cloudflare's dashboard. See [Cloudflare Pages and Workers pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 

@@ -1,6 +1,6 @@
 ---
-title: "Bolt.new alternatives in 2026: six tools compared on price, limits and hosting"
-description: Six alternatives to Bolt.new in 2026 with prices, free plans, limits and hosting. Lovable, Base44, v0, Cursor, Devin Desktop and Siter.io, and where to host what you build.
+title: "Bolt.new alternatives in 2027: six tools compared on price, limits and hosting"
+description: Six alternatives to Bolt.new in 2027 with prices, free plans, limits and hosting. Lovable, Base44, v0, Cursor, Devin Desktop and Siter.io, and where to host what you build.
 kind: Roundup
 date: 2026-11-20
 checked: 2026-11-20
@@ -32,7 +32,7 @@ This guide covers six alternatives: three browser builders like Bolt (Lovable, B
 | Custom domain | No | Yes | Yes |
 | Bolt branding | Yes | No | No |
 
-Unused paid tokens roll over for up to two months. Free tokens do not. For the full breakdown, see [Bolt.new pricing in 2026](/guides/bolt-new-pricing/).
+Unused paid tokens roll over for up to two months. Free tokens do not. For the full breakdown, see [Bolt.new pricing in 2027](/guides/bolt-new-pricing/).
 
 ## Bolt.new alternatives at a glance
 
@@ -79,7 +79,7 @@ What it does not do: the cards list GitHub integration only from Builder up, tho
 
 Free is $0 with $5 of one-time credits for new users and 7 messages a day. Plus is $30 per user a month with $30 of monthly credits per user and $2 of free daily credits on login. Business is $100 per user a month. Models are billed by tokens, from $0.10 per million input tokens on v0 Mini to $8 on v0 Max Fast.
 
-What it does not do: the free daily message limit is small, and the app deploys to Vercel, whose free Hobby plan is for personal, non-commercial use. See [Vercel pricing in 2026](/guides/vercel-pricing/) and [v0 alternatives in 2026](/guides/v0-alternatives/).
+What it does not do: the free daily message limit is small, and the app deploys to Vercel, whose free Hobby plan is for personal, non-commercial use. See [Vercel pricing in 2027](/guides/vercel-pricing/) and [v0 alternatives in 2027](/guides/v0-alternatives/).
 
 **Good for:** developers who want React code on a host they know.
 
@@ -93,7 +93,7 @@ These work on code on your computer. You own the project and host it anywhere, b
 
 ![Cursor's pricing page, with Free at $0, Plus at $8, Premium at $30 and Super at $100 a month.](/guides/bolt-alternatives/cursor.jpg "Cursor's pricing page, 19 November 2026")
 
-What it does not do: it does not host anything, and you need to know enough to run and deploy a project. Usage resets weekly. See [Cursor pricing in 2026](/guides/cursor-pricing/).
+What it does not do: it does not host anything, and you need to know enough to run and deploy a project. Usage resets weekly. See [Cursor pricing in 2027](/guides/cursor-pricing/).
 
 **Good for:** developers who want Bolt's speed on a codebase they control.
 
@@ -103,7 +103,7 @@ What it does not do: it does not host anything, and you need to know enough to r
 
 ![Devin's pricing page for individuals, with Free at $0, Pro at $20 and Max at $200 a month.](/guides/bolt-alternatives/devin.jpg "Devin pricing for individuals, 19 November 2026")
 
-What it does not do: it does not host, and the page does not say how large each plan's usage allowance is. See [Windsurf pricing in 2026](/guides/windsurf-pricing/).
+What it does not do: it does not host, and the page does not say how large each plan's usage allowance is. See [Windsurf pricing in 2027](/guides/windsurf-pricing/).
 
 **Good for:** developers who want frontier models included in one plan.
 

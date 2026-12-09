@@ -1,6 +1,6 @@
 ---
-title: "Windsurf pricing in 2026: now Devin Desktop, with Free, Pro, Max and Teams"
-description: What Windsurf costs in 2026, now that it is called Devin Desktop. The Free, Pro, Max and Teams plans, how the daily and weekly usage allowance works, and what extra usage costs.
+title: "Windsurf pricing in 2027: now Devin Desktop, with Free, Pro, Max and Teams"
+description: What Windsurf costs in 2027, now that it is called Devin Desktop. The Free, Pro, Max and Teams plans, how the daily and weekly usage allowance works, and what extra usage costs.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -22,7 +22,7 @@ This guide is for developers who use Windsurf or are choosing a coding agent. We
 - **Teams is a flat $80 a month** for up to 100 members, with shared on-demand credits and SSO.
 - **Usage refreshes daily and weekly.** Past it, you buy extra usage at API pricing.
 
-## Windsurf (Devin Desktop) plans in 2026
+## Windsurf (Devin Desktop) plans in 2027
 
 | | Free | Pro | Max | Teams | Enterprise |
 | --- | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ The page does not publish the allowance in tokens or messages, so you cannot wor
 
 ## Is Windsurf cheaper than Cursor?
 
-At the entry paid tier, Windsurf Pro is $20 a month and Cursor Premium is $30, though Cursor also has an $8 Plus plan with its own models only. The bigger difference is third-party models. Windsurf Pro includes frontier models from the major labs in its quota. Cursor's plans do not: on Premium and up, third-party models are billed at API list price from the first request. See [Cursor pricing in 2026](/guides/cursor-pricing/).
+At the entry paid tier, Windsurf Pro is $20 a month and Cursor Premium is $30, though Cursor also has an $8 Plus plan with its own models only. The bigger difference is third-party models. Windsurf Pro includes frontier models from the major labs in its quota. Cursor's plans do not: on Premium and up, third-party models are billed at API list price from the first request. See [Cursor pricing in 2027](/guides/cursor-pricing/).
 
 For teams, the two are not like for like. Windsurf Teams is a flat $80 platform fee with usage as shared on-demand credits. Cursor Teams is $30 or more per seat, and each seat comes with its own weekly usage pool. Compare what your team would actually use, not the headline price.
 
@@ -78,7 +78,7 @@ What it does not do: it runs no server code, so an app with server rendering or 
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/windsurf-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** developers who want free static hosting and are at home with Cloudflare's command line. See [Cloudflare Pages and Workers pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** developers who want free static hosting and are at home with Cloudflare's command line. See [Cloudflare Pages and Workers pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 
@@ -88,7 +88,7 @@ What it does not do: it runs no server code, so an app with server rendering or 
 
 **Good for:** documentation and open source projects already on GitHub.
 
-However you publish, check the live page against your design. [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/) shows how. For other ways to build with AI, see [v0 alternatives in 2026](/guides/v0-alternatives/).
+However you publish, check the live page against your design. [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/) shows how. For other ways to build with AI, see [v0 alternatives in 2027](/guides/v0-alternatives/).
 
 ## Which Windsurf plan should you choose?
 

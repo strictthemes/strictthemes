@@ -1,6 +1,6 @@
 ---
-title: "Resend pricing in 2026: free tier, Pro, Scale and overages"
-description: What Resend costs in 2026 for transactional and marketing email, what the free plan's 100-a-day limit means, how overages work, and what to check before your first send.
+title: "Resend pricing in 2027: free tier, Pro, Scale and overages"
+description: What Resend costs in 2027 for transactional and marketing email, what the free plan's 100-a-day limit means, how overages work, and what to check before your first send.
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-18
@@ -22,7 +22,7 @@ This guide is for developers who send email from an app, including apps built wi
 - **Marketing email is a separate plan,** priced by contacts: free for 1,000, then $40 a month for 5,000.
 - **Resend bills monthly only.** Its FAQ says there are no annual plans.
 
-## Resend transactional pricing in 2026
+## Resend transactional pricing in 2027
 
 Transactional email is anything you send through Resend's `/emails` API: sign-up links, password resets, receipts.
 
@@ -92,19 +92,19 @@ The first two are about the quality of what you send, not how much. Resend's doc
 
 Resend's dashboard shows whether an email was delivered, bounced or marked as spam. Delivered means the receiving server accepted it. It does not tell you whether Gmail put it in the inbox, the promotions tab or spam. For that you need an inbox placement test.
 
-[Unspam](https://unspam.email/) runs that test. You send your real email from Resend to a seed list of inboxes at Gmail, Outlook, Yahoo and others, and it reports where each copy landed. It also scores the message against spam signals, including your domain's SPF, DKIM and DMARC records, and renders it in 60+ email clients and devices. For how a test differs from a warm-up tool, see [email warm-up tools in 2026](/guides/email-warm-up-tools/).
+[Unspam](https://unspam.email/) runs that test. You send your real email from Resend to a seed list of inboxes at Gmail, Outlook, Yahoo and others, and it reports where each copy landed. It also scores the message against spam signals, including your domain's SPF, DKIM and DMARC records, and renders it in 60+ email clients and devices. For how a test differs from a warm-up tool, see [email warm-up tools in 2027](/guides/email-warm-up-tools/).
 
 ![Unspam's pricing page, headed Plans that scale with your sending, with the No account and Free plans.](/guides/resend-pricing/unspam.jpg "Unspam's pricing page, 18 November 2026")
 
 The free plan gives 21 tests a month, including 3 inbox placements and 5 spam tests. After that, the Custom plan is pay per test from a $5 monthly minimum: $0.50 an inbox placement and $0.18 a spam test. Its API and MCP server, so a test can run from CI or a coding agent, need the Custom plan.
 
-What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. For tools that catch email while you build, see [Mailtrap alternatives in 2026](/guides/mailtrap-alternatives/).
+What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. For tools that catch email while you build, see [Mailtrap alternatives in 2027](/guides/mailtrap-alternatives/).
 
 **Good for:** a check before launch, and after any change to your domain's DNS or your email's template.
 
 ## Is Resend expensive?
 
-At low volume it is one of the cheaper options. Postmark, for comparison, charges $15 a month for 10,000 emails on its Basic plan; see [Postmark pricing in 2026](/guides/postmark-pricing/). At 50,000 emails, Resend's Pro is $20 and Postmark's Basic is $55. For the other big email APIs, see [SendGrid pricing](/guides/sendgrid-pricing/), [Mailgun pricing](/guides/mailgun-pricing/) and [Amazon SES pricing](/guides/amazon-ses-pricing/).
+At low volume it is one of the cheaper options. Postmark, for comparison, charges $15 a month for 10,000 emails on its Basic plan; see [Postmark pricing in 2027](/guides/postmark-pricing/). At 50,000 emails, Resend's Pro is $20 and Postmark's Basic is $55. For the other big email APIs, see [SendGrid pricing](/guides/sendgrid-pricing/), [Mailgun pricing](/guides/mailgun-pricing/) and [Amazon SES pricing](/guides/amazon-ses-pricing/).
 
 Three things raise a Resend bill: going over the quota with overages on, needing Scale for the domains or a dedicated IP, and a marketing list that grows past 5,000 contacts.
 

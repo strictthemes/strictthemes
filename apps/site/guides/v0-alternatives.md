@@ -1,6 +1,6 @@
 ---
-title: "v0 alternatives in 2026: five other ways to build an app or site with AI"
-description: Five alternatives to Vercel's v0 in 2026, from browser app builders to coding agents and an AI website editor, with prices, free plans, limits, and where to host what you build.
+title: "v0 alternatives in 2027: five other ways to build an app or site with AI"
+description: Five alternatives to Vercel's v0 in 2027, from browser app builders to coding agents and an AI website editor, with prices, free plans, limits, and where to host what you build.
 kind: Roundup
 date: 2026-11-19
 checked: 2026-11-19
@@ -31,7 +31,7 @@ This guide covers five alternatives in three groups: app builders that run in th
 | Business | $100 per user a month | Everything in Plus, with training opt-out by default |
 | Enterprise | Custom | SAML SSO, role-based access, priority access, support SLAs |
 
-v0 bills its models by tokens, per million: v0 Mini is $0.10 in and $0.50 out, v0 Pro $2 and $10, v0 Max $4 and $20. Credits pay for that usage. v0 deploys to Vercel, and Vercel's free Hobby plan is for personal, non-commercial use only; see [Vercel pricing in 2026](/guides/vercel-pricing/).
+v0 bills its models by tokens, per million: v0 Mini is $0.10 in and $0.50 out, v0 Pro $2 and $10, v0 Max $4 and $20. Credits pay for that usage. v0 deploys to Vercel, and Vercel's free Hobby plan is for personal, non-commercial use only; see [Vercel pricing in 2027](/guides/vercel-pricing/).
 
 ## v0 alternatives at a glance
 
@@ -53,7 +53,7 @@ v0 bills its models by tokens, per million: v0 Mini is $0.10 in and $0.50 out, v
 
 The free plan gives 1 million tokens a month, at most 300,000 a day, with Bolt branding on published sites. Pro is $25 a month, or $18 billed yearly, from 10 million tokens with no daily limit, a custom domain and no branding. Unused paid tokens roll over for up to two months. Teams is $30 per member a month.
 
-What it does not do: tokens run faster on a large project, because Bolt reads your files with each prompt, and the free daily limit is easy to hit in a long session. See [Bolt.new pricing in 2026](/guides/bolt-new-pricing/).
+What it does not do: tokens run faster on a large project, because Bolt reads your files with each prompt, and the free daily limit is easy to hit in a long session. See [Bolt.new pricing in 2027](/guides/bolt-new-pricing/).
 
 **Good for:** a prototype or small app that you want online quickly, with a database, without setting up hosting.
 
@@ -79,7 +79,7 @@ These work on code on your computer, so you own the project, choose any framewor
 
 ![Cursor's pricing page, with Free at $0, Plus at $8, Premium at $30 and Super at $100 a month.](/guides/v0-alternatives/cursor.jpg "Cursor's pricing page, 19 November 2026")
 
-What it does not do: it does not host anything, and you need to know enough to run and deploy a project. Usage resets weekly. Plus cannot use third-party models, and on Premium and up they are billed at list price on top of the plan. See [Cursor pricing in 2026](/guides/cursor-pricing/).
+What it does not do: it does not host anything, and you need to know enough to run and deploy a project. Usage resets weekly. Plus cannot use third-party models, and on Premium and up they are billed at list price on top of the plan. See [Cursor pricing in 2027](/guides/cursor-pricing/).
 
 **Good for:** developers who want v0's speed on a codebase they control.
 
@@ -89,7 +89,7 @@ What it does not do: it does not host anything, and you need to know enough to r
 
 ![Devin's pricing page for individuals, with Free at $0, Pro at $20 and Max at $200 a month.](/guides/v0-alternatives/devin.jpg "Devin pricing for individuals, 19 November 2026")
 
-What it does not do: like Cursor, it does not host, and the page does not say how big each plan's usage allowance is. See [Windsurf pricing in 2026](/guides/windsurf-pricing/).
+What it does not do: like Cursor, it does not host, and the page does not say how big each plan's usage allowance is. See [Windsurf pricing in 2027](/guides/windsurf-pricing/).
 
 **Good for:** developers who want frontier models included in a $20 plan, and small teams.
 
@@ -119,7 +119,7 @@ Bolt.new, Lovable and Siter.io host for you. v0 deploys to Vercel. Cursor and De
 
 [Static.app](https://static.app/) takes a ZIP or a folder and serves it with SSL, a custom domain, forms and analytics, at a flat price from $6 a month. It has [a page on hosting sites made with v0](https://static.app/v0-hosting), and an API and MCP server so a coding agent can publish to it. It runs no server code, so a v0 app that uses Next.js server features will not work there, and it has no free plan, only a 7-day trial. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment. [Cloudflare Pages](https://pages.cloudflare.com/) is free for static files. [GitHub Pages](https://pages.github.com/) is free for public repositories.
 
-If you are comparing Bolt.new instead, see [Bolt.new alternatives in 2026](/guides/bolt-alternatives/). For more on hosting AI-generated sites, see [hosting an AI-generated website](https://bootstrap.build/articles/host-ai-generated-website/) and the [Lovable alternatives](https://bootstrap.build/articles/lovable-alternatives/) on bootstrap.build. Before you share the link, [check the live page against your design](/guides/publish-and-check-live-page/).
+If you are comparing Bolt.new instead, see [Bolt.new alternatives in 2027](/guides/bolt-alternatives/). For more on hosting AI-generated sites, see [hosting an AI-generated website](https://bootstrap.build/articles/host-ai-generated-website/) and the [Lovable alternatives](https://bootstrap.build/articles/lovable-alternatives/) on bootstrap.build. Before you share the link, [check the live page against your design](/guides/publish-and-check-live-page/).
 
 ## Which v0 alternative should you choose?
 

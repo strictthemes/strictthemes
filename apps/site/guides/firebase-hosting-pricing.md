@@ -1,6 +1,6 @@
 ---
-title: "Firebase Hosting pricing in 2026: Spark, Blaze and what happens at the limit"
-description: What Firebase Hosting costs in 2026. The no-cost Spark plan's storage and data transfer limits, Blaze's pay-as-you-go rates, why budget alerts do not cap a bill, and App Hosting's prices.
+title: "Firebase Hosting pricing in 2027: Spark, Blaze and what happens at the limit"
+description: What Firebase Hosting costs in 2027. The no-cost Spark plan's storage and data transfer limits, Blaze's pay-as-you-go rates, why budget alerts do not cap a bill, and App Hosting's prices.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -21,7 +21,7 @@ This guide is for developers who host a site or a web app on Firebase. We read e
 - **Budget alerts on Blaze do not cap anything.** Google says they only alert you.
 - **App Hosting, for Next.js and Angular apps with a server, needs Blaze.** Its outgoing bandwidth is free up to 10 GiB a month, then $0.15 to $0.20 per GiB.
 
-## Firebase Hosting pricing in 2026
+## Firebase Hosting pricing in 2027
 
 | | Spark (no cost) | Blaze (pay as you go) |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ What it does not do: it runs no server code, and has no database or sign-in like
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/firebase-hosting-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** developers who want free static hosting with no transfer limit. See [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** developers who want free static hosting with no transfer limit. See [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 
@@ -105,7 +105,7 @@ What it does not do: it runs no server code, and has no database or sign-in like
 
 **Good for:** documentation and open source projects that already live on GitHub.
 
-For more hosts, see the [Firebase Hosting alternatives](https://bootstrap.build/articles/firebase-hosting-alternatives/) and the wider [Firebase alternatives](https://bootstrap.build/articles/firebase-alternatives/) on bootstrap.build. For the other big clouds, see [AWS Amplify pricing in 2026](/guides/aws-amplify-pricing/) and [Azure Static Web Apps pricing in 2026](/guides/azure-static-web-apps-pricing/).
+For more hosts, see the [Firebase Hosting alternatives](https://bootstrap.build/articles/firebase-hosting-alternatives/) and the wider [Firebase alternatives](https://bootstrap.build/articles/firebase-alternatives/) on bootstrap.build. For the other big clouds, see [AWS Amplify pricing in 2027](/guides/aws-amplify-pricing/) and [Azure Static Web Apps pricing in 2027](/guides/azure-static-web-apps-pricing/).
 
 ## Which Firebase plan should you choose?
 
