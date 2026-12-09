@@ -106,7 +106,7 @@ Railway runs servers and databases. A site that is only HTML, CSS and images doe
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/railway-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-What it does not do: it runs no server code, so your API stays on Railway. There is no free plan, only a 7-day trial on a free subdomain. It does not build from Git. And 500 MB of storage on Starter is small for an image-heavy site. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+What it does not do: it runs no server code, so your API stays on Railway. There is no free plan, only a 7-day trial on a free subdomain. It does not build from Git. And 500 MB of storage on Starter is small for an image-heavy site.
 
 **Good for:** a marketing site or landing page with a custom domain, where Railway's Free plan would not allow one.
 

@@ -138,7 +138,7 @@ If your site is a folder of HTML, CSS and images, you are paying for a meter you
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/netlify-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-The limits are real, so weigh them. There is no free plan, only a 7-day trial on a free subdomain. It runs no server code and has no database. It does not build your site from Git: you upload the built folder, or deploy it with its API or GitHub Action. And 500 MB of storage on Starter is small for an image-heavy site. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+The limits are real, so weigh them. There is no free plan, only a 7-day trial on a free subdomain. It runs no server code and has no database. It does not build your site from Git: you upload the built folder, or deploy it with its API or GitHub Action. And 500 MB of storage on Starter is small for an image-heavy site.
 
 **Good for:** a client site or a landing page where a predictable bill matters more than a build pipeline.
 

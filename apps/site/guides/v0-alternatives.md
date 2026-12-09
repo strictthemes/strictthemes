@@ -101,7 +101,7 @@ What it does not do: like Cursor, it does not host, and the page does not say ho
 
 ![Siter.io's pricing page, with Solo at $7, Plus at $12 and Pro at $24 a month billed yearly.](/guides/v0-alternatives/siter.jpg "Siter.io's pricing page, shown with yearly billing, 19 November 2026")
 
-Solo is $7 a month billed yearly, or $8 month to month, for 1 website, 600 AI credits a month and 25 GB of traffic. Plus is $12, or $14 monthly, for 3 websites and 800 AI credits. Pro is $24, or $28 monthly, for 5 websites, 2,000 AI credits and HTML download. When we checked, its pricing page showed a Black Friday sale of 35% off.
+Solo is $7 a month billed yearly, or $8 month to month, for 1 website, 600 AI credits a month and 25 GB of traffic. Plus is $12, or $14 monthly, for 3 websites and 800 AI credits. Pro is $24, or $28 monthly, for 5 websites, 2,000 AI credits and HTML download.
 
 What it does not do: it builds websites, not apps, so there is no database or app logic like v0's. There is no free plan: every plan starts with a 7-day trial that needs a card.
 
@@ -117,7 +117,7 @@ Bolt.new, Lovable and Siter.io host for you. v0 deploys to Vercel. Cursor and De
 | Cloudflare Pages | Free plan | Yes | No bandwidth limit listed | No, direct upload works |
 | GitHub Pages | Free with public repositories | Yes | Soft limit of 100 GB a month | Yes |
 
-[Static.app](https://static.app/) takes a ZIP or a folder and serves it with SSL, a custom domain, forms and analytics, at a flat price from $6 a month. It has [a page on hosting sites made with v0](https://static.app/v0-hosting), and an API and MCP server so a coding agent can publish to it. It runs no server code, so a v0 app that uses Next.js server features will not work there, and it has no free plan, only a 7-day trial. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment. [Cloudflare Pages](https://pages.cloudflare.com/) is free for static files. [GitHub Pages](https://pages.github.com/) is free for public repositories.
+[Static.app](https://static.app/) takes a ZIP or a folder and serves it with SSL, a custom domain, forms and analytics, at a flat price from $6 a month. It has [a page on hosting sites made with v0](https://static.app/v0-hosting), and an API and MCP server so a coding agent can publish to it. It runs no server code, so a v0 app that uses Next.js server features will not work there, and it has no free plan, only a 7-day trial. [Cloudflare Pages](https://pages.cloudflare.com/) is free for static files. [GitHub Pages](https://pages.github.com/) is free for public repositories.
 
 If you are comparing Bolt.new instead, see [Bolt.new alternatives in 2027](/guides/bolt-alternatives/). For more on hosting AI-generated sites, see [hosting an AI-generated website](https://bootstrap.build/articles/host-ai-generated-website/) and the [Lovable alternatives](https://bootstrap.build/articles/lovable-alternatives/) on bootstrap.build. Before you share the link, [check the live page against your design](/guides/publish-and-check-live-page/).
 

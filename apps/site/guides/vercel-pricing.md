@@ -103,7 +103,7 @@ If your site is a folder of HTML, CSS and images that earns money, Hobby is not 
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/vercel-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-What it does not do matters as much. There is no free plan, only a 7-day trial on a free subdomain. It runs no server code, so a Next.js app with server rendering or API routes will not work there. It does not build from Git: you upload the built folder, or deploy it with its API or GitHub Action. And 500 MB of storage on Starter is small for an image-heavy site. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+What it does not do matters as much. There is no free plan, only a 7-day trial on a free subdomain. It runs no server code, so a Next.js app with server rendering or API routes will not work there. It does not build from Git: you upload the built folder, or deploy it with its API or GitHub Action. And 500 MB of storage on Starter is small for an image-heavy site.
 
 **Good for:** a client site, a landing page or a portfolio that earns money, where a fixed bill matters more than a build pipeline.
 

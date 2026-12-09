@@ -97,7 +97,7 @@ Render's static sites are free to deploy on every plan, with a CDN, custom domai
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/render-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-What it does not do: it runs no server code, so an API stays on Render. There is no free plan, only a 7-day trial on a free subdomain. It does not build from Git. And 500 MB of storage on Starter is small for an image-heavy site. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+What it does not do: it runs no server code, so an API stays on Render. There is no free plan, only a 7-day trial on a free subdomain. It does not build from Git. And 500 MB of storage on Starter is small for an image-heavy site.
 
 **Good for:** a marketing site or landing page with more traffic than Hobby's 5 GB, where a fixed bill matters more than a build pipeline.
 

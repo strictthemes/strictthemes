@@ -73,7 +73,7 @@ Bolt hosts what you build, with a request limit: 333,000 web requests on Free an
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/bolt-new-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-What it does not do: it runs no server code, so a Bolt app that needs its database or server functions will not work there. There is no free plan, only a 7-day trial on a free subdomain. It does not build from Git, so you upload the built folder. And 500 MB of storage on Starter is small for an image-heavy site. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+What it does not do: it runs no server code, so a Bolt app that needs its database or server functions will not work there. There is no free plan, only a 7-day trial on a free subdomain. It does not build from Git, so you upload the built folder. And 500 MB of storage on Starter is small for an image-heavy site.
 
 **Good for:** a landing page or portfolio built in Bolt, on your own domain, after you stop paying for Bolt.
 
