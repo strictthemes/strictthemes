@@ -3,15 +3,15 @@ title: "Cloudflare Pages and Workers pricing in 2027: what is free, and what cos
 description: Cloudflare Pages and Workers pricing in 2027. Static files are free, Workers Paid starts at $5 a month, functions bill as Workers, and the limits on builds, files and KV.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-11-19
+checked: 2026-12-09
 author: andrian
 ---
 
-Cloudflare Pages is free for static files, with no charge for bandwidth or for requests that only fetch a file. You start paying in two cases: when your site runs server code through Pages Functions, and when you need more builds or files than the free plan allows. There is also a change to know about first. Cloudflare's own Pages docs now tell you to start new projects with Workers instead.
+Cloudflare Pages is free for static files, with no charge for bandwidth or for requests that only fetch a file. You start paying in two cases: when your site runs server code through Pages Functions, and when you need more builds or files than the free plan allows. There is also a change to know about first. Cloudflare's own Pages docs now tell you to start new sites on Workers instead.
 
-This guide is for anyone who deploys to Cloudflare by hand, from Git or from a coding agent. We read every number below in Cloudflare's docs and on its pricing pages on 18 November 2026, and checked the Workers prices again on 19 November.
+This guide is for anyone who deploys to Cloudflare by hand, from Git or from a coding agent. We read every number below in Cloudflare's docs and on its pricing pages on 18 November 2026, and checked them again on 9 December.
 
-![The Cloudflare Pages documentation, with a note that asks Are you sure you want to use Pages? and says to start new projects with Workers.](/guides/cloudflare-pages-pricing/pages-docs.jpg "Cloudflare's Pages docs, 18 November 2026")
+![The Cloudflare Pages documentation, last updated 28 November 2026, saying: for new static sites and full-stack applications, start with Cloudflare Workers.](/guides/cloudflare-pages-pricing/pages-docs.jpg "Cloudflare's Pages docs, 9 December 2026")
 
 ## TL;DR
 
@@ -19,7 +19,8 @@ This guide is for anyone who deploys to Cloudflare by hand, from Git or from a c
 - **Server code is billed as Workers.** On the free plan, Pages Functions share 100,000 requests a day with your Workers. Workers Paid starts at $5 a month for the whole account, with 10 million requests and 30 million CPU milliseconds included.
 - **Builds depend on your Cloudflare plan.** Free has 500 builds a month, one at a time.
 - **The free plan has hard edges:** 20,000 files per site, 25 MiB per file, and 100 projects per account.
-- **Cloudflare now says to start new projects with Workers,** which serves static files on the same free terms.
+- **Cloudflare now says to start new sites on Workers,** which serves static files on the same free terms.
+- **Old deployments are deleted after 30 days,** except the 100 most recent and the live one. This started on 19 November 2026.
 
 ## Cloudflare Pages pricing at a glance
 
@@ -60,7 +61,7 @@ Cloudflare's Workers pricing page works through an example. A Worker that serves
 
 ## Cloudflare Workers pricing
 
-Workers is Cloudflare's platform for server code, and since Pages Functions bill as Workers, its prices are the ones that matter. There are two plans: Free, and Workers Paid at a minimum of $5 a month per account. These are from Cloudflare's Workers pricing docs, last updated 18 November 2026.
+Workers is Cloudflare's platform for server code, and since Pages Functions bill as Workers, its prices are the ones that matter. There are two plans: Free, and Workers Paid at a minimum of $5 a month per account. These are from Cloudflare's Workers pricing docs, last updated 8 December 2026.
 
 | | Workers Free | Workers Paid |
 | --- | --- | --- |
@@ -79,23 +80,23 @@ On Workers Paid, a request can use up to 30 seconds of CPU time by default, and 
 
 The $5 covers the whole account, not each Worker. For most small apps it is the whole bill: the included 10 million requests are about 330,000 a day.
 
-If you worry about a runaway bill, Workers has a spending limit. The pricing page says it blocks new invocations at a threshold you set, and that it can stop every Worker on the account when it does.
+If you worry about a runaway bill, Workers has a spending limit, added on 13 November 2026. The pricing page says it blocks new invocations at a threshold you set, and that it can stop every Worker on the account when it does. You can also set it to only send an email.
 
 ## Builds, files and the other limits
 
-These come from the Pages limits page, last updated 5 September 2026.
+These come from the Pages limits page, last updated 28 November 2026.
 
 - **Builds.** Free has 500 builds a month and runs one at a time. Cloudflare Pro has 5,000 and five at a time. Business has 20,000 and twenty at a time. Each build times out after 20 minutes.
 - **Files.** A site can have 20,000 files on the free plan and 100,000 on paid plans. On a paid plan you also have to set an environment variable to turn the higher limit on.
 - **File size.** Each file can be at most 25 MiB. For larger files, Cloudflare suggests its R2 storage.
 - **Redirects.** A `_redirects` file can hold 2,000 static and 100 dynamic redirects.
-- **Preview deployments.** Unlimited.
+- **Deployments.** There is no cap on how many you create, but since 19 November 2026 Cloudflare deletes deployments older than 30 days, unless they are among the project's 100 most recent or the current production deployment. Previews count too. A deleted deployment's preview link stops working, and you cannot roll back to it.
 
 If you build outside Cloudflare and upload the result, with its direct upload or from the command line, the build limits do not apply to you. Only the file limits do.
 
 ## Pages or Workers?
 
-Cloudflare's Pages overview, updated 25 August 2026, opens with a question: "Are you sure you want to use Pages?" It says Workers supports most Pages use cases, has more features, and is Cloudflare's main platform for applications. It ends: "Start new projects with Workers."
+Cloudflare's Pages overview, updated 28 November 2026, says: "For new static sites and full-stack applications, start with Cloudflare Workers." It lists what Workers supports, including static assets, framework guides and Git-connected builds, and links to a guide for moving a Pages project to Workers. We found no end date for Pages, and Pages still received changelog updates in November 2026.
 
 The price is the same idea. Cloudflare's Workers docs say requests for static assets on Workers are free and unlimited, and that storing them costs nothing. Server code is billed as Workers, as it is on Pages. The limits are close too: 20,000 files per version on the free plan, 100,000 on paid, and 25 MiB per file. Workers builds give 3,000 build minutes a month on the free plan, and 6,000 on paid plans, then $0.005 a minute.
 
@@ -121,7 +122,7 @@ Cloudflare is hard to beat on price for static files. What it asks in return is 
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/cloudflare-pages-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-It costs money where Cloudflare is free, so weigh what you get. There is no free plan, only a 7-day trial on a free subdomain. It runs no server code. It does not build from Git. And 500 MB on Starter is small for an image-heavy site. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+It costs money where Cloudflare is free, so weigh what you get. There is no free plan, only a 7-day trial on a free subdomain. It runs no server code. It does not build from Git. And 500 MB on Starter is small for an image-heavy site.
 
 **Good for:** someone who wants forms, analytics and a domain set up for them, and does not want to learn Cloudflare's dashboard.
 
@@ -161,7 +162,7 @@ Functions are billed as Workers. The free plan gives 100,000 requests a day, sha
 
 ### Is Cloudflare Pages being replaced by Workers?
 
-We found no end date for Pages in Cloudflare's docs. Its Pages docs, updated 25 August 2026, say Workers supports most Pages use cases, is its main platform for applications, and tell you to start new projects with Workers.
+We found no end date for Pages in Cloudflare's docs. Its Pages docs, updated 28 November 2026, tell you to start new static sites and full-stack apps with Workers, and link to a migration guide. Pages still received updates in November 2026.
 
 ### How much does Cloudflare Workers cost?
 
@@ -170,6 +171,10 @@ Workers Free is $0 for 100,000 requests a day, with 10 ms of CPU time per reques
 ### Does Cloudflare charge for bandwidth on Pages?
 
 Not for static files. The Pages page lists unlimited bandwidth on all plans, and the docs say static asset requests are free. Server code is billed by requests and CPU time, not by bandwidth.
+
+### How long does Cloudflare Pages keep deployments?
+
+Since 19 November 2026, 30 days, except the 100 most recent deployments and the current production deployment. Older preview links stop working, and you cannot roll back to a deleted deployment.
 
 ### Can I use Cloudflare Pages without Git?
 
