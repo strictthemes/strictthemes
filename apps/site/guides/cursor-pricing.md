@@ -4,6 +4,7 @@ description: What Cursor costs in 2026, now that it is sold as part of The X Sub
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Cursor's pricing has changed. It is now sold as part of The X Subscription, one subscription for Cursor, Grok and X. There are five individual plans: Free, Plus at $8 a month, Premium at $30, Super at $100 and Ultra at $200. Each paid plan includes a weekly pool of usage for Cursor's own models. Third-party models, from OpenAI, Anthropic, Google and others, are not in the pool: on Premium and up you pay their API list price from prepaid credit.

@@ -4,6 +4,7 @@ description: Cloudflare Pages and Workers pricing in 2026. Static files are free
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-19
+author: andrian
 ---
 
 Cloudflare Pages is free for static files, with no charge for bandwidth or for requests that only fetch a file. You start paying in two cases: when your site runs server code through Pages Functions, and when you need more builds or files than the free plan allows. There is also a change to know about first. Cloudflare's own Pages docs now tell you to start new projects with Workers instead.

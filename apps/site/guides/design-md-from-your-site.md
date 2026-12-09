@@ -5,6 +5,7 @@ kind: How to
 date: 2026-11-13
 checked: 2026-11-13
 tool: "@strictthemes/check 0.7.1"
+author: andrian
 ---
 
 A coding agent that has never seen your site will build its next page in its own taste: a grey it likes, a 14px it likes, corners a little rounder than yours. Telling it "match the site" does not help much, because it cannot see what the site is made of.

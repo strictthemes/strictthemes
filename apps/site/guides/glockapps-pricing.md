@@ -4,6 +4,7 @@ description: GlockApps' Essential plan has 360 spam test credits a year, or 30 a
 kind: Pricing
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 GlockApps sells email deliverability tests. Its main test, Inbox Insight, sends your email to a seed list and reports where it landed at each mailbox provider: inbox, tabs, spam or missing. Each test uses one spam test credit. The paid plans bundle credits with DMARC reports, uptime monitors and IP reputation monitors.

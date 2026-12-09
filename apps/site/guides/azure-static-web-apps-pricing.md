@@ -4,6 +4,7 @@ description: What Azure Static Web Apps costs in 2026. The Free plan's limits an
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Azure Static Web Apps has two plans. Free costs nothing, for hobby and personal projects. Standard is $9 per app a month, for production. Both include 100 GB of bandwidth a month per Azure subscription. The difference that matters most is what happens when you go over: on Standard you pay $0.20 per GB, and on Free, Microsoft says it will stop serving your site.

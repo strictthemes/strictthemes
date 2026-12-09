@@ -5,6 +5,7 @@ kind: How to
 date: 2026-11-13
 checked: 2026-11-13
 tool: "@strictthemes/check 0.7.1"
+author: andrian
 ---
 
 The slow way to build dark mode is to visit every element and add a second class: `text-gray-600 dark:text-gray-300`, a few hundred times. A coding agent does this readily, and misses some. The ones it misses are invisible until someone opens the page at night.

@@ -4,6 +4,7 @@ description: Netlify's Free, Personal and Pro plans in 2026, what the free tier 
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-18
+author: andrian
 ---
 
 Netlify charges in credits. Every plan comes with a monthly allowance, and deploys, bandwidth, requests and compute all draw from it. On the free plan, when the credits run out, every site on the account goes offline until the next month.

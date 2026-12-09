@@ -4,6 +4,7 @@ description: Black Friday 2026 deals on design tools, hosting, monitoring, UI ki
 kind: Roundup
 date: 2026-11-16
 checked: 2026-11-16
+author: andrian
 ---
 
 Black Friday is on Friday 27 November 2026, and Cyber Monday is on 30 November. Most sellers of UI kits, templates and themes run one sale across those days. A few started early.

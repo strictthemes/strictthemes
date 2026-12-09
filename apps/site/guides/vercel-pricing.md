@@ -4,6 +4,7 @@ description: What Vercel's Hobby and Pro plans cost in 2026, what Hobby's person
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-18
+author: andrian
 ---
 
 Vercel has three plans: Hobby is free, Pro is $20 a month, and Enterprise is priced on request. The price is the easy part. The parts that catch people out are a line in the terms, which limits Hobby to personal or non-commercial use, and the way Pro adds seats, usage credit and CDN tiers on top of the $20.

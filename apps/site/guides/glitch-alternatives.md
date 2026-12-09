@@ -4,6 +4,7 @@ description: Glitch ended project hosting in July 2025. Seven places to host wha
 kind: Roundup
 date: 2026-11-18
 checked: 2026-11-18
+author: andrian
 ---
 
 Glitch ended project hosting on 8 July 2025. Its announcement kept dashboards and code downloads open through the end of 2025. On 18 November 2026, glitch.com sends you to the Glitch blog, and a project address we tried, `hello-express.glitch.me`, answers with "410 Gone".

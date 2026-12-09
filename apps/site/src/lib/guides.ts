@@ -1,17 +1,24 @@
 import { marked } from "marked"
 
+import { authorFor, type Author } from "@/lib/authors"
+import { readFrontMatter } from "@/lib/front-matter"
+
 /** One guide: a Markdown file in `apps/site/guides`, with a few facts on top. */
 export interface Guide {
   slug: string
   title: string
   description: string
-  /** What sort of guide it is: "How to", "Explained", "Worked example", "Roundup" or "Pricing". */
+  /** What sort of guide it is: "How to", "Explained", "Worked example", "Roundup", "Pricing" or "Review". */
   kind: string
   /** The day it was first published, and the day its commands were last run, as YYYY-MM-DD. */
   date: string
   checked: string
   /** The tool and version its commands were run with, when it has commands. */
   tool?: string
+  /** Who wrote it, from `authors/<slug>.md`, when it says. */
+  author?: Author
+  /** How the thing it is about was used and tested, in a line, for a review. */
+  tested?: string
   /** The Markdown under the facts. */
   body: string
 }
@@ -22,15 +29,11 @@ const REQUIRED = ["title", "description", "kind", "date", "checked"] as const
 
 function parse(path: string, source: string): Guide {
   const slug = path.replace(/^.*\//, "").replace(/\.md$/, "")
-  const match = /^---\n([\s\S]*?)\n---\n/.exec(source)
-  if (!match) throw new Error(`guides/${slug}.md has no facts at its top.`)
-  const facts: Record<string, string> = {}
-  for (const line of (match[1] ?? "").split("\n")) {
-    const at = line.indexOf(":")
-    if (at === -1) continue
-    facts[line.slice(0, at).trim()] = line.slice(at + 1).trim().replace(/^"(.*)"$/, "$1")
-  }
+  const read = readFrontMatter(source)
+  if (!read) throw new Error(`guides/${slug}.md has no facts at its top.`)
+  const { facts, body } = read
   for (const key of REQUIRED) if (!facts[key]) throw new Error(`guides/${slug}.md does not say its ${key}.`)
+  if (facts.kind === "Review" && !(facts.author && facts.tested)) throw new Error(`guides/${slug}.md is a review, so it says its author and how it was tested.`)
   return {
     slug,
     title: facts.title as string,
@@ -39,7 +42,9 @@ function parse(path: string, source: string): Guide {
     date: facts.date as string,
     checked: facts.checked as string,
     ...(facts.tool ? { tool: facts.tool } : {}),
-    body: source.slice(match[0].length).trim(),
+    ...(facts.author ? { author: authorFor(facts.author, `guides/${slug}.md`) } : {}),
+    ...(facts.tested ? { tested: facts.tested } : {}),
+    body,
   }
 }
 
@@ -51,8 +56,17 @@ export const guides: Guide[] = Object.entries(sources)
 export const guideUrls = (slug: string) => ({ page: `/guides/${slug}/`, markdown: `/guides/${slug}.md` })
 
 /** The guide as a Markdown file of its own: its title and description, then its text. */
-export const guideMarkdown = (guide: Guide): string =>
-  `# ${guide.title}\n\n${guide.description}\n\nLast checked ${guide.checked}${guide.tool ? ` with ${guide.tool}` : ""}.\n\n${guide.body}\n`
+export const guideMarkdown = (guide: Guide): string => {
+  const facts = [
+    guide.author ? `By ${guide.author.name}.` : "",
+    `Last checked ${guide.checked}${guide.tool ? ` with ${guide.tool}` : ""}.`,
+    guide.tested ? `Tested: ${guide.tested}.` : "",
+  ]
+  return `# ${guide.title}\n\n${guide.description}\n\n${facts.filter(Boolean).join(" ")}\n\n${guide.body}\n`
+}
+
+/** The guides an author wrote, the newest first. */
+export const guidesBy = (slug: string): Guide[] => guides.filter((guide) => guide.author?.slug === slug)
 
 /**
  * The questions under a guide's "FAQ" heading, each with its answer as plain text:

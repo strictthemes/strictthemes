@@ -4,6 +4,7 @@ description: What a contrast ratio is, which number applies to which text, where
 kind: Explained
 date: 2026-11-13
 checked: 2026-11-13
+author: andrian
 ---
 
 A caption in pale grey looks tidy on your screen, in your room, with your eyes. On a phone in daylight, or to a reader past fifty, it is a smudge. Contrast is the one design rule with a number attached, which makes it the easiest one to hand to a coding agent and the easiest to check. This guide explains the number, shows where pages fail it, and reports what the 23 themes in this repo score.

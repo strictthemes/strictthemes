@@ -4,6 +4,7 @@ description: What Windsurf costs in 2026, now that it is called Devin Desktop. T
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Windsurf has a new name. Cognition, the company behind it, now calls it Devin Desktop, and windsurf.com sends you to devin.ai. Its FAQ says Devin Desktop "is the new name for Windsurf" and that plans and pricing stay the same. The plans are Free, Pro at $20 a month, Max at $200 a month, and Teams at a flat $80 a month.

@@ -4,6 +4,7 @@ description: Seven Mailtrap alternatives in 2026, split by job. Sandboxes that c
 kind: Roundup
 date: 2026-11-18
 checked: 2026-11-18
+author: andrian
 ---
 
 Mailtrap does two different jobs. Its Email Sandbox catches the email your app sends while you build it, so nothing reaches a real person. Its Email Sending product delivers email to real people. Most "Mailtrap alternative" searches are about one of the two, and the best replacement depends on which.

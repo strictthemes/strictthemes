@@ -4,6 +4,7 @@ description: Six email verifiers compared on how they handle catch-all (accept-a
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Some mail servers say yes to every address on their domain. Ask about `jane@example.com` or `zzz123@example.com`, and the answer is the same: accepted. These are catch-all, or accept-all, domains. They are common at companies, which makes them a problem for anyone verifying a B2B list.

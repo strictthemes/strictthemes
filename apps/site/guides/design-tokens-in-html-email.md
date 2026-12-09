@@ -5,6 +5,7 @@ kind: How to
 date: 2026-11-13
 checked: 2026-11-13
 tool: "@strictthemes/check 0.7.1"
+author: andrian
 ---
 
 Your product's pages follow its `DESIGN.md`. Then a coding agent writes the welcome email, the receipt and the password reset, and they come out in another look: `#333` text, a 14px body, a blue button nobody chose. The agent did not forget the design. It lost the route to it.

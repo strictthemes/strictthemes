@@ -4,6 +4,7 @@ description: What Amazon SES costs in 2026. The Essentials, Pro and Enterprise p
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Amazon SES is the cheapest of the big email services per email, but its pricing changed in 2026. SES now has three plans, Essentials, Pro and Enterprise. Since 21 July 2026, new accounts start on Essentials at $0.16 per 1,000 emails. The old pay-as-you-go rate of $0.10 per 1,000 still exists as "à la carte" pricing, and you can switch to it at any time.

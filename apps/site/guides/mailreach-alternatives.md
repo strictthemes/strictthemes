@@ -4,6 +4,7 @@ description: MailReach bundles email warm-up with spam test credits. Five altern
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 MailReach sells two things. Its All-In-One plan warms up a mailbox and includes spam test credits, which send your email to a seed list and show where it lands. Its Spam Tester sells those test credits on their own. Most people looking for an alternative want one of three things: cheaper warm-up, cheaper testing, or a plan that does both with more support.

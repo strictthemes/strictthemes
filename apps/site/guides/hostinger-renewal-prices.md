@@ -4,6 +4,7 @@ description: What Hostinger's web hosting costs after the first term, worked out
 kind: Pricing
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Hostinger advertises a low monthly price, but it is the price for the first term, paid up front. When the term ends, the plan renews at a higher monthly rate. That is normal for shared hosting. It still matters when you compare hosts, because the first bill and the fifth-year bill are very different.

@@ -4,6 +4,7 @@ description: What Framer lets you take with you, the plugins that copy a publish
 kind: How to
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Framer is a hosted builder. It designs, hosts and serves your site in one place. Leaving it is possible, but there is no single "export" button that hands you a finished site. This guide sets out what Framer officially lets you take, what the export plugins do, and the steps to move without breaking links or losing search traffic.

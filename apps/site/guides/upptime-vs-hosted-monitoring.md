@@ -4,6 +4,7 @@ description: Upptime turns GitHub Actions, Issues and Pages into a free uptime m
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 [Upptime](https://upptime.js.org/) is an open-source uptime monitor with no server to run. GitHub Actions checks your sites on a schedule, GitHub Issues records each outage, and GitHub Pages hosts the status page. In a public repository it costs nothing.

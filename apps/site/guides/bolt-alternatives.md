@@ -4,6 +4,7 @@ description: Six alternatives to Bolt.new in 2026 with prices, free plans, limit
 kind: Roundup
 date: 2026-11-20
 checked: 2026-11-20
+author: andrian
 ---
 
 Bolt.new builds an app from a prompt in the browser. It prices that work in tokens: the free plan gives 1 million a month, at most 300,000 a day, and Pro is $25 a month with a custom domain. Reasons to look elsewhere include the daily limit ending a session, wanting to pay by credits or a flat plan, and wanting to own the code in an editor.

@@ -4,6 +4,7 @@ description: What Carrd costs in 2026. The free plan, Pro Lite from $9 a year, P
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Carrd builds one-page websites, and it is priced by the year, not the month. The free plan publishes up to 3 sites on Carrd's own addresses, with Carrd branding. Pro Lite is $9 a year, Pro Standard is $19 a year and Pro Plus is $49 a year. Each Pro tier costs more as you add sites: Pro Standard is $19 for 10 sites and $599 for 1,000.

@@ -4,6 +4,7 @@ description: Five Oh Dear alternatives in 2026, from a free uptime and cron moni
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 [Oh Dear](https://ohdear.app/) monitors websites for developers. One plan covers uptime, SSL certificates, broken links, mixed content, Lighthouse performance, DNS, domain expiry and scheduled tasks, for every site you add. That breadth is its strength. The catch is the price: there is no free plan, and the smallest plan is €15 a month for 2 sites.

@@ -4,6 +4,7 @@ description: What Heroku costs in 2026. Eco dynos at $5 for 1,000 hours, Basic a
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Heroku has no free dynos on its pricing page. The cheapest way to run an app is the Eco plan: $5 a month for a pool of 1,000 dyno hours, shared by all your Eco apps, which sleep when idle. A Basic dyno that never sleeps is $7 a month. A small app with a database starts at about $12 a month.

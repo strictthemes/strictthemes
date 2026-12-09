@@ -115,11 +115,19 @@ tool: "@strictthemes/check 0.7.1"
 ---
 ```
 
-`kind` is "How to", "Explained" or "Worked example". `checked` is the day the
+`kind` is "How to", "Explained", "Worked example", "Roundup", "Pricing" or "Review". `checked` is the day the
 guide's commands were last run, and `tool` the version they were run with;
 leave `tool` out of a guide with no commands. Adding a file is all it takes:
 the page, the list, the sitemap, `llms.txt` and a plain `/guides/<slug>.md`
 follow from it.
+
+`author` names who wrote the guide, by the slug of a file in
+[authors/](authors) (its name, role, links and a short bio). The guide then
+shows a byline and an author box, its Article data names the author, and the
+author gets a page at `/authors/<slug>/` listing their guides. A guide of kind
+"Review" must have an `author` and a `tested` line saying how the thing was
+used and tested, for example `tested: "Sep to Dec 2026, Pro plan, 4 projects"`.
+It is shown in a box above the text. No guide carries review or rating data.
 
 Run every command before you write it down, and paste what it printed. A
 test fails when a guide names an older minor version of Strict Check than the
