@@ -41,7 +41,7 @@ What it doesn't list: a blog, a store, member logins, or any paid tier with more
 | Cloudflare Pages | Free static hosting with Git | Free plan | Free | Yes | Your files are yours |
 | GitHub Pages | Free personal and project sites | Free for public repos | Free | Yes | Your files are yours |
 | Carrd | One-page sites | 3 sites with Carrd branding | $19 a year with custom domain | Pro Standard and up | Not listed |
-| Siter | Designed multi-page sites | 3-day trial, card needed | $7 a month, billed yearly | Yes | HTML on Pro |
+| Siter | Designed multi-page sites | 7-day trial, card needed | $7 a month, billed yearly | Yes | HTML on Pro |
 | Notion Sites | Team wiki or docs | notion.site address | €9.50 per seat a month, billed yearly | Paid per domain | Notion's own exports |
 | Squarespace | Polished site or small store | 14-day trial | €12 a month, billed yearly | Yes | Not listed |
 | Webflow | Sites that need a CMS | Starter, 2 pages | $15 a month per site, billed yearly | Basic and up | Not listed |
@@ -105,7 +105,7 @@ Google Sites only lets your code into embed boxes. If you can produce a whole pa
 
 **Pricing:** Solo is $7 a month billed yearly, or $8 month to month, for 1 site, 10 pages and 3 forms. Plus is $12 a month billed yearly, or $14, for 3 sites and 50 pages. Pro is $24 a month billed yearly, or $28, for 5 sites with unlimited pages and forms, and it adds Download HTML. Extra sites cost $4, $6 or $8 a month by plan.
 
-**Limitations:** no free plan. Every plan starts with a 3-day trial that needs a card. Pages are capped on Solo and Plus. Its pricing page lists no store and no blog. HTML download is on Pro only.
+**Limitations:** no free plan. Every plan starts with a 7-day trial that needs a card. Pages are capped on Solo and Plus. Its pricing page lists no store and no blog. HTML download is on Pro only.
 
 **Good for:** a small business or designer who wants a site that doesn't look like a template, with forms, and a way to take the files later.
 

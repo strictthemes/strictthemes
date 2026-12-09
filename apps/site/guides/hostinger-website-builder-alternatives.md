@@ -44,7 +44,7 @@ The first term costs less than the renewal rate, and that first-term price chang
 
 | Tool | Free plan | Paid from | Billed | Best for |
 | --- | --- | --- | --- | --- |
-| Siter.io | 3-day trial | $7 a month ($8 monthly) | Yearly or monthly | Designers who work in Figma |
+| Siter.io | 7-day trial | $7 a month ($8 monthly) | Yearly or monthly | Designers who work in Figma |
 | Webflow | Yes, 2 static pages | $15 a month | Yearly | Complex sites with a CMS |
 | Framer | Yes, Framer domain | €10 a month | Yearly | Animated marketing sites |
 | Squarespace | 14-day trial | €12 a month | Yearly | Sites with a store |
@@ -59,7 +59,7 @@ The first term costs less than the renewal rate, and that first-term price chang
 
 **Pricing:** Solo is $7 a month billed yearly, or $8 month to month, for 1 website with 10 pages and 2 editor seats. Plus is $12 a month billed yearly ($14 monthly) for 3 websites and 50 pages each. Pro is $24 a month billed yearly ($28 monthly) for 5 websites with unlimited pages, and it adds Download HTML. Extra websites and seats cost $4, $6 or $8 a month on Solo, Plus and Pro. The price is the same every year: there is no first-term discount followed by a higher renewal.
 
-**Limitations:** no free plan. New accounts get a 3-day trial, and you add a card to start it. Pages and forms are capped on Solo and Plus. Monthly traffic is capped at 25, 50 or 100 GB, shared across your sites. Its pricing page lists no online store or blog CMS. Exporting your site as HTML needs Pro.
+**Limitations:** no free plan. New accounts get a 7-day trial, and you add a card to start it. Pages and forms are capped on Solo and Plus. Monthly traffic is capped at 25, 50 or 100 GB, shared across your sites. Its pricing page lists no online store or blog CMS. Exporting your site as HTML needs Pro.
 
 **Good for:** designers who think in frames and screen sizes, and who want to take a design from Figma to a live site without a developer.
 
@@ -133,7 +133,7 @@ For designers who work in Figma and want free placement on a canvas, Siter.io. F
 
 ### Which alternative has a free plan?
 
-Webflow, Framer and Carrd have free plans with limits. Squarespace has a 14-day trial, and Siter.io a 3-day trial.
+Webflow, Framer and Carrd have free plans with limits. Squarespace has a 14-day trial, and Siter.io a 7-day trial.
 
 ### Can I export my site from these builders?
 

@@ -43,7 +43,7 @@ Unused paid tokens roll over for up to two months. Free tokens do not. For the f
 | v0 | Browser builder, deploys to Vercel | $5 one-time credits, 7 messages a day | $30 per user a month | Vercel |
 | Cursor | Coding agent in an editor | Limited usage | $8 a month | No |
 | Devin Desktop (Windsurf) | Coding agent in an editor | Light quota | $20 a month | No |
-| Siter.io | Visual website editor with AI | No, 3-day trial with a card | $7 a month, billed yearly | Yes, own domain |
+| Siter.io | Visual website editor with AI | No, 7-day trial with a card | $7 a month, billed yearly | Yes, own domain |
 
 ## Browser app builders
 
@@ -117,7 +117,7 @@ What it does not do: it does not host, and the page does not say how large each 
 
 Solo is $7 a month billed yearly, or $8 month to month, for 1 website, 600 AI credits a month and 25 GB of traffic. Plus is $12, or $14 monthly, for 3 websites and 800 AI credits. Pro is $24, or $28 monthly, for 5 websites, 2,000 AI credits and HTML download. Its pricing page showed a Black Friday sale of 35% off.
 
-What it does not do: it builds websites, not apps, so there is no database or app logic like Bolt's. There is no free plan: every plan starts with a 3-day trial that needs a card.
+What it does not do: it builds websites, not apps, so there is no database or app logic like Bolt's. There is no free plan: every plan starts with a 7-day trial that needs a card.
 
 **Good for:** a landing page or company site that a non-developer will keep editing.
 
