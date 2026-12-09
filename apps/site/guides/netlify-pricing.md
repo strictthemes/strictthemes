@@ -3,13 +3,13 @@ title: "Netlify pricing in 2027: the free tier, credits and paused sites"
 description: Netlify's Free, Personal and Pro plans in 2027, what the free tier includes, what a credit buys, worked examples for a static site, and what happens when credits run out.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-11-18
+checked: 2026-12-09
 author: andrian
 ---
 
 Netlify charges in credits. Every plan comes with a monthly allowance, and deploys, bandwidth, requests and compute all draw from it. On the free plan, when the credits run out, every site on the account goes offline until the next month.
 
-This guide is for anyone who deploys a site to Netlify, whether by hand, from Git or from a coding agent. It covers what each plan costs, what a credit buys, and three worked examples for a plain static site. We read every number below on Netlify's pricing page and in its docs on 18 November 2026.
+This guide is for anyone who deploys a site to Netlify, whether by hand, from Git or from a coding agent. It covers what each plan costs, what a credit buys, and three worked examples for a plain static site. We read every number below on Netlify's pricing page, in its docs and in its changelog on 9 December 2026.
 
 ![Netlify's pricing page, showing the Free plan at $0 forever, Personal at $9 a month, Pro at $20 a month with unlimited members, and Enterprise with custom pricing.](/guides/netlify-pricing/netlify.jpg "Netlify's pricing page, 18 November 2026")
 
@@ -18,6 +18,7 @@ This guide is for anyone who deploys a site to Netlify, whether by hand, from Gi
 - **Free is $0, with 300 credits a month and a hard limit.** You cannot buy more credits on Free. When they run out, your sites are paused until the next billing cycle.
 - **Personal is $9 a month, with 1,000 credits.** You can top up: 500 more credits cost $5.
 - **Pro starts at $20 a month, with 3,000 credits and unlimited team members.** Higher Pro tiers go up to 20,000 credits a month.
+- **Netlify Server is billed from 7 January 2027,** at 3 credits per GB-hour. Accounts created from 16 December 2026 pay from the start. See [Netlify Server pricing](#netlify-server-pricing-from-january-2027).
 - **On a static site, bandwidth and deploys use the most credits.** 1 GB of bandwidth costs 20 credits, and each production deploy costs 15.
 - **If you only serve static files and want a fixed bill,** a host with flat pricing and no meter may suit you better. See [the end of this guide](#if-you-only-host-static-files).
 
@@ -59,6 +60,7 @@ Netlify publishes a rate for each thing it meters. These are the ones that matte
 | Bandwidth to visitors | 20 per GB |
 | Web requests | 2 per 10,000 requests |
 | Functions, preview servers, database compute | 10 per GB-hour |
+| Netlify Server, per GB-hour of reserved memory | 3 per GB-hour |
 | AI inference through Netlify's agent and gateway features | 180 per $1 of model cost |
 | Form submissions | Free |
 
@@ -89,6 +91,24 @@ Netlify's docs on paused projects are plain about it. When a team uses up its mo
 On Free, you have two ways out: upgrade to a paid plan, or wait for the next cycle. On Personal and Pro you can also buy a credit pack, or turn on auto recharge, which buys credits in small amounts as your sites need them. Auto recharge is off by default. Credits you buy this way roll over to later months. Monthly plan credits do not, except on Pro tiers of 5,000 credits or more, where unused credits carry over for one extra month.
 
 If a site matters, two settings are worth a minute: turn on auto recharge on a paid plan, and check the usage page after any launch or post that brings traffic.
+
+## Netlify Server pricing from January 2027
+
+Netlify Server runs an app's backend as a long-lived Node.js server. Netlify's changelog of 8 December 2026 says it becomes generally available on **7 January 2027**, and that usage is charged at **3 credits per GB-hour of reserved memory**:
+
+| Instance | Memory | Credits an hour it runs |
+| --- | --- | --- |
+| Small | 1 GB | 3 |
+| Medium | 2 GB | 6 |
+| Large | 4 GB | 12 |
+
+An instance stops after 5 idle minutes. Those minutes are charged, but a stopped instance uses no credits.
+
+When billing starts depends only on when your account was created. **Accounts created on or after 16 December 2026** are charged for all their Server usage. **Older accounts** start being charged on 7 January 2027, whatever their billing cycle.
+
+Server usage comes out of the plan's monthly credits first, then bought credits. Netlify says Free teams are never charged: when their credits run out, every project on the team is paused until the next billing cycle, or until the team upgrades. Free and Personal run one instance with 1 GB and requests of up to 30 minutes; Pro runs up to three instances with up to 4 GB and requests of up to 2 hours.
+
+As a rough guide from those rates: one small instance running all month, about 730 hours, would use about 2,190 credits, more than Personal's 1,000. Because instances stop when idle, most servers will use far less. Watch the Usage & billing page after you turn one on.
 
 ## What else differs between the plans
 
@@ -150,6 +170,10 @@ For a longer list, see the Netlify alternatives compared on [bootstrap.build](ht
 Whichever host you pick, check the page it serves, not only the page you built. [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/) shows how.
 
 ## FAQ
+
+### How much does Netlify Server cost?
+
+3 credits per GB-hour of reserved memory: 3 credits an hour for a small 1 GB instance, 6 for 2 GB and 12 for 4 GB. Billing starts on 7 January 2027, or from the start for accounts created on or after 16 December 2026.
 
 ### How much does Netlify cost in 2027?
 
