@@ -78,7 +78,7 @@ Very, for what it does. Pro Standard at $19 a year is less than two dollars a mo
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/carrd-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-What it does not do: it has no page builder like Carrd's, so you bring a finished site. It costs more than Carrd: $60 a year against $19 for Pro Standard. There is no free plan, only a 7-day trial. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+What it does not do: it has no page builder like Carrd's, so you bring a finished site. It costs more than Carrd: $60 a year against $19 for Pro Standard. There is no free plan, only a 7-day trial.
 
 **Good for:** a multi-page site, or one built outside Carrd, that needs forms and a domain without a server.
 

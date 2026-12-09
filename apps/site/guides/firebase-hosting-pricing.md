@@ -85,7 +85,7 @@ Firebase Hosting serves static files well, and Spark costs nothing. The question
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/firebase-hosting-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-What it does not do: it runs no server code, and has no database or sign-in like Firebase's. There is no free plan, only a 7-day trial on a free subdomain. It has no command-line deploy like `firebase deploy`, though its API and GitHub Action fill that role. And 500 MB of storage on Starter is small for an image-heavy site. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+What it does not do: it runs no server code, and has no database or sign-in like Firebase's. There is no free plan, only a 7-day trial on a free subdomain. It has no command-line deploy like `firebase deploy`, though its API and GitHub Action fill that role. And 500 MB of storage on Starter is small for an image-heavy site.
 
 **Good for:** a site that has outgrown Spark's transfer limit, where a fixed bill matters more than pay-as-you-go.
 

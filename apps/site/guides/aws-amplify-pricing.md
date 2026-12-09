@@ -84,7 +84,7 @@ For AWS's second example, 439 GB a month of static files, Amplify charges about 
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/aws-amplify-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-It has real limits. There is no free plan, only a 7-day trial on a free subdomain. It runs no server code, so server-rendered pages will not work there. It does not build from Git. And 500 MB on Starter is small for an image-heavy site. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+It has real limits. There is no free plan, only a 7-day trial on a free subdomain. It runs no server code, so server-rendered pages will not work there. It does not build from Git. And 500 MB on Starter is small for an image-heavy site.
 
 **Good for:** a static site with real traffic, where a fixed bill matters more than the rest of AWS.
 

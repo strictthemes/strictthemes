@@ -157,7 +157,7 @@ A free plan, Git-based builds and a `_redirects` file. Paid plans are billed in 
 
 ## What Framer costs, for context
 
-Framer's pricing page showed prices in euros for our location, billed yearly: Basic at €10 a month and Pro at €30 a month, plus a free plan on a Framer domain. Basic includes 30 pages and 2 CMS collections. Pro includes 150 pages, 10 collections, site redirects and a staging environment. Extra editors are €20 a month.
+Framer's pricing page lists Basic at $10 a month per site billed yearly, or $15 monthly, and Pro at $30 billed yearly, or $45 monthly, plus a free plan on a Framer domain. Basic includes 30 pages and 2 CMS collections. Pro includes 150 pages, 10 collections, site redirects and a staging environment. Extra editors are $20 a month on yearly billing, or $30 monthly.
 
 ## Which route should you choose?
 

@@ -82,7 +82,7 @@ Static Web Apps is a good fit if you already work in Azure. If you do not, its p
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/azure-static-web-apps-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-What it does not do: it runs no server code, so there is no API like Azure Functions. There is no free plan, only a 7-day trial on a free subdomain. It does not build from Git. And 500 MB of storage on Starter is small for an image-heavy site. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+What it does not do: it runs no server code, so there is no API like Azure Functions. There is no free plan, only a 7-day trial on a free subdomain. It does not build from Git. And 500 MB of storage on Starter is small for an image-heavy site.
 
 **Good for:** a client site or landing page where a fixed bill and built-in forms matter more than a cloud account.
 

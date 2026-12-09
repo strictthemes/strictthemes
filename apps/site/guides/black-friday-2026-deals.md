@@ -7,13 +7,15 @@ checked: 2026-11-16
 author: andrian
 ---
 
-Black Friday is on Friday 27 November 2026, and Cyber Monday is on 30 November. Most sellers of UI kits, templates and themes run one sale across those days. A few started early.
+**These sales have ended.** Every deal below with an end date closed by 3 December 2026, so its code no longer works. We keep this page as a record of what was offered.
+
+Black Friday was on Friday 27 November 2026, and Cyber Monday was on 30 November. Most sellers of UI kits, templates and themes run one sale across those days. A few started early.
 
 This list starts with five deals on tools for building, hosting and watching a site. After them come the UI kits and templates that people working with Tailwind, shadcn/ui and coding agents tend to buy. We checked each deal on 16 November 2026. Where we could only find a deal on a deals site, and not on the seller's own page, we say so. Prices and codes change, so open the seller's page before you pay.
 
 ## Start here: five Black Friday 2026 deals of up to 40%
 
-These five come first, and all five are live now. Designmodo gives up to 40% off yearly plans. The other four use the same code, `BLACKFRIDAY35`, for 35% off your first payment, and each has a small game on its deal page that makes it 40% if you win. On a yearly plan the discount covers the whole first year. On a monthly plan it covers the first month.
+These five came first, and all five were live on 16 November. Designmodo gives up to 40% off yearly plans. The other four use the same code, `BLACKFRIDAY35`, for 35% off your first payment, and each has a small game on its deal page that makes it 40% if you win. On a yearly plan the discount covers the whole first year. On a monthly plan it covers the first month.
 
 To use a deal, open its page from the table, copy the code, pick a plan and paste the code at checkout.
 

@@ -63,7 +63,7 @@ What it does not do: the price scales with every mailbox you warm, so ten mailbo
 
 ![Warmy's pricing page, with plans starting from $49 a month and a 7-day free trial.](/guides/email-warm-up-tools/warmy.jpg "Warmy's pricing page, 20 November 2026")
 
-Every plan lists placement test credits, a reputation tracker, Google Postmaster data, email verification and DMARC monitoring. Warmy says it has a network of more than 1 million mailboxes and more than 500,000 US seed mailboxes. Pricing is by the volume of warm-up emails you need. Its Black Friday banner announces 50% off annual plans.
+Every plan lists placement test credits, a reputation tracker, Google Postmaster data, email verification and DMARC monitoring. Warmy says it has a network of more than 1 million mailboxes and more than 500,000 US seed mailboxes. Pricing is by the volume of warm-up emails you need.
 
 What it does not do: the page does not say how many placement tests a plan includes. It tells you to confirm the monthly allowance with Warmy's team. The $49 starting price is for "plans starting from", so check your own volume on the trial.
 
@@ -125,7 +125,7 @@ What it does not do: pricing is spread across several products, so it is harder 
 
 ![Unspam's pricing page, with the free plan at $0 a month and 21 tests included.](/guides/email-warm-up-tools/unspam.jpg "Unspam's pricing page, 20 November 2026")
 
-The Free plan is $0 and includes 21 tests a month, with 3 inbox placements. The Custom plan is a monthly plan you size by test type: the page priced a default mix of 25 tests at $6.40 a month, with $0.50 for an inbox placement and $0.18 for a spam test. It never charges per inbox or per seat. DMARC monitoring is free for the first domain, then $6 for each extra domain. The pricing page runs a Black Friday offer of 35% off new subscriptions until 1 December; see [Black Friday 2026 deals](/guides/black-friday-2026-deals/).
+The Free plan is $0 and includes 21 tests a month, with 3 inbox placements. The Custom plan is a monthly plan you size by test type: the page priced a default mix of 25 tests at $6.40 a month, with $0.50 for an inbox placement and $0.18 for a spam test. It never charges per inbox or per seat. DMARC monitoring is free for the first domain, then $6 for each extra domain.
 
 What it does not do: it does not warm up mailboxes, send conversations or repair a reputation. It tells you where you land, so you can decide whether a warm-up tool is needed. For how it works with a sender, see [Resend pricing in 2027](/guides/resend-pricing/).
 

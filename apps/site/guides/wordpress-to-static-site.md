@@ -99,7 +99,7 @@ Some tutorials still name the Static HTML Output plugin. Its WordPress.org page 
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/wordpress-to-static-site/static-app.jpg "Static.app's pricing page, shown with yearly billing, 20 November 2026")
 
-What it does not do: it runs no PHP, so nothing dynamic from WordPress will work there. There is no free plan, only a 7-day trial with 1 website and 50 MB. Neither plugin deploys to it directly, so you upload the exported files each time you publish, or send them through its API. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+What it does not do: it runs no PHP, so nothing dynamic from WordPress will work there. There is no free plan, only a 7-day trial with 1 website and 50 MB. Neither plugin deploys to it directly, so you upload the exported files each time you publish, or send them through its API.
 
 **Good for:** a brochure site or blog moved off WordPress hosting, where you want forms and a custom domain on one flat bill.
 

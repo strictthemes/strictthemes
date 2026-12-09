@@ -53,7 +53,7 @@ Glitch's own announcement named several platforms. Two of them are shutting down
 
 ![Static.app's home page, headed One-click hosting solution for your static website, with an upload box.](/guides/glitch-alternatives/static-app.jpg "Static.app, 18 November 2026")
 
-**Pricing:** Starter is $6 a month, or $60 a year, for 2 sites and 500 MB. Medium is $12 a month for 7 sites and 3 GB. Large is $18 a month for 30 sites and 10 GB. Until 1 December, its [Black Friday sale](/guides/black-friday-2026-deals/) takes 35% off the first payment.
+**Pricing:** Starter is $6 a month, or $60 a year, for 2 sites and 500 MB. Medium is $12 a month for 7 sites and 3 GB. Large is $18 a month for 30 sites and 10 GB.
 
 **Limitations:** there is no free plan, only a 7-day trial on a free subdomain. It runs no server code, so an Express app will not work there, though its static front end will. And there is no community or remixing like Glitch had.
 
