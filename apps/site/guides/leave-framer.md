@@ -127,7 +127,7 @@ Plugins in the Framer Marketplace read your published site, the way a visitor's 
 
 If you want to keep editing visually, rebuild the site in another builder and paste in your exported content. Expect to rebuild each page's layout by hand.
 
-[Siter](https://siter.io/) is one option. Its Pro plan is $24 a month billed yearly, or $28 month to month, and lists a "Download HTML" feature, so you can take a static copy of the site later if you move again. Solo is $7 a month billed yearly for 1 site and 10 pages, and Plus is $12 for 3 sites and 50 pages. Every plan starts with a 3-day trial that needs a card. It has no Framer importer, and a full Framer site may need Pro for its page count.
+[Siter](https://siter.io/) is one option. Its Pro plan is $24 a month billed yearly, or $28 month to month, and lists a "Download HTML" feature, so you can take a static copy of the site later if you move again. Solo is $7 a month billed yearly for 1 site and 10 pages, and Plus is $12 for 3 sites and 50 pages. Every plan starts with a 7-day trial that needs a card. It has no Framer importer, and a full Framer site may need Pro for its page count.
 
 If you would rather not depend on one company again, [open-source Webflow and Framer alternatives](/guides/open-source-webflow-framer-alternatives/) compares visual editors you can host yourself.
 
