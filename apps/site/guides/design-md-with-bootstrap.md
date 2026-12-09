@@ -5,6 +5,7 @@ kind: How to
 date: 2026-11-13
 checked: 2026-11-13
 tool: "@strictthemes/check 0.7.1"
+author: andrian
 ---
 
 A coding agent writes Bootstrap fluently and generically. Ask for a pricing page and you get the blue of `btn-primary`, 6px corners and `mb-3` under everything. The page works, and it looks like every other Bootstrap page.

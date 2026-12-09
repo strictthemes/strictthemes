@@ -5,6 +5,7 @@ kind: How to
 date: 2026-11-13
 checked: 2026-11-13
 tool: "@strictthemes/check 0.7.1"
+author: andrian
 ---
 
 A `DESIGN.md` tells a coding agent what your design is: these colors, these sizes, these corners. It does not tell the agent what to do with a project that has none of them in its code yet, which font package to load under which name, or when to stop and ask. Left to work that out, an agent guesses, and the guesses are where a page goes off the design.

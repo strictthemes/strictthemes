@@ -4,6 +4,7 @@ description: Uptime.com now sells monitoring, status pages, real user monitoring
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Uptime.com is a mature uptime monitor with a long list of check types, 100+ probe servers and SLA reporting. Since 2025 it has been sold as separate modules. Website monitoring starts at $9 a month. Status pages, real user monitoring and extra probe locations are each priced on their own, so the bill grows as you add them.

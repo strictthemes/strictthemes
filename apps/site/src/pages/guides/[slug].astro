@@ -3,6 +3,7 @@
 import type { GetStaticPaths } from "astro"
 
 import Layout from "@/layouts/Base.astro"
+import { authorBio, authorUrl } from "@/lib/authors"
 import { guideFaq, guides, guideUrls, longDate, renderGuide, type Guide } from "@/lib/guides"
 import { SITE_URL } from "@/lib/themes"
 
@@ -12,7 +13,29 @@ const { guide } = Astro.props as { guide: Guide }
 const { html, contents } = renderGuide(guide)
 const urls = guideUrls(guide.slug)
 // The kinds whose tables compare things row by row, and stack on a phone.
-const compares = ["Roundup", "Pricing"].includes(guide.kind)
+const compares = ["Roundup", "Pricing", "Review"].includes(guide.kind)
+const author = guide.author
+// The guide as an article to search engines: when it was published and checked, and who
+// wrote it. No review or rating markup, even on a review.
+const articleData = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: guide.title,
+  description: guide.description,
+  url: new URL(urls.page, SITE_URL).href,
+  datePublished: guide.date,
+  dateModified: guide.checked,
+  ...(author && {
+    author: {
+      "@type": "Person",
+      name: author.name,
+      url: new URL(authorUrl(author.slug), SITE_URL).href,
+      ...(author.role ? { jobTitle: author.role } : {}),
+      ...(author.links.length ? { sameAs: author.links } : {}),
+    },
+  }),
+  publisher: { "@type": "Organization", name: "Strict", url: SITE_URL },
+}).replace(/</g, "\\u003c")
 // A guide with a FAQ section says so to search engines too, in its own words.
 const faq = guideFaq(guide)
 const faqData = faq.length
@@ -26,6 +49,7 @@ const faqData = faq.length
 ---
 
 <Layout title={`${guide.title} | Strict`} description={guide.description}>
+  <script slot="head" type="application/ld+json" is:inline set:html={articleData} />
   {faqData && <script slot="head" type="application/ld+json" is:inline set:html={faqData} />}
   <section class="border-b border-border">
     <div class="mx-auto grid max-w-page gap-8 px-4 py-16 md:grid-cols-12 md:px-8">
@@ -35,6 +59,14 @@ const faqData = faq.length
       <h1 class="text-h1 md:col-span-10 md:text-display">{guide.title}</h1>
       <p class="md:col-span-7">{guide.description}</p>
       <p class="label text-muted-foreground md:col-span-12">
+        {
+          author && (
+            <>
+              By <a href={authorUrl(author.slug)} rel="author" class="text-link underline underline-offset-4">{author.name}</a>
+              {author.role ? `, ${author.role}` : ""} ·{" "}
+            </>
+          )
+        }
         Last checked <time datetime={guide.checked}>{longDate(guide.checked)}</time>{guide.tool ? ` with ${guide.tool}` : ""}
       </p>
     </div>
@@ -58,6 +90,26 @@ const faqData = faq.length
         <a href={urls.markdown} class="label text-link underline underline-offset-4">This guide as Markdown</a>
       </p>
     </nav>
-    <article class="prose min-w-0 md:col-span-8" data-kind={guide.kind} data-tables={compares ? "compare" : undefined} set:html={html} />
+    <div class="flex min-w-0 flex-col gap-8 md:col-span-8">
+      {
+        guide.tested && (
+          <aside aria-label="How this was tested" class="flex flex-col gap-2 rounded-sm border border-border p-4">
+            <p class="label text-muted-foreground">How this was tested</p>
+            <p>{guide.tested}</p>
+          </aside>
+        )
+      }
+      <article class="prose min-w-0" data-kind={guide.kind} data-tables={compares ? "compare" : undefined} set:html={html} />
+      {
+        author && (
+          <aside aria-label="About the author" class="flex flex-col gap-2 border-t border-border pt-8">
+            <p class="label text-muted-foreground">Written by</p>
+            <a href={authorUrl(author.slug)} rel="author" class="font-heading text-h2 hover:text-link">{author.name}</a>
+            {author.role && <p class="text-muted-foreground">{author.role}</p>}
+            {author.bio && <div class="prose" set:html={authorBio(author)} />}
+          </aside>
+        )
+      }
+    </div>
   </div>
 </Layout>

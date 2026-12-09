@@ -4,6 +4,7 @@ description: What Bolt.new costs in 2026. The free plan's daily and monthly toke
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Bolt.new builds apps and websites from prompts, and it prices that work in tokens. The free plan gives 1 million tokens a month, at most 300,000 a day. Pro is $25 a month and starts at 10 million tokens, with no daily limit and a custom domain. Teams is $30 per member a month. Yearly billing brings Pro down to $18 a month.

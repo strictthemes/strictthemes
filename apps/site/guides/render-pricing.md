@@ -4,6 +4,7 @@ description: What Render costs in 2026. The free tier's sleep, hours and databas
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Render charges in two layers. A workspace plan sets the team features, bandwidth and build minutes: Hobby is $0, Pro is $25 a month and Scale is $499. Then each service pays for its own compute, from $0 on the free instance to $7 a month for the smallest paid one. Static sites are free to deploy on every plan.

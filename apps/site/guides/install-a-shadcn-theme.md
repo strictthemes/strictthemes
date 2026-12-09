@@ -5,6 +5,7 @@ kind: How to
 date: 2026-11-13
 checked: 2026-11-13
 tool: "@strictthemes/check 0.7.1"
+author: andrian
 ---
 
 A theme for shadcn/ui installs with one line, and that line edits your project. Most people run it, see the colors change, and never find out what else moved. Then a later install does something odd, and there is no way to tell which command did it.

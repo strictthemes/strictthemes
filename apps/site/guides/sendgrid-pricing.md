@@ -4,6 +4,7 @@ description: What Twilio SendGrid costs in 2026. The free trial's 60-day limit, 
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 SendGrid, now sold as Twilio SendGrid, describes its free tier as a 60-day trial with 100 emails a day. After that, the Email API starts at $19.95 a month for 50,000 emails on Essentials, and $89.95 a month for 100,000 on Pro. Marketing email is a separate product, Marketing Campaigns, from $15 a month.

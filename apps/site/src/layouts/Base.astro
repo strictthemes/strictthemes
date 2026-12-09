@@ -49,7 +49,7 @@ const current = Astro.url.pathname
 // The footer's guides, in three groups. A guide's kind decides its group, and
 // a kind not named here goes under "Explained", so no guide is left out.
 const howTo = ["How to", "Worked example"]
-const picks = ["Pricing", "Roundup"]
+const picks = ["Pricing", "Roundup", "Review"]
 const guideGroups = [
   { title: "How to", guides: guides.filter((guide) => howTo.includes(guide.kind)) },
   { title: "Explained", guides: guides.filter((guide) => !howTo.includes(guide.kind) && !picks.includes(guide.kind)) },

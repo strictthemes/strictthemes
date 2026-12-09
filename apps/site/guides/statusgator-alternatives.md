@@ -4,6 +4,7 @@ description: Five ways to know when Stripe, AWS or GitHub has an incident before
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Your app depends on services you don't run: a payment provider, an email API, a cloud host, an AI model. When one of them has an incident, your app breaks, and your team may spend an hour debugging code that was never the problem. Dependency monitoring fixes that. A tool watches the official status pages of the services you rely on and tells you when one of them opens an incident.

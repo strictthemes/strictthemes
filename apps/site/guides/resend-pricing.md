@@ -4,6 +4,7 @@ description: What Resend costs in 2026 for transactional and marketing email, wh
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-18
+author: andrian
 ---
 
 Resend is an email API for developers. Its transactional email is free for 3,000 emails a month, at most 100 a day. Pro is $20 a month for 50,000 emails, and Scale starts at $90 a month for 100,000. Marketing email is priced separately, by the number of contacts.

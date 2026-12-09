@@ -4,6 +4,7 @@ description: Gatus and Uptime Kuma are two popular self-hosted uptime monitors. 
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Gatus and Uptime Kuma are free, open-source uptime monitors that you run yourself. Both check your sites and services on a schedule, show a status page, and alert you when something fails. They suit different people. Gatus is configured in a YAML file and fits a repo or a Kubernetes cluster. Uptime Kuma is configured in a web dashboard and fits anyone who would rather click than write config.

@@ -4,6 +4,7 @@ description: Five Hostinger Website Builder alternatives for designers, with pri
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Hostinger Website Builder is a drag-and-drop editor that comes with Hostinger's web hosting plans. It is aimed at getting a business online fast: templates, an AI site generator, email and a free domain for the first year. Designers often want something else. They want to place elements freely, set each screen size by hand, start from a Figma file, or keep a CMS under control.

@@ -4,6 +4,7 @@ description: Why cold emails and Outlook sends land in spam, checked in order (a
 kind: Roundup
 date: 2026-11-24
 checked: 2026-11-24
+author: andrian
 ---
 
 If your cold emails or Outlook sends are going to spam, check four things in order before you buy a tool: authentication (SPF, DKIM and DMARC), blacklist status, content, and sending volume. Most spam-folder problems start in one of those four places, and each has a different fix.

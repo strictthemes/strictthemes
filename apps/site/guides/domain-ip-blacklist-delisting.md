@@ -4,6 +4,7 @@ description: How to find which blacklists your domain or IP is on, judge which l
 kind: How to
 date: 2026-11-24
 checked: 2026-11-24
+author: andrian
 ---
 
 If your domain or IP got blacklisted, here is how to find out where and get removed. Look up your sending IP and your domain on public blacklists. Read your bounce messages to see which listings are actually blocking mail. Fix whatever caused the listing. Only then file a removal request through each list's official page. After that, set up monitoring so you hear about the next listing before your recipients do.

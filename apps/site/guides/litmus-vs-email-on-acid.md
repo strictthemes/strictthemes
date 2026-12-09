@@ -4,6 +4,7 @@ description: Litmus is now sold inside Validity Engage on a sales quote. Email o
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Litmus and Email on Acid have been the two big names in email previews for years. Both show how your email will look in 100+ email clients and devices before you send it. Both are now sold inside larger products. Litmus is now part of Validity Engage, and its pricing page is a contact form. Email on Acid is now Mailgun Inspect, part of Mailgun, which Sinch owns, and its prices are on the page.

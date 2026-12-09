@@ -4,6 +4,7 @@ description: What Mailchimp costs in 2026. The free plan's 250 contacts and 500 
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Mailchimp prices its plans by the number of contacts you have. Up to 500 contacts, Essentials is $13 a month, Standard is $20 and Premium is $350. The price climbs with every contact band: at 5,000 contacts, Essentials is $75 and Standard is $100. A free plan covers up to 250 contacts and 500 emails a month.

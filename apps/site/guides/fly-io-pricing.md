@@ -4,6 +4,7 @@ description: What Fly.io costs in 2026. Machine prices by size, volumes, bandwid
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Fly.io has no plans to pick from. You pay for what you run: machines by the second, volumes by the GB you provision, and bandwidth by the GB that leaves Fly. The smallest machine, shared-cpu-1x with 256 MB of memory, is $2.19 a month if it runs all month. New accounts get a $1 trial credit with no card.

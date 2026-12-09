@@ -4,6 +4,7 @@ description: Six email warm-up tools compared in 2026 with their prices, plus ho
 kind: Roundup
 date: 2026-11-20
 checked: 2026-11-20
+author: andrian
 ---
 
 Email warm-up and inbox placement testing are often sold together, but they do different jobs. A warm-up tool sends and engages with email from your mailbox so it builds a sending history. A placement test sends one real message to a list of test inboxes and tells you which folder each copy landed in. One acts on your reputation. The other measures where you stand.

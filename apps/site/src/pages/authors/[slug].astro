@@ -1,0 +1,96 @@
+---
+// One author: who they are, where else to find them, and the guides they wrote.
+import type { GetStaticPaths } from "astro"
+
+import Layout from "@/layouts/Base.astro"
+import { authorBio, authors, authorUrl, type Author } from "@/lib/authors"
+import { guidesBy, guideUrls, longDate } from "@/lib/guides"
+import { SITE_URL } from "@/lib/themes"
+
+// Only authors with a guide get a page: an empty one would be of no use to anyone.
+export const getStaticPaths: GetStaticPaths = () =>
+  authors
+    .filter((author) => guidesBy(author.slug).length)
+    .map((author) => ({ params: { slug: author.slug }, props: { author } }))
+
+const { author } = Astro.props as { author: Author }
+const written = guidesBy(author.slug)
+const bio = authorBio(author)
+const personData = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  url: new URL(authorUrl(author.slug), SITE_URL).href,
+  mainEntity: {
+    "@type": "Person",
+    name: author.name,
+    ...(author.role ? { jobTitle: author.role } : {}),
+    ...(author.links.length ? { sameAs: author.links } : {}),
+  },
+}).replace(/</g, "\\u003c")
+const description = `${author.name}${author.role ? `, ${author.role}` : ""}: the guides they wrote for Strict.`
+---
+
+<Layout title={`${author.name} | Strict`} description={description}>
+  <script
+    slot="head"
+    type="application/ld+json"
+    is:inline
+    set:html={personData}
+  />
+  <section class="border-b border-border">
+    <div class="mx-auto grid max-w-page gap-8 px-4 py-16 md:grid-cols-12 md:px-8">
+      <p class="label text-muted-foreground md:col-span-12">
+        <a href="/guides/" class="hover:text-link">
+          Guides
+        </a>{" "}
+        / Author
+      </p>
+      <h1 class="text-h1 md:col-span-10 md:text-display">{author.name}</h1>
+      {author.role && <p class="md:col-span-7">{author.role}</p>}
+      {bio && <div class="prose md:col-span-7" set:html={bio} />}
+      {author.links.length > 0 && (
+        <ul class="flex flex-wrap gap-4 md:col-span-12">
+          {author.links.map((link) => (
+            <li>
+              <a
+                href={link}
+                class="label text-link underline underline-offset-4"
+                rel="me"
+                target="_blank"
+              >
+                {new URL(link).hostname.replace(/^www\./, "")}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  </section>
+
+  <div class="mx-auto flex max-w-page flex-col gap-8 px-4 py-16 md:px-8">
+    <h2 class="text-h2">Guides by {author.name}</h2>
+    <ul class="flex flex-col border-t border-border">
+      {written.map((guide) => (
+        <li class="border-b border-border">
+          <a
+            href={guideUrls(guide.slug).page}
+            class="group grid gap-2 py-8 md:grid-cols-12 md:gap-8"
+          >
+            <span class="label py-1 text-muted-foreground md:col-span-2">
+              {guide.kind}
+            </span>
+            <span class="flex flex-col gap-2 md:col-span-7">
+              <span class="font-heading text-h2 wrap-break-word group-hover:text-link">
+                {guide.title}
+              </span>
+              <span class="text-muted-foreground">{guide.description}</span>
+            </span>
+            <span class="label py-1 text-muted-foreground md:col-span-3 md:text-right">
+              <time datetime={guide.date}>{longDate(guide.date)}</time>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Layout>

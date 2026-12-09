@@ -4,6 +4,7 @@ description: Five open-source visual builders compared with Webflow and Framer. 
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Webflow and Framer are closed platforms. Your site lives on their servers, in their format, at their price. An open-source builder lets you read the code, run it yourself, and keep your site if the company changes course. The catch is that "open-source Webflow alternative" covers very different things: a finished builder you can use today, a framework you build an editor with, or a code editor for designers.

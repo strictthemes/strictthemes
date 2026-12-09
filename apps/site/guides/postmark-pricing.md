@@ -4,6 +4,7 @@ description: What Postmark costs in 2026 at each volume, from the free 100 email
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-18
+author: andrian
 ---
 
 Postmark sends transactional email: password resets, receipts, sign-in links. It has a free developer plan with 100 emails a month, and three paid plans whose price rises with the number of emails you send. At 10,000 emails a month, Basic is $15, Pro is $16.50 and Platform is $18.

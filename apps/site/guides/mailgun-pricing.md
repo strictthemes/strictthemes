@@ -4,6 +4,7 @@ description: What Mailgun costs in 2026. The free plan's 100 emails a day, Basic
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Mailgun has four plans for sending email. Free sends 100 emails a day. Basic is $15 a month for 10,000 emails. Foundation is $35 a month for 50,000, and Scale is $90 a month for 100,000. Foundation and Scale rise with the volume you choose, and both come with one month free.

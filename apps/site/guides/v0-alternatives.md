@@ -4,6 +4,7 @@ description: Five alternatives to Vercel's v0 in 2026, from browser app builders
 kind: Roundup
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 v0 is Vercel's AI builder. You describe a page or an app, it writes React and Next.js code, and it deploys to Vercel. It has a free plan with $5 of one-time credits and 7 messages a day, and Plus costs $30 per user a month. Reasons to look elsewhere include the daily message limit on Free, the tie to Vercel, and wanting either more control over the code or less.

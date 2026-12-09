@@ -1,9 +1,10 @@
 import type { APIRoute } from "astro"
-import { guides, guideUrls } from "@/lib/guides"
+import { authors, authorUrl } from "@/lib/authors"
+import { guides, guidesBy, guideUrls } from "@/lib/guides"
 import { exampleFor, kitUrls, promptUrls, SITE_URL, themes } from "@/lib/themes"
 
 // The pages a search engine should know about, each at its canonical address:
-// the home page, the catalog, the spec, the guides, every theme page and every preview of
+// the home page, the catalog, the spec, the guides and each author of one, every theme page and every preview of
 // a page prompt. Left out: the built example pages (they say "noindex"
 // themselves), the 404 page, and the files a tool fetches (.md, .css, .json).
 export const GET: APIRoute = () => {
@@ -14,6 +15,7 @@ export const GET: APIRoute = () => {
     "/kit/",
     "/guides/",
     ...guides.map((guide) => guideUrls(guide.slug).page),
+    ...authors.filter((author) => guidesBy(author.slug).length).map((author) => authorUrl(author.slug)),
     ...themes.map((theme) => kitUrls(theme.slug).page),
     ...themes.flatMap((theme) => [
       `/themes/${theme.slug}/`,

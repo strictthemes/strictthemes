@@ -4,6 +4,7 @@ description: The parts of a DESIGN.md file, with one real theme taken apart, the
 kind: Explained
 date: 2026-11-13
 checked: 2026-11-13
+author: andrian
 ---
 
 A coding agent builds a page from whatever it knows about your design. If that is nothing, it uses its own habits: a grey it likes, corners a little too round, a 14px that is not yours. If it is a paragraph in a chat message, the paragraph is gone by the next session.

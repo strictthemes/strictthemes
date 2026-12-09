@@ -4,6 +4,7 @@ description: Ten email design trends for 2027, each checked against caniemail.co
 kind: Explained
 date: 2026-11-26
 checked: 2026-11-26
+author: andrian
 ---
 
 Most lists of email design trends show pretty mockups. This one asks a duller question: will the trend survive the inbox? For each of the ten trends below we checked what mail clients support today, using [caniemail.com](https://www.caniemail.com/) and the providers' own help pages, all read on 26 November 2026.

@@ -4,6 +4,7 @@ description: How AWS Amplify Hosting is priced in 2026, what the free tier and t
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-18
+author: andrian
 ---
 
 AWS Amplify Hosting has no plans and no seats. You pay for what you use: build minutes, storage, data served to visitors and, if your app renders pages on the server, requests and compute time. The rate that matters most for most sites is data transfer, at $0.15 per GB served.

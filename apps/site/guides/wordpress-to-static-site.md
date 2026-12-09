@@ -4,6 +4,7 @@ description: How to turn a WordPress site into static HTML in 2026. Simply Stati
 kind: Roundup
 date: 2026-11-20
 checked: 2026-11-20
+author: andrian
 ---
 
 A WordPress site runs PHP and a database on every visit. A static site is a folder of finished HTML, CSS, JavaScript and images that any host can serve. To convert one into the other, you use a plugin that crawls your site and saves each page as a file. Then you upload the files to a static host.

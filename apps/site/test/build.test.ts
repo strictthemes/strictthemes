@@ -40,6 +40,11 @@ const GUIDES = readdirSync(guidesDir)
   .filter((name) => name.endsWith(".md"))
   .map((name) => name.replace(/\.md$/, ""))
 
+// The authors named by at least one guide, by their slug.
+const AUTHORS = [
+  ...new Set(GUIDES.map((slug) => /^author:\s*"?([a-z0-9-]+)"?\s*$/m.exec(readFileSync(join(guidesDir, `${slug}.md`), "utf8").split("\n---\n")[0] ?? "")?.[1]).filter((slug): slug is string => Boolean(slug))),
+]
+
 test("every page is built", () => {
   for (const page of ["index.html", "themes/index.html", "spec/index.html", "404.html"]) {
     assert.ok(existsSync(join(dist, page)), page)
@@ -173,8 +178,8 @@ test("the sitemap lists every page a search engine may show, and no other", () =
   assert.deepEqual([...listed].sort(), canonical)
   // The home page, the catalog, the spec, the agent kit, and for each theme its page, its
   // five previews and the kit in it.
-  // ... and the guides: their list and one page each.
-  assert.equal(listed.length, 4 + THEMES.length * 7 + 1 + GUIDES.length)
+  // ... and the guides: their list and one page each, and a page for each of their authors.
+  assert.equal(listed.length, 4 + THEMES.length * 7 + 1 + GUIDES.length + AUTHORS.length)
   assert.equal(listed[0], "https://strictthemes.com/")
   assert.ok(!listed.some((url) => url.includes("/404") || url.endsWith("/build/")))
 
@@ -509,4 +514,22 @@ test("a guide names the version of Strict Check that is current", () => {
     const tool = /^tool:\s*"?@strictthemes\/check (\d+\.\d+)\.\d+"?$/m.exec(readFileSync(join(guidesDir, `${slug}.md`), "utf8"))
     if (tool) assert.equal(tool[1], minor, `${slug} was last run with ${tool[1]}; Strict Check is ${version}`)
   }
+})
+
+test("a guide says who wrote it, and each author has a page listing their guides", () => {
+  for (const slug of GUIDES) {
+    const page = read(`guides/${slug}/index.html`)
+    const data = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((match) => JSON.parse(match[1] ?? "{}") as Record<string, unknown>)
+    const article = data.find((item) => item["@type"] === "Article")
+    assert.ok(article, `${slug}: no Article data`)
+    assert.equal(article.dateModified, /^checked:\s*(\S+)/m.exec(readFileSync(join(guidesDir, `${slug}.md`), "utf8"))?.[1], slug)
+    // No review or rating markup on any guide, a review included.
+    assert.doesNotMatch(page, /"@type":"(Review|AggregateRating|Rating)"/, slug)
+    const author = (article.author as { url?: string } | undefined)?.url
+    if (author) {
+      assert.ok(page.includes(`rel="author"`), slug)
+      assert.ok(read(`${author.replace("https://strictthemes.com/", "")}index.html`).includes(`href="/guides/${slug}/"`), `${slug}: not on its author's page`)
+    }
+  }
+  for (const author of AUTHORS) assert.ok(existsSync(join(dist, "authors", author, "index.html")), author)
 })

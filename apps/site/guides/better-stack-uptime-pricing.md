@@ -4,6 +4,7 @@ description: Better Uptime is now Better Stack. What its uptime monitoring costs
 kind: Pricing
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Better Uptime is now part of [Better Stack](https://betterstack.com/). The old betteruptime.com address redirects to Better Stack's uptime page, and uptime monitoring is priced on Better Stack's pricing page, next to on-call, status pages, logs and the rest of its platform.

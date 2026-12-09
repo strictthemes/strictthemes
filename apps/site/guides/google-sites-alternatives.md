@@ -4,6 +4,7 @@ description: Google Sites is quick to start and hard to grow. Eight alternatives
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Google Sites is the fastest way to put a page online if you already work in Google. You build it with your Google account, drop in Docs, Sheets and Forms, and publish. The trouble starts when the site needs to do more than show those files. Code only goes in through embed boxes. A custom domain needs a subdomain such as www. And there is no plan to upgrade to.

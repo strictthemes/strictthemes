@@ -4,6 +4,7 @@ description: Five ways to put a folder of HTML, CSS and images online from your 
 kind: How to
 date: 2026-12-03
 checked: 2026-12-03
+author: andrian
 ---
 
 A static website is a folder of files: HTML, CSS, JavaScript, images and fonts. To publish one, you only need a host that takes the folder and gives you a link. You don't need a terminal, Git or a build tool. Everything in this guide happens in a Chrome tab.

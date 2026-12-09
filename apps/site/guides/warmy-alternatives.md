@@ -4,6 +4,7 @@ description: Five Warmy alternatives in 2026, compared on what you pay for 1, 3 
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 Warmy sells email warm-up as part of a larger deliverability platform. Plans start at $49 a month and are priced by the volume of warm-up emails you need, not by mailbox. That works for some teams. Others leave because they want a price per mailbox they can work out before a sales call, or because they only need warm-up and not the rest of the platform.

@@ -4,6 +4,7 @@ description: What Firebase Hosting costs in 2026. The no-cost Spark plan's stora
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Firebase Hosting is free up to 10 GB of storage and about 10 GB of data transfer a month. That is the no-cost Spark plan, and it needs no payment method. Past those limits you need Blaze, the pay-as-you-go plan: storage is then $0.026 per GB and data transfer $0.15 per GB. Firebase App Hosting, for server-rendered apps, is priced separately and needs Blaze from the start.

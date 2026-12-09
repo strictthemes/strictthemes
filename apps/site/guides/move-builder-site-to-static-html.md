@@ -4,6 +4,7 @@ description: Copy a builder site with the Static.app Chrome Extension, turn its 
 kind: How to
 date: 2026-12-03
 checked: 2026-12-03
+author: andrian
 ---
 
 A site built in Wix, Squarespace or Webflow often stops changing after launch, but the monthly bill doesn't. You can move it to plain HTML, CSS and images and host those files for much less. The catch comes later: when you edit the copy, you have no builder to keep new pages on brand.

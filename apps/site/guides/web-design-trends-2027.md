@@ -4,6 +4,7 @@ description: Ten web design trends for 2027, each checked against MDN's browser 
 kind: Explained
 date: 2026-11-26
 checked: 2026-11-26
+author: andrian
 ---
 
 Most lists of web design trends are about taste: a colour, a font style, a mood. Taste is hard to check. This list is about what you can build. Each trend for 2027 below is a feature that browsers shipped, or a rule that now applies, and each one has a support status you can look up.

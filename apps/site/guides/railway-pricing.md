@@ -4,6 +4,7 @@ description: What Railway costs in 2026. The Free plan's $1 of monthly usage, th
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
+author: andrian
 ---
 
 Railway charges for the CPU, memory, storage and bandwidth your app uses, billed as it runs. Each plan has a monthly minimum that comes back to you as usage credit. Free is $0 with $1 of usage a month. Hobby is $5 a month with $5 of usage included, and Pro is $20 a month with $20 included. You pay more only when your usage goes over that amount.

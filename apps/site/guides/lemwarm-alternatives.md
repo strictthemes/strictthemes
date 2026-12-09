@@ -4,6 +4,7 @@ description: lemwarm comes with lemlist's plans. If you are leaving lemlist, or 
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
+author: andrian
 ---
 
 lemwarm is lemlist's email warm-up. It exchanges real emails with real inboxes to build your sender reputation, and lemlist's pricing FAQ says it is included in all plans. We found no standalone lemwarm plan on lemlist's pricing page, so lemwarm costs what a lemlist plan costs.
