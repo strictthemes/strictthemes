@@ -1,5 +1,5 @@
 ---
-title: "Open-source Webflow and Framer alternatives in 2026"
+title: "Open-source Webflow and Framer alternatives in 2027"
 description: Five open-source visual builders compared with Webflow and Framer. Webstudio, Silex, GrapesJS, Onlook and Puck, with their licenses, what each is for, and what self-hosting takes.
 kind: Roundup
 date: 2026-11-25

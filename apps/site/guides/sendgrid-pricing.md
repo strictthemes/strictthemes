@@ -1,6 +1,6 @@
 ---
-title: "SendGrid pricing in 2026: the 60-day trial, Essentials, Pro and overages"
-description: What Twilio SendGrid costs in 2026. The free trial's 60-day limit, Email API prices from 50,000 to 2.5 million emails, what Pro adds, overages, and Marketing Campaigns.
+title: "SendGrid pricing in 2027: the 60-day trial, Essentials, Pro and overages"
+description: What Twilio SendGrid costs in 2027. The free trial's 60-day limit, Email API prices from 50,000 to 2.5 million emails, what Pro adds, overages, and Marketing Campaigns.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -21,7 +21,7 @@ This guide is for developers who send email from an app, including apps built wi
 - **Overages are billed the month after,** at a rate SendGrid's support page says varies. The pricing page does not list it.
 - **Marketing Campaigns is a separate plan,** from $15 a month on Basic and $60 on Advanced.
 
-## SendGrid Email API pricing in 2026
+## SendGrid Email API pricing in 2027
 
 The Email API is SendGrid's transactional product: sign-up links, receipts, password resets, sent through its API or SMTP. The price depends on the plan and the monthly volume you pick.
 
@@ -93,7 +93,7 @@ At 50,000 emails a month, compared with the other developer email services we ha
 | Postmark Basic | $55 | 100 a month |
 | Amazon SES | $5 to $8 | Sandbox only, 200 a day to verified addresses |
 
-So SendGrid is cheap at 50,000 and 100,000 emails, and Amazon SES is cheaper still if you can live with AWS's console. Where SendGrid costs more is the step from Essentials to Pro, and its free tier is described as a 60-day trial. See [Resend pricing in 2026](/guides/resend-pricing/), [Mailgun pricing in 2026](/guides/mailgun-pricing/), [Postmark pricing in 2026](/guides/postmark-pricing/) and [Amazon SES pricing in 2026](/guides/amazon-ses-pricing/).
+So SendGrid is cheap at 50,000 and 100,000 emails, and Amazon SES is cheaper still if you can live with AWS's console. Where SendGrid costs more is the step from Essentials to Pro, and its free tier is described as a 60-day trial. See [Resend pricing in 2027](/guides/resend-pricing/), [Mailgun pricing in 2027](/guides/mailgun-pricing/), [Postmark pricing in 2027](/guides/postmark-pricing/) and [Amazon SES pricing in 2027](/guides/amazon-ses-pricing/).
 
 ## Before you send: check where your email lands
 
@@ -105,7 +105,7 @@ SendGrid's activity feed shows whether an email was delivered, bounced or marked
 
 The free plan gives 21 tests a month, including 3 inbox placements and 5 spam tests. After that, the Custom plan is pay per test from a $5 monthly minimum: $0.50 an inbox placement and $0.18 a spam test. Its API and MCP server, so a test can run from CI or a coding agent, need the Custom plan.
 
-What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. For tools that catch email while you build, see [Mailtrap alternatives in 2026](/guides/mailtrap-alternatives/).
+What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. For tools that catch email while you build, see [Mailtrap alternatives in 2027](/guides/mailtrap-alternatives/).
 
 **Good for:** a check before launch, and after any change to your domain's DNS or your email's template.
 

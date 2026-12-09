@@ -1,6 +1,6 @@
 ---
-title: "AWS Amplify pricing in 2026: builds, storage and data transfer"
-description: How AWS Amplify Hosting is priced in 2026, what the free tier and the new AWS credits cover, two worked examples from AWS, and cheaper ways to host a static site.
+title: "AWS Amplify pricing in 2027: builds, storage and data transfer"
+description: How AWS Amplify Hosting is priced in 2027, what the free tier and the new AWS credits cover, two worked examples from AWS, and cheaper ways to host a static site.
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-18
@@ -21,7 +21,7 @@ This guide is for developers who deploy a front end to Amplify, from a Git repos
 - **Server-side rendering adds $0.30 per million requests** and $0.20 per GB-hour of compute.
 - **The free allowance has changed for new accounts.** Since 15 July 2025, new AWS customers get up to $200 in credits instead.
 
-## AWS Amplify Hosting pricing in 2026
+## AWS Amplify Hosting pricing in 2027
 
 | What you use | Rate | Free allowance in the table |
 | --- | --- | --- |
@@ -72,7 +72,7 @@ For AWS's second example, 439 GB a month of static files, Amplify charges about 
 
 ### Cloudflare Pages and Workers
 
-[Cloudflare](https://pages.cloudflare.com/) serves static files free and without a bandwidth limit, on Pages or on Workers, which Cloudflare now recommends for new projects. The free plan allows 20,000 files per site and 25 MiB per file. Server code is billed separately, from a $5 monthly minimum. [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/) has the details.
+[Cloudflare](https://pages.cloudflare.com/) serves static files free and without a bandwidth limit, on Pages or on Workers, which Cloudflare now recommends for new projects. The free plan allows 20,000 files per site and 25 MiB per file. Server code is billed separately, from a $5 monthly minimum. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) has the details.
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/aws-amplify-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
@@ -96,7 +96,7 @@ It has real limits. There is no free plan, only a 7-day trial on a free subdomai
 
 **Good for:** documentation and open source projects that already live on GitHub.
 
-For more hosts, see the AWS Amplify alternatives on [bootstrap.build](https://bootstrap.build/articles/aws-amplify-alternatives/). To compare with other developer hosts, see [Netlify pricing in 2026](/guides/netlify-pricing/), [Vercel pricing in 2026](/guides/vercel-pricing/), [Firebase Hosting pricing in 2026](/guides/firebase-hosting-pricing/) and [Azure Static Web Apps pricing in 2026](/guides/azure-static-web-apps-pricing/).
+For more hosts, see the AWS Amplify alternatives on [bootstrap.build](https://bootstrap.build/articles/aws-amplify-alternatives/). To compare with other developer hosts, see [Netlify pricing in 2027](/guides/netlify-pricing/), [Vercel pricing in 2027](/guides/vercel-pricing/), [Firebase Hosting pricing in 2027](/guides/firebase-hosting-pricing/) and [Azure Static Web Apps pricing in 2027](/guides/azure-static-web-apps-pricing/).
 
 ## Which way should you host on Amplify?
 

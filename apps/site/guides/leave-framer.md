@@ -149,11 +149,11 @@ The most work, and the most freedom. Rebuild the pages as plain HTML and CSS, wi
 
 ### 2. Cloudflare Pages
 
-Free for most small sites, and it reads a `_redirects` file. [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/) has the limits.
+Free for most small sites, and it reads a `_redirects` file. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) has the limits.
 
 ### 3. Netlify
 
-A free plan, Git-based builds and a `_redirects` file. Paid plans are billed in credits. [Netlify pricing in 2026](/guides/netlify-pricing/) explains them.
+A free plan, Git-based builds and a `_redirects` file. Paid plans are billed in credits. [Netlify pricing in 2027](/guides/netlify-pricing/) explains them.
 
 ## What Framer costs, for context
 

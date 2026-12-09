@@ -1,6 +1,6 @@
 ---
-title: "Google Sites alternatives in 2026: pick by what your site has to do"
-description: Google Sites is quick to start and hard to grow. Eight alternatives in 2026, grouped by job, with prices checked on each vendor's page, and how to move your site off Google Sites.
+title: "Google Sites alternatives in 2027: pick by what your site has to do"
+description: Google Sites is quick to start and hard to grow. Eight alternatives in 2027, grouped by job, with prices checked on each vendor's page, and how to move your site off Google Sites.
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
@@ -67,7 +67,7 @@ Google Sites only lets your code into embed boxes. If you can produce a whole pa
 
 [Cloudflare Pages](https://pages.cloudflare.com/) serves static sites from Cloudflare's network. You deploy from a Git repository or from its command-line tool. Cloudflare's limits page lists 500 builds a month on the free plan.
 
-**Pricing:** free for most small sites. [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/) covers the paid limits.
+**Pricing:** free for most small sites. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) covers the paid limits.
 
 **Limitations:** you work in Cloudflare's dashboard or a terminal. There is no page editor.
 
@@ -91,7 +91,7 @@ Google Sites only lets your code into embed boxes. If you can produce a whole pa
 
 ![Carrd's Pro page, saying Pro starts at $19 a year and listing custom domains with full SSL support.](/guides/google-sites-alternatives/carrd.jpg "Carrd Pro, 25 November 2026")
 
-**Pricing:** the free plan publishes up to 3 sites with "Made with Carrd" branding. Pro Lite is $9 a year for 3 sites, without custom domains. Pro Standard is $19 a year for 10 sites, with custom domains and forms. Pro Plus is $49 a year for 25 sites. Pro plans can embed your own code and widgets. [Carrd pricing in 2026](/guides/carrd-pricing/) has every tier.
+**Pricing:** the free plan publishes up to 3 sites with "Made with Carrd" branding. Pro Lite is $9 a year for 3 sites, without custom domains. Pro Standard is $19 a year for 10 sites, with custom domains and forms. Pro Plus is $49 a year for 25 sites. Pro plans can embed your own code and widgets. [Carrd pricing in 2027](/guides/carrd-pricing/) has every tier.
 
 **Limitations:** one page per site.
 

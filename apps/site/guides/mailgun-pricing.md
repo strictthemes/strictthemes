@@ -1,6 +1,6 @@
 ---
-title: "Mailgun pricing in 2026: Free, Basic, Foundation and Scale"
-description: What Mailgun costs in 2026. The free plan's 100 emails a day, Basic, Foundation and Scale prices by volume, overage rates, log retention, dedicated IPs and validations.
+title: "Mailgun pricing in 2027: Free, Basic, Foundation and Scale"
+description: What Mailgun costs in 2027. The free plan's 100 emails a day, Basic, Foundation and Scale prices by volume, overage rates, log retention, dedicated IPs and validations.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -22,7 +22,7 @@ This guide is for developers who send email from an app. We read every number be
 - **Foundation and Scale are free for the first month.**
 - **Logs are short on the lower plans:** 1 day on Free and Basic. That matters when you debug a missing email.
 
-## Mailgun plans in 2026
+## Mailgun plans in 2027
 
 | | Free | Basic | Foundation | Scale |
 | --- | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ At 100,000 emails, Scale is only $15 a month more than Foundation, and adds 30 d
 | 50,000 | $35 (Foundation) | $19.95 | $20 | $55 |
 | 100,000 | $75 (Foundation) or $90 (Scale) | $34.95 | $35 | $115 (125,000 plan) |
 
-Mailgun is mid-priced: cheaper than Postmark, dearer than SendGrid and Resend at 50,000 and 100,000. What it offers for the price is 1,000 sending domains from Foundation up, useful if you send for many clients, and the choice of a US or EU region. See [SendGrid pricing in 2026](/guides/sendgrid-pricing/), [Resend pricing in 2026](/guides/resend-pricing/) and [Postmark pricing in 2026](/guides/postmark-pricing/).
+Mailgun is mid-priced: cheaper than Postmark, dearer than SendGrid and Resend at 50,000 and 100,000. What it offers for the price is 1,000 sending domains from Foundation up, useful if you send for many clients, and the choice of a US or EU region. See [SendGrid pricing in 2027](/guides/sendgrid-pricing/), [Resend pricing in 2027](/guides/resend-pricing/) and [Postmark pricing in 2027](/guides/postmark-pricing/).
 
 ## Before you send: check where your email lands
 
@@ -82,7 +82,7 @@ Mailgun's logs show whether an email was delivered, bounced or marked as spam. D
 
 The free plan gives 21 tests a month, including 3 inbox placements and 5 spam tests. After that, the Custom plan is pay per test from a $5 monthly minimum: $0.50 an inbox placement and $0.18 a spam test. Its API and MCP server, so a test can run from CI or a coding agent, need the Custom plan.
 
-What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. For tools that catch email while you build, see [Mailtrap alternatives in 2026](/guides/mailtrap-alternatives/).
+What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. For tools that catch email while you build, see [Mailtrap alternatives in 2027](/guides/mailtrap-alternatives/).
 
 **Good for:** a check before launch, and after any change to your domain's DNS or your email's template.
 

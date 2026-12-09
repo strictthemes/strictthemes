@@ -1,5 +1,5 @@
 ---
-title: "Hostinger Website Builder alternatives for designers in 2026"
+title: "Hostinger Website Builder alternatives for designers in 2027"
 description: Five Hostinger Website Builder alternatives for designers, with prices read on each vendor's own page. Siter.io, Webflow, Framer, Squarespace and Carrd, and when Hostinger is still the better buy.
 kind: Roundup
 date: 2026-11-25
@@ -32,7 +32,7 @@ The builder is included in Hostinger's web hosting plans, so you pay for hosting
 | Unlimited | Unlimited, with ecommerce free for 1 year | $16.99 a month | $18.99 a month |
 | Cloud Startup | Unlimited | $25.99 a month | $27.99 a month |
 
-The first term costs less than the renewal rate, and that first-term price changes with each promotion. A sale was running when we checked, so we leave it out. Mailboxes and the custom domain are free for the first year. [Hostinger renewal prices in 2026](/guides/hostinger-renewal-prices/) works through the cost over several years.
+The first term costs less than the renewal rate, and that first-term price changes with each promotion. A sale was running when we checked, so we leave it out. Mailboxes and the custom domain are free for the first year. [Hostinger renewal prices in 2027](/guides/hostinger-renewal-prices/) works through the cost over several years.
 
 ## Why designers look for an alternative
 
@@ -105,7 +105,7 @@ The first term costs less than the renewal rate, and that first-term price chang
 
 ![Carrd's Pro plans: Pro Lite at $9 a year for 3 sites, Pro Standard at $19 a year for 10 sites and Pro Plus at $49 a year for 25 sites.](/guides/hostinger-website-builder-alternatives/carrd.jpg "Carrd's Pro plans, priced per year, 25 November 2026")
 
-**Pricing:** free for 3 sites on a Carrd address. Pro Lite is $9 a year for 3 sites without branding. Pro Standard is $19 a year for 10 sites with custom domains and forms. Pro Plus is $49 a year for 25 sites. [Carrd pricing in 2026](/guides/carrd-pricing/) has every tier.
+**Pricing:** free for 3 sites on a Carrd address. Pro Lite is $9 a year for 3 sites without branding. Pro Standard is $19 a year for 10 sites with custom domains and forms. Pro Plus is $49 a year for 25 sites. [Carrd pricing in 2027](/guides/carrd-pricing/) has every tier.
 
 **Limitations:** one page per site. Custom domains start on Pro Standard. No CMS and no store beyond embeds.
 

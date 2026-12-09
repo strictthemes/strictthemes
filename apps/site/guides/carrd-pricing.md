@@ -1,6 +1,6 @@
 ---
-title: "Carrd pricing in 2026: Pro Lite, Standard and Plus, by number of sites"
-description: What Carrd costs in 2026. The free plan, Pro Lite from $9 a year, Pro Standard from $19 and Pro Plus from $49, the price at each number of sites, and what each tier adds.
+title: "Carrd pricing in 2027: Pro Lite, Standard and Plus, by number of sites"
+description: What Carrd costs in 2027. The free plan, Pro Lite from $9 a year, Pro Standard from $19 and Pro Plus from $49, the price at each number of sites, and what each tier adds.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -22,7 +22,7 @@ This guide is for anyone building a landing page, link page or small site with C
 - **More sites cost more.** Pro Standard runs up to $599 a year for 1,000 sites, Pro Plus to $999.
 - **Pro has a 7-day free trial,** with no card.
 
-## Carrd plans in 2026
+## Carrd plans in 2027
 
 | | Free | Pro Lite | Pro Standard | Pro Plus |
 | --- | --- | --- | --- | --- |
@@ -88,7 +88,7 @@ What it does not do: it has no page builder like Carrd's, so you bring a finishe
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/carrd-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** developers who want free hosting and are at home in Cloudflare's dashboard. See [Cloudflare Pages and Workers pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** developers who want free hosting and are at home in Cloudflare's dashboard. See [Cloudflare Pages and Workers pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 

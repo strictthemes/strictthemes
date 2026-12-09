@@ -1,6 +1,6 @@
 ---
-title: "Azure Static Web Apps pricing in 2026: Free vs Standard"
-description: What Azure Static Web Apps costs in 2026. The Free plan's limits and what happens when you go over, Standard at $9 per app, bandwidth, storage, custom domains and APIs.
+title: "Azure Static Web Apps pricing in 2027: Free vs Standard"
+description: What Azure Static Web Apps costs in 2027. The Free plan's limits and what happens when you go over, Standard at $9 per app, bandwidth, storage, custom domains and APIs.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -21,7 +21,7 @@ This guide is for developers who host a static site or a front end with an API o
 - **Enterprise-grade edge, with Azure Front Door, is $17.52 per app a month** on top of Standard.
 - **The Dedicated plan was retired on 31 October 2025.** Free and Standard are what is left.
 
-## Azure Static Web Apps plans in 2026
+## Azure Static Web Apps plans in 2027
 
 | | Free | Standard |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ What it does not do: it runs no server code, so there is no API like Azure Funct
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/azure-static-web-apps-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** developers who want free static hosting with no traffic cap. See [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** developers who want free static hosting with no traffic cap. See [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 
@@ -102,7 +102,7 @@ What it does not do: it runs no server code, so there is no API like Azure Funct
 
 **Good for:** documentation and open source projects that already live on GitHub.
 
-For more hosts, see the Netlify alternatives on [bootstrap.build](https://bootstrap.build/articles/netlify-alternatives/) and [WebDesignerHut](https://webdesignerhut.com/netlify-alternatives/). For the other big clouds, see [AWS Amplify pricing in 2026](/guides/aws-amplify-pricing/) and [Firebase Hosting pricing in 2026](/guides/firebase-hosting-pricing/).
+For more hosts, see the Netlify alternatives on [bootstrap.build](https://bootstrap.build/articles/netlify-alternatives/) and [WebDesignerHut](https://webdesignerhut.com/netlify-alternatives/). For the other big clouds, see [AWS Amplify pricing in 2027](/guides/aws-amplify-pricing/) and [Firebase Hosting pricing in 2027](/guides/firebase-hosting-pricing/).
 
 ## Which Azure Static Web Apps plan should you choose?
 

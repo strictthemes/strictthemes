@@ -1,6 +1,6 @@
 ---
-title: "Fly.io pricing in 2026: machines, volumes, bandwidth and the free trial"
-description: What Fly.io costs in 2026. Machine prices by size, volumes, bandwidth by region, IP addresses, the $1 free trial, support plans, and how to keep a small app's bill low.
+title: "Fly.io pricing in 2027: machines, volumes, bandwidth and the free trial"
+description: What Fly.io costs in 2027. Machine prices by size, volumes, bandwidth by region, IP addresses, the $1 free trial, support plans, and how to keep a small app's bill low.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -112,7 +112,7 @@ What it does not do: it runs no server code, so your API stays on Fly. There is 
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/fly-io-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** developers who want to pay nothing for static files and are at home in Cloudflare's dashboard. See [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** developers who want to pay nothing for static files and are at home in Cloudflare's dashboard. See [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 
@@ -122,7 +122,7 @@ What it does not do: it runs no server code, so your API stays on Fly. There is 
 
 **Good for:** documentation and open source projects that already live on GitHub.
 
-For other app hosts, see the [Heroku alternatives](https://bootstrap.build/articles/heroku-alternatives/) and [Render alternatives](https://bootstrap.build/articles/render-alternatives/) on bootstrap.build. To compare Render's plans with Fly's, see [Render pricing in 2026](/guides/render-pricing/), and for the others, [Heroku pricing](/guides/heroku-pricing/) and [Railway pricing](/guides/railway-pricing/).
+For other app hosts, see the [Heroku alternatives](https://bootstrap.build/articles/heroku-alternatives/) and [Render alternatives](https://bootstrap.build/articles/render-alternatives/) on bootstrap.build. To compare Render's plans with Fly's, see [Render pricing in 2027](/guides/render-pricing/), and for the others, [Heroku pricing](/guides/heroku-pricing/) and [Railway pricing](/guides/railway-pricing/).
 
 ## Is Fly.io right for you?
 

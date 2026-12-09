@@ -1,5 +1,5 @@
 ---
-title: "Gatus vs Uptime Kuma vs hosted monitoring in 2026"
+title: "Gatus vs Uptime Kuma vs hosted monitoring in 2027"
 description: Gatus and Uptime Kuma are two popular self-hosted uptime monitors. How they differ, where to run them so they can see an outage, and when a hosted monitor costs less than the server.
 kind: Roundup
 date: 2026-11-25

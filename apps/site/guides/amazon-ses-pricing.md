@@ -1,6 +1,6 @@
 ---
-title: "Amazon SES pricing in 2026: the new plans, à la carte rates and the sandbox"
-description: What Amazon SES costs in 2026. The Essentials, Pro and Enterprise plans new accounts now start on, the $0.10 per 1,000 à la carte rate, attachments, dedicated IPs, and the sandbox limits.
+title: "Amazon SES pricing in 2027: the new plans, à la carte rates and the sandbox"
+description: What Amazon SES costs in 2027. The Essentials, Pro and Enterprise plans new accounts now start on, the $0.10 per 1,000 à la carte rate, attachments, dedicated IPs, and the sandbox limits.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -21,7 +21,7 @@ This guide is for developers who send email from an app on AWS or anywhere else.
 - **Attachments add $0.12 per GB.** Receiving email is $0.10 per 1,000 on à la carte.
 - **New accounts are in a sandbox:** 200 emails a day, 1 a second, and only to addresses you have verified, until AWS grants production access.
 
-## Amazon SES plans in 2026
+## Amazon SES plans in 2027
 
 | Emails a month | Essentials | Pro | Enterprise |
 | --- | --- | --- | --- |
@@ -82,7 +82,7 @@ So SES has no free plan in the usual sense. New AWS customers get up to $200 in 
 
 On price per email, yes. At 50,000 emails a month, SES à la carte is $5, against $19.95 for SendGrid Essentials, $20 for Resend Pro, $35 for Mailgun Foundation and $55 for Postmark Basic.
 
-What you give up is help around the email. SES gives you the sending and leaves much of the rest to you: getting out of the sandbox, setting up DNS records, and handling bounces and complaints in your own code. See [SendGrid pricing in 2026](/guides/sendgrid-pricing/), [Resend pricing in 2026](/guides/resend-pricing/), [Mailgun pricing in 2026](/guides/mailgun-pricing/) and [Postmark pricing in 2026](/guides/postmark-pricing/).
+What you give up is help around the email. SES gives you the sending and leaves much of the rest to you: getting out of the sandbox, setting up DNS records, and handling bounces and complaints in your own code. See [SendGrid pricing in 2027](/guides/sendgrid-pricing/), [Resend pricing in 2027](/guides/resend-pricing/), [Mailgun pricing in 2027](/guides/mailgun-pricing/) and [Postmark pricing in 2027](/guides/postmark-pricing/).
 
 ## Before you send: check where your email lands
 
@@ -94,7 +94,7 @@ SES reports deliveries, bounces and complaints. Delivered means the receiving se
 
 The free plan gives 21 tests a month, including 3 inbox placements and 5 spam tests. After that, the Custom plan is pay per test from a $5 monthly minimum: $0.50 an inbox placement and $0.18 a spam test. Its API and MCP server, so a test can run from CI or a coding agent, need the Custom plan.
 
-What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. For tools that catch email while you build, see [Mailtrap alternatives in 2026](/guides/mailtrap-alternatives/).
+What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. For tools that catch email while you build, see [Mailtrap alternatives in 2027](/guides/mailtrap-alternatives/).
 
 **Good for:** a check before launch, and after any change to your domain's DNS or your email's template.
 

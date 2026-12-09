@@ -1,6 +1,6 @@
 ---
-title: "Heroku pricing in 2026: Eco, Basic and Standard dynos, Postgres and add-ons"
-description: What Heroku costs in 2026. Eco dynos at $5 for 1,000 hours, Basic at $7, Standard and Performance dynos, Postgres and Key-Value Store plans, and how billing by the second works.
+title: "Heroku pricing in 2027: Eco, Basic and Standard dynos, Postgres and add-ons"
+description: What Heroku costs in 2027. Eco dynos at $5 for 1,000 hours, Basic at $7, Standard and Performance dynos, Postgres and Key-Value Store plans, and how billing by the second works.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -111,7 +111,7 @@ What it does not do: it runs no server code, so your API stays on Heroku. There 
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/heroku-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** developers who want to pay nothing for static files and are at home in Cloudflare's dashboard. See [Cloudflare Pages and Workers pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** developers who want to pay nothing for static files and are at home in Cloudflare's dashboard. See [Cloudflare Pages and Workers pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 
@@ -121,7 +121,7 @@ What it does not do: it runs no server code, so your API stays on Heroku. There 
 
 **Good for:** documentation and open source projects that already live on GitHub.
 
-For other app hosts, see the [Heroku alternatives](https://bootstrap.build/articles/heroku-alternatives/) on bootstrap.build. To compare prices, see [Render pricing in 2026](/guides/render-pricing/), [Railway pricing in 2026](/guides/railway-pricing/) and [Fly.io pricing in 2026](/guides/fly-io-pricing/).
+For other app hosts, see the [Heroku alternatives](https://bootstrap.build/articles/heroku-alternatives/) on bootstrap.build. To compare prices, see [Render pricing in 2027](/guides/render-pricing/), [Railway pricing in 2027](/guides/railway-pricing/) and [Fly.io pricing in 2027](/guides/fly-io-pricing/).
 
 ## Which Heroku plan should you choose?
 

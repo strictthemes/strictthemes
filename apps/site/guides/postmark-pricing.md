@@ -1,6 +1,6 @@
 ---
-title: "Postmark pricing in 2026: Basic, Pro, Platform and the free plan"
-description: What Postmark costs in 2026 at each volume, from the free 100 emails a month to 1.5 million, what each plan adds, the add-ons, and how it compares with Resend.
+title: "Postmark pricing in 2027: Basic, Pro, Platform and the free plan"
+description: What Postmark costs in 2027 at each volume, from the free 100 emails a month to 1.5 million, what each plan adds, the add-ons, and how it compares with Resend.
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-18
@@ -21,7 +21,7 @@ This guide is for developers who send email from an app. It covers what each pla
 - **Pro adds inbound email and longer data retention.** Platform adds unlimited domains, servers and users.
 - **Dedicated IPs start at $50 a month,** for senders of 300,000 emails a month or more, on Pro or Platform.
 
-## Postmark pricing in 2026, by volume
+## Postmark pricing in 2027, by volume
 
 The price on Postmark's page changes with a slider for how many emails you send and receive each month. These are the prices at each step:
 
@@ -68,19 +68,19 @@ Both sell transactional email to developers. At the volumes most apps start with
 | 50,000 | $55 | $20 (Pro) |
 | 100,000 | $115 (125,000 plan) | $35 (Pro) |
 
-Resend's free plan is also larger: 3,000 emails a month against Postmark's 100. Where Postmark's plans differ is in what is included at every tier, such as inbound email on Pro and unlimited domains on Platform, and in having no daily limit on any paid plan. See [Resend pricing in 2026](/guides/resend-pricing/) for its plans and limits, and [SendGrid](/guides/sendgrid-pricing/), [Mailgun](/guides/mailgun-pricing/) and [Amazon SES](/guides/amazon-ses-pricing/) pricing for the others.
+Resend's free plan is also larger: 3,000 emails a month against Postmark's 100. Where Postmark's plans differ is in what is included at every tier, such as inbound email on Pro and unlimited domains on Platform, and in having no daily limit on any paid plan. See [Resend pricing in 2027](/guides/resend-pricing/) for its plans and limits, and [SendGrid](/guides/sendgrid-pricing/), [Mailgun](/guides/mailgun-pricing/) and [Amazon SES](/guides/amazon-ses-pricing/) pricing for the others.
 
 ## Before you send: check where your email lands
 
 Postmark's activity data shows whether each email was delivered, bounced or marked as spam. Delivered means the receiving server accepted the email. It does not tell you whether Gmail put it in the inbox, the promotions tab or spam. For that you need an inbox placement test.
 
-[Unspam](https://unspam.email/) runs that test. You send your real email from Postmark to a seed list of inboxes at Gmail, Outlook, Yahoo and others, and it reports where each copy landed. It also scores the message against spam signals, including your domain's SPF, DKIM and DMARC records, and renders it in 60+ email clients and devices. For how a test differs from a warm-up tool, see [email warm-up tools in 2026](/guides/email-warm-up-tools/).
+[Unspam](https://unspam.email/) runs that test. You send your real email from Postmark to a seed list of inboxes at Gmail, Outlook, Yahoo and others, and it reports where each copy landed. It also scores the message against spam signals, including your domain's SPF, DKIM and DMARC records, and renders it in 60+ email clients and devices. For how a test differs from a warm-up tool, see [email warm-up tools in 2027](/guides/email-warm-up-tools/).
 
 ![Unspam's pricing page, headed Plans that scale with your sending, with the No account and Free plans.](/guides/postmark-pricing/unspam.jpg "Unspam's pricing page, 18 November 2026")
 
 The free plan gives 21 tests a month, including 3 inbox placements and 5 spam tests. After that, the Custom plan is pay per test from a $5 monthly minimum: $0.50 an inbox placement and $0.18 a spam test. Its API and MCP server, so a test can run from CI or a coding agent, need the Custom plan.
 
-What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. Postmark's own sandbox mode is the place for development email, and [Mailtrap alternatives in 2026](/guides/mailtrap-alternatives/) lists more tools of that kind.
+What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. Postmark's own sandbox mode is the place for development email, and [Mailtrap alternatives in 2027](/guides/mailtrap-alternatives/) lists more tools of that kind.
 
 **Good for:** a check before launch, and after any change to your domain's DNS or your email's template.
 

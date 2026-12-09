@@ -1,6 +1,6 @@
 ---
-title: "Railway pricing in 2026: the Free plan, Hobby, Pro and usage rates"
-description: What Railway costs in 2026. The Free plan's $1 of monthly usage, the 30-day trial, Hobby at $5 and Pro at $20 with usage included, CPU and memory rates, and how to cap a bill.
+title: "Railway pricing in 2027: the Free plan, Hobby, Pro and usage rates"
+description: What Railway costs in 2027. The Free plan's $1 of monthly usage, the 30-day trial, Hobby at $5 and Pro at $20 with usage included, CPU and memory rates, and how to cap a bill.
 kind: Pricing
 date: 2026-11-19
 checked: 2026-11-19
@@ -22,7 +22,7 @@ This guide is for developers who deploy an app, an API or a database to Railway,
 - **Usage is $20 per vCPU a month and $10 per GB of memory a month,** charged on what your app uses. Egress is $0.05 per GB. Builds are free.
 - **You can set a hard limit,** and Railway takes your workloads offline when it is reached.
 
-## Railway plans in 2026
+## Railway plans in 2027
 
 | | Free | Hobby | Pro | Enterprise |
 | --- | --- | --- | --- | --- |
@@ -116,7 +116,7 @@ What it does not do: it runs no server code, so your API stays on Railway. There
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/railway-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
-**Good for:** developers who want to pay nothing for static files and are at home in Cloudflare's dashboard. See [Cloudflare Pages and Workers pricing in 2026](/guides/cloudflare-pages-pricing/).
+**Good for:** developers who want to pay nothing for static files and are at home in Cloudflare's dashboard. See [Cloudflare Pages and Workers pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ### GitHub Pages
 
@@ -126,7 +126,7 @@ What it does not do: it runs no server code, so your API stays on Railway. There
 
 **Good for:** documentation and open source projects that already live on GitHub.
 
-For other app hosts, see the [Railway alternatives](https://bootstrap.build/articles/railway-alternatives/) and [Render vs Railway](https://bootstrap.build/articles/render-vs-railway/) on bootstrap.build. To compare prices, see [Render pricing in 2026](/guides/render-pricing/), [Heroku pricing in 2026](/guides/heroku-pricing/) and [Fly.io pricing in 2026](/guides/fly-io-pricing/).
+For other app hosts, see the [Railway alternatives](https://bootstrap.build/articles/railway-alternatives/) and [Render vs Railway](https://bootstrap.build/articles/render-vs-railway/) on bootstrap.build. To compare prices, see [Render pricing in 2027](/guides/render-pricing/), [Heroku pricing in 2027](/guides/heroku-pricing/) and [Fly.io pricing in 2027](/guides/fly-io-pricing/).
 
 ## Which Railway plan should you choose?
 

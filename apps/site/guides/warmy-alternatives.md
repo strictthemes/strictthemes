@@ -1,6 +1,6 @@
 ---
-title: "Warmy alternatives in 2026: what warm-up costs per mailbox"
-description: Five Warmy alternatives in 2026, compared on what you pay for 1, 3 and 10 mailboxes. MailReach, Warmup Inbox, Mailwarm, Instantly and lemlist, with prices from each vendor's own page.
+title: "Warmy alternatives in 2027: what warm-up costs per mailbox"
+description: Five Warmy alternatives in 2027, compared on what you pay for 1, 3 and 10 mailboxes. MailReach, Warmup Inbox, Mailwarm, Instantly and lemlist, with prices from each vendor's own page.
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
@@ -9,7 +9,7 @@ author: andrian
 
 Warmy sells email warm-up as part of a larger deliverability platform. Plans start at $49 a month and are priced by the volume of warm-up emails you need, not by mailbox. That works for some teams. Others leave because they want a price per mailbox they can work out before a sales call, or because they only need warm-up and not the rest of the platform.
 
-This guide is for people moving off Warmy. It compares five alternatives on what you actually pay for 1, 3 and 10 mailboxes, and on what each plan includes. We read every price on the vendor's own pricing page on 25 November 2026, leaving out Black Friday and first-month discounts. For a broader look at warm-up tools and how they differ from placement tests, see [email warm-up tools in 2026](/guides/email-warm-up-tools/).
+This guide is for people moving off Warmy. It compares five alternatives on what you actually pay for 1, 3 and 10 mailboxes, and on what each plan includes. We read every price on the vendor's own pricing page on 25 November 2026, leaving out Black Friday and first-month discounts. For a broader look at warm-up tools and how they differ from placement tests, see [email warm-up tools in 2027](/guides/email-warm-up-tools/).
 
 ![Warmy's pricing page, listing what every plan includes: email verification, DMARC tracking, a deliverability tester, a reputation tracker and Google Postmaster data.](/guides/warmy-alternatives/warmy.jpg "Warmy's pricing page, 25 November 2026")
 
@@ -22,7 +22,7 @@ This guide is for people moving off Warmy. It compares five alternatives on what
 - **Best if you already use lemlist:** its Email plan includes warm-up, from 55€ a month billed yearly.
 - **Test before and after:** warm-up does not tell you where your mail lands. Run a placement test, for example with Unspam's free plan, before you switch and again a few weeks later.
 
-## What Warmy costs in 2026
+## What Warmy costs in 2027
 
 Warmy's pricing page shows three plan types: B2B senders, B2C senders and a custom plan. All three say "plans starting from $49 / month", with a 7-day free trial and no card. Pricing is by the volume of warm-up emails Warmy generates for you.
 

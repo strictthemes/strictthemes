@@ -1,6 +1,6 @@
 ---
-title: "Netlify pricing in 2026: the free tier, credits and paused sites"
-description: Netlify's Free, Personal and Pro plans in 2026, what the free tier includes, what a credit buys, worked examples for a static site, and what happens when credits run out.
+title: "Netlify pricing in 2027: the free tier, credits and paused sites"
+description: Netlify's Free, Personal and Pro plans in 2027, what the free tier includes, what a credit buys, worked examples for a static site, and what happens when credits run out.
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-18
@@ -21,7 +21,7 @@ This guide is for anyone who deploys a site to Netlify, whether by hand, from Gi
 - **On a static site, bandwidth and deploys use the most credits.** 1 GB of bandwidth costs 20 credits, and each production deploy costs 15.
 - **If you only serve static files and want a fixed bill,** a host with flat pricing and no meter may suit you better. See [the end of this guide](#if-you-only-host-static-files).
 
-## Netlify plans and prices in 2026
+## Netlify plans and prices in 2027
 
 | Plan | Price | Credits a month | More credits | Team |
 | --- | --- | --- | --- | --- |
@@ -138,7 +138,7 @@ The limits are real, so weigh them. There is no free plan, only a 7-day trial on
 
 **Good for:** documentation, open source projects and personal sites that already live on GitHub.
 
-For a longer list, see the Netlify alternatives compared on [bootstrap.build](https://bootstrap.build/articles/netlify-alternatives/) and [WebDesignerHut](https://webdesignerhut.com/netlify-alternatives/), and [Netlify vs Vercel](https://bootstrap.build/articles/netlify-vs-vercel/). For Vercel's plans, see [Vercel pricing in 2026](/guides/vercel-pricing/), and for Cloudflare's, [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/).
+For a longer list, see the Netlify alternatives compared on [bootstrap.build](https://bootstrap.build/articles/netlify-alternatives/) and [WebDesignerHut](https://webdesignerhut.com/netlify-alternatives/), and [Netlify vs Vercel](https://bootstrap.build/articles/netlify-vs-vercel/). For Vercel's plans, see [Vercel pricing in 2027](/guides/vercel-pricing/), and for Cloudflare's, [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/).
 
 ## Which Netlify plan should you choose?
 
@@ -151,7 +151,7 @@ Whichever host you pick, check the page it serves, not only the page you built. 
 
 ## FAQ
 
-### How much does Netlify cost in 2026?
+### How much does Netlify cost in 2027?
 
 Free is $0 with 300 credits a month. Personal is $9 a month with 1,000 credits. Pro starts at $20 a month with 3,000 credits and unlimited members. Enterprise is priced on request and billed yearly.
 

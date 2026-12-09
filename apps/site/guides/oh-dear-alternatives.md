@@ -1,6 +1,6 @@
 ---
-title: "Oh Dear alternatives in 2026: uptime, SSL and cron monitoring compared"
-description: Five Oh Dear alternatives in 2026, from a free uptime and cron monitor to dedicated cron tools. What each checks, what it costs, and what you lose if you leave Oh Dear.
+title: "Oh Dear alternatives in 2027: uptime, SSL and cron monitoring compared"
+description: Five Oh Dear alternatives in 2027, from a free uptime and cron monitor to dedicated cron tools. What each checks, what it costs, and what you lose if you leave Oh Dear.
 kind: Roundup
 date: 2026-11-25
 checked: 2026-11-25
@@ -21,7 +21,7 @@ This guide is for developers who want the same safety net for less, or who only 
 - **Best for cron jobs only:** Healthchecks.io. 20 jobs free, $20 a month for 100, and open source if you want to host it yourself.
 - **Stay on Oh Dear** if you rely on its broken link, mixed content and Lighthouse checks. None of the alternatives here crawl your pages for those.
 
-## What Oh Dear costs in 2026
+## What Oh Dear costs in 2027
 
 Every Oh Dear plan has every feature. Plans differ only in how many sites and servers you monitor.
 

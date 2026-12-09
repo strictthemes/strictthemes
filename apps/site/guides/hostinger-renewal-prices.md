@@ -1,5 +1,5 @@
 ---
-title: "Hostinger renewal prices in 2026, against flat static hosting"
+title: "Hostinger renewal prices in 2027, against flat static hosting"
 description: What Hostinger's web hosting costs after the first term, worked out over 1, 2 and 4 years, and when a flat-priced static host costs less for a simple site.
 kind: Pricing
 date: 2026-11-25
@@ -19,7 +19,7 @@ This guide sets out what Hostinger's web hosting plans cost at sign-up and at re
 - **Cloudflare Pages and GitHub Pages are free** for static sites, with limits. GitHub Pages is not allowed for business or ecommerce sites.
 - **Choose Hostinger** if you need WordPress, PHP, a database or email at the host. **Choose a static host** if your site is plain HTML, CSS and JavaScript and you want the same bill every year.
 
-## What Hostinger web hosting costs in 2026
+## What Hostinger web hosting costs in 2027
 
 Hostinger shows three web hosting plans. The price per month is the plan price divided by the months in the term, and you pay for the whole term at sign-up.
 
@@ -74,7 +74,7 @@ A static host serves files: HTML, CSS, JavaScript and images. There is no PHP, n
 
 [Cloudflare Pages](https://pages.cloudflare.com/) hosts static sites on Cloudflare's network. The free plan allows 500 builds a month, one build at a time, according to Cloudflare's limits page.
 
-**Pricing:** free for most small sites. Paid Cloudflare plans raise the build and file limits. [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/) has the details.
+**Pricing:** free for most small sites. Paid Cloudflare plans raise the build and file limits. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) has the details.
 
 **Limitations:** you work in Cloudflare's dashboard or its command-line tool. No email hosting and no PHP.
 
@@ -94,7 +94,7 @@ A static host serves files: HTML, CSS, JavaScript and images. There is no PHP, n
 
 ### 4. Netlify
 
-[Netlify](https://www.netlify.com/) builds and hosts sites from Git, with serverless functions and forms. Its pricing page lists Free at $0, Personal at $9 a month and Pro at $20 a month, with usage measured in credits. Personal says you top up credits as needed, so the bill can change with traffic and builds, unlike a flat plan. [Netlify pricing in 2026](/guides/netlify-pricing/) explains how credits work.
+[Netlify](https://www.netlify.com/) builds and hosts sites from Git, with serverless functions and forms. Its pricing page lists Free at $0, Personal at $9 a month and Pro at $20 a month, with usage measured in credits. Personal says you top up credits as needed, so the bill can change with traffic and builds, unlike a flat plan. [Netlify pricing in 2027](/guides/netlify-pricing/) explains how credits work.
 
 ## Which should you choose?
 

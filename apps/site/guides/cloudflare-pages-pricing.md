@@ -1,6 +1,6 @@
 ---
-title: "Cloudflare Pages and Workers pricing in 2026: what is free, and what costs"
-description: Cloudflare Pages and Workers pricing in 2026. Static files are free, Workers Paid starts at $5 a month, functions bill as Workers, and the limits on builds, files and KV.
+title: "Cloudflare Pages and Workers pricing in 2027: what is free, and what costs"
+description: Cloudflare Pages and Workers pricing in 2027. Static files are free, Workers Paid starts at $5 a month, functions bill as Workers, and the limits on builds, files and KV.
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-19
@@ -133,7 +133,7 @@ It costs money where Cloudflare is free, so weigh what you get. There is no free
 
 **Good for:** documentation and open source projects that already live on GitHub.
 
-For more hosts, see the Cloudflare Pages alternatives on [bootstrap.build](https://bootstrap.build/articles/cloudflare-pages-alternatives/). To compare with the other big developer hosts, see [Netlify pricing in 2026](/guides/netlify-pricing/), [Vercel pricing in 2026](/guides/vercel-pricing/), [AWS Amplify pricing in 2026](/guides/aws-amplify-pricing/), [Firebase Hosting pricing in 2026](/guides/firebase-hosting-pricing/) and [Azure Static Web Apps pricing in 2026](/guides/azure-static-web-apps-pricing/).
+For more hosts, see the Cloudflare Pages alternatives on [bootstrap.build](https://bootstrap.build/articles/cloudflare-pages-alternatives/). To compare with the other big developer hosts, see [Netlify pricing in 2027](/guides/netlify-pricing/), [Vercel pricing in 2027](/guides/vercel-pricing/), [AWS Amplify pricing in 2027](/guides/aws-amplify-pricing/), [Firebase Hosting pricing in 2027](/guides/firebase-hosting-pricing/) and [Azure Static Web Apps pricing in 2027](/guides/azure-static-web-apps-pricing/).
 
 ## Which Cloudflare option should you choose?
 

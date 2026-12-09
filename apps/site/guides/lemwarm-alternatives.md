@@ -1,5 +1,5 @@
 ---
-title: "lemwarm alternatives in 2026: warm-up and deliverability testing without lemlist"
+title: "lemwarm alternatives in 2027: warm-up and deliverability testing without lemlist"
 description: lemwarm comes with lemlist's plans. If you are leaving lemlist, or want warm-up and placement tests without an outreach platform, here are five alternatives with prices from each vendor's own page.
 kind: Roundup
 date: 2026-11-25
@@ -11,7 +11,7 @@ lemwarm is lemlist's email warm-up. It exchanges real emails with real inboxes t
 
 That matters if you are leaving lemlist, or if you only wanted warm-up and a way to check where your email lands. This guide splits the job in two: testing deliverability, and replacing the warm-up. We read every price on each vendor's own page on 25 November 2026, leaving out seasonal sales and first-month discounts.
 
-For a wider look at warm-up tools, see [email warm-up tools in 2026](/guides/email-warm-up-tools/). For per-mailbox warm-up prices, see [Warmy alternatives](/guides/warmy-alternatives/).
+For a wider look at warm-up tools, see [email warm-up tools in 2027](/guides/email-warm-up-tools/). For per-mailbox warm-up prices, see [Warmy alternatives](/guides/warmy-alternatives/).
 
 ![lemlist's pricing page billed yearly, with the Email plan at 55€ and Multichannel at 87€ a month.](/guides/lemwarm-alternatives/lemlist.jpg "lemlist's pricing page, billed yearly, 25 November 2026")
 
@@ -24,7 +24,7 @@ For a wider look at warm-up tools, see [email warm-up tools in 2026](/guides/ema
 - **Cheapest warm-up on its own:** Warmup Inbox, from $15 per inbox a month.
 - **Best for testing with DMARC reports:** GlockApps, from $59 a month billed yearly.
 
-## What lemwarm costs in 2026
+## What lemwarm costs in 2027
 
 lemlist's pricing page lists three plans. lemwarm and the deliverability tools come with each.
 
@@ -95,7 +95,7 @@ The Spam Tester includes automatic tests with alerts to Slack or webhooks, a pla
 
 ![GlockApps' pricing page, with Free, Essential at $59, Growth at $99 and Enterprise at $129 a month, billed yearly.](/guides/lemwarm-alternatives/glockapps.jpg "GlockApps' pricing page, billed yearly, 25 November 2026")
 
-**Pricing:** there is a free plan. Essential is $59 a month billed yearly ($708 a year), Growth is $99 ($1,188) and Enterprise is $129 ($1,548). [GlockApps pricing in 2026](/guides/glockapps-pricing/) explains the credits.
+**Pricing:** there is a free plan. Essential is $59 a month billed yearly ($708 a year), Growth is $99 ($1,188) and Enterprise is $129 ($1,548). [GlockApps pricing in 2027](/guides/glockapps-pricing/) explains the credits.
 
 **Limitations:** no warm-up. The best prices need a yearly plan.
 

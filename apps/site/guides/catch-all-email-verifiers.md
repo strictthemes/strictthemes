@@ -1,5 +1,5 @@
 ---
-title: "Best email verifiers for catch-all domains in 2026"
+title: "Best email verifiers for catch-all domains in 2027"
 description: Six email verifiers compared on how they handle catch-all (accept-all) domains, whether you pay for addresses they can't confirm, and what 1,000 checks cost.
 kind: Roundup
 date: 2026-11-25

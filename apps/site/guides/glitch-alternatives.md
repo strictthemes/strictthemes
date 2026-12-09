@@ -1,6 +1,6 @@
 ---
-title: "Glitch alternatives in 2026: where to move your projects"
-description: Glitch ended project hosting in July 2025. Seven places to host what you built there in 2026, split into static sites and apps that need a server, with prices and limits.
+title: "Glitch alternatives in 2027: where to move your projects"
+description: Glitch ended project hosting in July 2025. Seven places to host what you built there in 2027, split into static sites and apps that need a server, with prices and limits.
 kind: Roundup
 date: 2026-11-18
 checked: 2026-11-18
@@ -45,7 +45,7 @@ If you set a redirect, plan for it to stop after that. If you never downloaded y
 
 Glitch's own announcement named several platforms. Two of them are shutting down too: Val Town's pricing page says it closes on 10 January 2027, and Deno's pricing page says Deno Deploy will be sunset in April 2027. We left both out. We also left out Replit and CodeSandbox, because their pricing pages blocked our checks.
 
-## Static sites: the best Glitch alternatives in 2026
+## Static sites: the best Glitch alternatives in 2027
 
 ### 1. Static.app: best for a static site with no Git
 
@@ -91,7 +91,7 @@ Glitch's own announcement named several platforms. Two of them are shutting down
 
 **Pricing:** once claimed, a site lives on Netlify's plans. Free has 300 credits a month, and Personal is $9 a month for 1,000. A production deploy costs 15 credits and 1 GB of bandwidth costs 20.
 
-**Limitations:** on the free plan, when the credits run out, every site on the account is paused until the next month. [Netlify pricing in 2026](/guides/netlify-pricing/) explains the credits.
+**Limitations:** on the free plan, when the credits run out, every site on the account is paused until the next month. [Netlify pricing in 2027](/guides/netlify-pricing/) explains the credits.
 
 **Good for:** showing someone a project in a minute, and a small site with modest traffic.
 
@@ -107,7 +107,7 @@ Glitch's own announcement named several platforms. Two of them are shutting down
 
 **Good for:** developers who want a free site on their own domain and are fine in a terminal.
 
-## Apps that need a server: Glitch alternatives in 2026
+## Apps that need a server: Glitch alternatives in 2027
 
 Many Glitch projects were Node apps: an Express server, a bot, a small API. Those need a host that runs code. These two take a Node app from a repository or a container.
 

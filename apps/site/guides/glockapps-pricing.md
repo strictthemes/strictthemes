@@ -1,5 +1,5 @@
 ---
-title: "GlockApps pricing in 2026: what 360 credits really buys"
+title: "GlockApps pricing in 2027: what 360 credits really buys"
 description: GlockApps' Essential plan has 360 spam test credits a year, or 30 a month. What each plan costs monthly and yearly, what one credit buys, the credit packs, and what the same testing costs elsewhere.
 kind: Pricing
 date: 2026-11-25
@@ -22,7 +22,7 @@ The number people notice is 360. That is how many credits the Essential plan inc
 - **Credit packs cost $16.99 for 3, $47.99 for 10 and $75.99 for 20,** and they expire after 1 to 3 months.
 - **Automatic tests use credits too,** one per run.
 
-## GlockApps pricing in 2026
+## GlockApps pricing in 2027
 
 GlockApps has four plans. The pricing page sets annual billing as the default and says it saves 30%.
 

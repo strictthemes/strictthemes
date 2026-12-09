@@ -1,5 +1,5 @@
 ---
-title: "How to publish a static website from Chrome in 2026 (no command line)"
+title: "How to publish a static website from Chrome in 2027 (no command line)"
 description: Five ways to put a folder of HTML, CSS and images online from your browser, with no terminal. The Static.app Chrome Extension, Static.app's upload page, Netlify Drop, Cloudflare Pages and GitHub Pages, with their limits and costs.
 kind: How to
 date: 2026-12-03
@@ -100,7 +100,7 @@ Netlify's docs say a drop without signing in is published "as-is". If you sign i
 
 **To update the site,** drag the new folder onto the drop area at the bottom of the site's Deploys page, as the docs describe.
 
-**Limits:** the Drop page doesn't state a size or file limit. The free plan runs on monthly credits. [Netlify pricing in 2026](/guides/netlify-pricing/) explains what happens when they run out.
+**Limits:** the Drop page doesn't state a size or file limit. The free plan runs on monthly credits. [Netlify pricing in 2027](/guides/netlify-pricing/) explains what happens when they run out.
 
 ## Route 4: Cloudflare Pages, drag and drop
 
@@ -121,7 +121,7 @@ Cloudflare's docs give these steps:
 - A `functions` folder isn't compiled from a drag-and-drop upload.
 - On the Free plan, a project can have 100 custom domains. An account can have 100 Pages projects.
 
-The same docs page now points new static sites to Workers Static Assets. The Pages drag and drop still works as described. [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/) covers what is free.
+The same docs page now points new static sites to Workers Static Assets. The Pages drag and drop still works as described. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) covers what is free.
 
 ## Route 5: GitHub Pages, from the browser
 

@@ -1,6 +1,6 @@
 ---
-title: "Vercel pricing in 2026: Hobby, Pro and the commercial-use rule"
-description: What Vercel's Hobby and Pro plans cost in 2026, what Hobby's personal, non-commercial rule means for client sites, and how Pro's seats, credit and CDN tiers add up.
+title: "Vercel pricing in 2027: Hobby, Pro and the commercial-use rule"
+description: What Vercel's Hobby and Pro plans cost in 2027, what Hobby's personal, non-commercial rule means for client sites, and how Pro's seats, credit and CDN tiers add up.
 kind: Pricing
 date: 2026-11-18
 checked: 2026-11-18
@@ -9,7 +9,7 @@ author: andrian
 
 Vercel has three plans: Hobby is free, Pro is $20 a month, and Enterprise is priced on request. The price is the easy part. The parts that catch people out are a line in the terms, which limits Hobby to personal or non-commercial use, and the way Pro adds seats, usage credit and CDN tiers on top of the $20.
 
-This guide is for anyone who deploys to Vercel, including sites built with v0 or a coding agent and pushed from a repository. If you are weighing v0 itself, see [v0 alternatives in 2026](/guides/v0-alternatives/). We read every number below on Vercel's pricing page, its docs and its terms of service on 18 November 2026.
+This guide is for anyone who deploys to Vercel, including sites built with v0 or a coding agent and pushed from a repository. If you are weighing v0 itself, see [v0 alternatives in 2027](/guides/v0-alternatives/). We read every number below on Vercel's pricing page, its docs and its terms of service on 18 November 2026.
 
 ![Vercel's pricing page, with Hobby at $0, Pro at $20 a month and Enterprise at a custom price.](/guides/vercel-pricing/vercel.jpg "Vercel's pricing page, 18 November 2026")
 
@@ -21,7 +21,7 @@ This guide is for anyone who deploys to Vercel, including sites built with v0 or
 - **Hobby has hard caps.** You cannot buy more usage. In most cases, if you go over, you wait 30 days.
 - **For a commercial site that is only static files,** a $6 a month flat-price host costs less than Pro. See [the end of this guide](#if-your-site-is-only-static-files).
 
-## Vercel plans and prices in 2026
+## Vercel plans and prices in 2027
 
 | Plan | Price | Use allowed | Usage | Team |
 | --- | --- | --- | --- | --- |
@@ -123,7 +123,7 @@ What it does not do matters as much. There is no free plan, only a 7-day trial o
 
 **Good for:** documentation, open source projects and personal sites that already live on GitHub.
 
-For more hosts, see the Vercel alternatives compared on [bootstrap.build](https://bootstrap.build/articles/vercel-alternatives/) and [WebDesignerHut](https://webdesignerhut.com/vercel-alternatives/), and [Netlify vs Vercel](https://bootstrap.build/articles/netlify-vs-vercel/). For Netlify's credit plans, see [Netlify pricing in 2026](/guides/netlify-pricing/), for Cloudflare's, [Cloudflare Pages pricing in 2026](/guides/cloudflare-pages-pricing/), and for AWS's, [AWS Amplify pricing in 2026](/guides/aws-amplify-pricing/).
+For more hosts, see the Vercel alternatives compared on [bootstrap.build](https://bootstrap.build/articles/vercel-alternatives/) and [WebDesignerHut](https://webdesignerhut.com/vercel-alternatives/), and [Netlify vs Vercel](https://bootstrap.build/articles/netlify-vs-vercel/). For Netlify's credit plans, see [Netlify pricing in 2027](/guides/netlify-pricing/), for Cloudflare's, [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/), and for AWS's, [AWS Amplify pricing in 2027](/guides/aws-amplify-pricing/).
 
 ## Which Vercel plan should you choose?
 
@@ -136,7 +136,7 @@ Whichever plan you pick, check the live page as well as the build. [Put an agent
 
 ## FAQ
 
-### How much does Vercel cost in 2026?
+### How much does Vercel cost in 2027?
 
 Hobby is free for personal or non-commercial use. Pro is $20 a month, which includes one deploying seat and $20 of usage credit; extra deploying seats are $20 a month each. Enterprise is priced on request.
 
