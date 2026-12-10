@@ -3,25 +3,27 @@ title: What is a DESIGN.md, and what goes in one
 description: The parts of a DESIGN.md file, with one real theme taken apart, the sizes of 23 real files, a lint run that fails on purpose and a 45-line file you can copy.
 kind: Explained
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 author: andrian
 ---
+
+A `DESIGN.md` is one Markdown file in a project's root that tells a coding agent how the UI should look: named design tokens in YAML front matter, and prose that says what each one is for. The format was published by Google Labs in 2026 and is marked alpha; Strict adds a `strict` block that turns the tokens into rules a program can check.
 
 A coding agent builds a page from whatever it knows about your design. If that is nothing, it uses its own habits: a grey it likes, corners a little too round, a 14px that is not yours. If it is a paragraph in a chat message, the paragraph is gone by the next session.
 
 A `DESIGN.md` is where the design lives between sessions. It is one Markdown file in the project's root, and it has two readers. An agent reads it before it builds. A program reads it afterwards and checks what was built. This guide takes one real file apart, says how big such a file should be, and ends with a small one to copy.
 
-## One file, two halves
+## What is in a DESIGN.md file?
 
-The format was published by Google Labs in 2026 and is marked `alpha`. Strict uses it as it is and adds one key, `strict`, which is covered below.
+The format was published by Google Labs in 2026 and is marked `alpha`; the [specification](https://github.com/google-labs-code/design.md/blob/main/docs/spec.md) is in its repository. Strict uses it as it is and adds one key, `strict`, which is covered below.
 
-The file starts with front matter: a block of YAML between two `---` lines, the same device a blog post uses for its title and date. Here it holds tokens. A token is a design value with a name, such as `primary: "#963614"`. After the front matter comes ordinary Markdown: up to eight sections of prose that say what the tokens are for.
+The file starts with front matter: a block of YAML between two `---` lines, the same device a blog post uses for its title and date. Here it holds tokens. A token is a design value with a name, such as `primary: "#963614"`. After the front matter comes ordinary Markdown: sections of prose that say what the tokens are for. The themes here use eight.
 
 ![A diagram of a DESIGN.md file. The front matter holds name and description, colors, typography, rounded, spacing, components and the strict block. Below it are eight prose sections: Overview, Colors, Typography, Layout, Elevation and Depth, Shapes, Components, and Do's and Don'ts.](/guides/what-is-design-md/anatomy.svg "The two halves of the file. The strict block, in blue, is the part Strict adds.")
 
 The halves do different work. The tokens say what may be used, and a program can read them. The prose says when and why, and only a reader that understands sentences can use it. A file with tokens alone gives you an agent that uses the right terracotta on everything.
 
-## The token groups
+## What are the token groups?
 
 The examples below are from Kiln, one of the 23 themes in the repo, at `packages/themes/themes/kiln/DESIGN.md`.
 
@@ -90,9 +92,9 @@ components:
 
 This is the part a linter can test. It knows which text goes on which fill, so it can work out the contrast between them before any page exists.
 
-## The eight sections
+## Which prose sections can a DESIGN.md have?
 
-All eight are optional. The ones you write must come in this order, and a few have a second accepted name (`Brand & Style` for the first, `Layout & Spacing` for the fourth).
+Google's current specification lists ten sections: the eight below, plus Motion & Micro-interaction and Voice & Content Strategy, and a `motion` token group to match. The 23 themes here write the eight below, and the linter output further down expects that order. All are optional. The ones you write must come in order, and some have a second accepted name in the specification (`Brand & Style` for the first, `Layout & Spacing` for the fourth, `Elevation` for the fifth).
 
 | Section | What belongs in it | From Kiln |
 |---|---|---|
@@ -107,7 +109,7 @@ All eight are optional. The ones you write must come in this order, and a few ha
 
 Notice what the right-hand column has in common. None of it can be derived from the hex values. It is the half of the design that used to live in a designer's head.
 
-## The strict block
+## What is the strict block?
 
 A plain `DESIGN.md` describes. The `strict` block turns the description into rules: it says how closely the built UI has to follow the tokens. This is Kiln's, without its dark mode colors:
 
@@ -144,9 +146,9 @@ strict:
 | `tells` | Signs of generic machine-made UI, each set to `off`, `warn` or `error`. |
 | `modes` | Extra color modes. Kiln's `dark` mode overrides 13 of its 15 colors. |
 
-A file without the block is still valid. The defaults then apply: AA contrast, token colors only, scale-only spacing, corners and type. A tool that does not know Strict sees `strict` as an unknown key, which the format treats as a warning. [The spec page](/spec/) has every field.
+A file without the block is still valid. The defaults then apply: AA contrast, token colors only, scale-only spacing, corners and type. Google's specification does not define a `strict` key and states no rule for unknown top-level keys, so a tool that does not know Strict may ignore it or warn about it. [The spec page](/spec/) has every field.
 
-## How big a good file is
+## How long should a DESIGN.md be?
 
 We ran one script over all 23 themes in the repo. It parses each file with `lintSpec` from `@strictthemes/spec` and counts.
 
@@ -168,7 +170,7 @@ Three things to take from it:
 
 All 23 files have a dark mode. 22 ask for AA contrast and one, Civic, asks for AAA.
 
-## Lint it
+## How do I lint a DESIGN.md?
 
 The linter tells you whether the file is well formed and whether its own components are readable. Run it on Kiln:
 
@@ -200,11 +202,11 @@ info     token-summary
 broken/DESIGN.md: 1 errors, 1 warnings
 ```
 
-The command exits with code 1, so it can stop a commit or a CI job. The contrast error exists only because `button-primary` names its fill and its text. A color pair that no component uses is not tested, which is a reason to write components even if you never read them again. [Contrast for non-designers](/guides/contrast-for-non-designers/) explains the 4.5:1.
+The command exits with code 1, so it can stop a commit or a CI job. The contrast error exists only because `button-primary` names its fill and its text. A color pair that no component uses is not checked, which is a reason to write components even if you never read them again. [Contrast for non-designers](/guides/contrast-for-non-designers/) explains the 4.5:1.
 
-## The same file, as code and as a page
+## Can a DESIGN.md become CSS?
 
-The tokens are data, so they convert. This prints Kiln as a Tailwind CSS 4 theme (shortened here):
+The tokens are data, so they convert. This prints Kiln as a Tailwind CSS 4 theme, which is an `@theme` block of CSS variables ([Tailwind's documentation](https://tailwindcss.com/docs/theme)), shortened here:
 
 ```bash
 npx @strictthemes/spec export DESIGN.md --format tailwind
@@ -232,11 +234,11 @@ npx @strictthemes/spec export DESIGN.md --format tailwind
 }
 ```
 
-The other formats are `shadcn`, `shadcn-css`, `nuxt-ui` and `dtcg` (the W3C design tokens JSON). The theme pages on this site are drawn from the same file: the swatches, the type samples, the rules and the guidance on Kiln's page all come out of its `DESIGN.md`.
+The other formats are `shadcn`, `shadcn-css`, `nuxt-ui` and `dtcg` (the Design Tokens Community Group's JSON format, version 2025.10, a stable community specification and not a W3C standard; see the [specification](https://www.designtokens.org/tr/2025.10/format/)). The theme pages on this site are drawn from the same file: the swatches, the type samples, the rules and the guidance on Kiln's page all come out of its `DESIGN.md`.
 
 ![The top of the Kiln theme page on strictthemes.com: the theme's name and description on a clay-colored page, an install command, links to DESIGN.md and its exports, and a row of links to preview, colors, typography, shape and space, rules and guidance.](/guides/what-is-design-md/kiln-theme-page.png "The same file, rendered: Kiln's page on this site, in Kiln's own colors and fonts.")
 
-## A small one to copy
+## What does a minimal DESIGN.md look like?
 
 This file is 45 lines and lints with 0 errors and 0 warnings. Change the values and the sentences to yours.
 
@@ -290,12 +292,38 @@ Blue is for the one main action on a view. Grey text is for captions only.
 
 The linter prints three notes for it: five sections are not present, `border` is used by no component, and the token counts. None stops it passing. It has no dark mode, and it is missing most of its prose. Treat it as the skeleton to fill, not a finished theme.
 
-## What the file cannot do
+## What can a DESIGN.md not do?
 
 - **It does not enforce itself.** The linter checks the file. Whether a page follows it is a second job, done by [Strict Check](/guides/strict-check-in-ci/) against the code and the rendered pages.
 - **Nothing checks the prose.** "One primary button per view" is read by the agent and by you. The tools check the numbers, not the sentences.
 - **It does not load fonts.** The file names font families. Every export ends each family in a generic fallback, and the project still has to add the font files.
 - **It is not loaded on its own.** An agent reads it only if something tells it to. [DESIGN.md, AGENTS.md and Cursor rules](/guides/design-md-agents-md-rules/) covers where that instruction goes.
+
+## FAQ
+
+### What is a DESIGN.md file?
+
+A Markdown file in the project root with two halves. The YAML front matter holds design tokens: colors, text styles, corner sizes, spacing steps and component pairings. The prose below it says what each is for. An agent reads it before building, and a program can check the result afterwards.
+
+### Who created the DESIGN.md format?
+
+Google Labs published it in 2026, in the open `google-labs-code/design.md` repository, and it is marked `alpha`. Strict uses it unchanged and adds a `strict` block for rules.
+
+### Is DESIGN.md the same as AGENTS.md?
+
+No. `AGENTS.md` is a README for agents: build commands and conventions, read in every session. `DESIGN.md` holds the design values and rules, and it is read when `AGENTS.md` or a skill points to it. [DESIGN.md, AGENTS.md and Cursor rules](/guides/design-md-agents-md-rules/) sorts the two.
+
+### How long should a DESIGN.md be?
+
+Under 200 lines, with about 500 words of prose. The 23 themes here run from 177 to 191 lines and from 414 to 664 words of prose.
+
+### Can I turn a DESIGN.md into Tailwind or shadcn code?
+
+Yes. `npx @strictthemes/spec export DESIGN.md --format tailwind` prints a Tailwind CSS 4 `@theme` block, and the other formats are `shadcn`, `shadcn-css`, `nuxt-ui` and `dtcg`. [Install a shadcn theme](/guides/install-a-shadcn-theme/) shows the shadcn route.
+
+### Does a DESIGN.md need a strict block?
+
+No. A file without it is still valid, and the defaults apply: AA contrast and token colors, scale spacing, corners and type. The block sets how closely the built UI must follow the tokens.
 
 ## Next
 

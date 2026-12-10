@@ -3,10 +3,12 @@ title: "Keep an agent on your design: Strict Check in CI"
 description: Run Strict Check on every pull request, so a 13px label or a grey that is nearly your grey fails the job before a person has to spot it.
 kind: How to
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
+
+**Quick answer:** Add the `strictthemes/strictthemes@v1` action to a workflow that runs on `pull_request`, after `npm ci` and `npm run build`, with `dist: dist` and the pages in `paths`. The job fails (exit code `1`) when any rendered or source value is off your `DESIGN.md`, and passes with exit code `0`. Get a pass on your machine first, then add the job. The full workflow is in step 5, and GitLab CI is covered too. The action versions below (`checkout`, `setup-node` and `upload-artifact` at v7) were re-read on 10 December 2026 and are the current majors.
 
 A pull request from a coding agent reads well in the diff. `gap-6` became `gap-5`, a label got `text-[13px]`, a border got a hex value. Nothing looks wrong, and a reviewer cannot see 13px against 12px in a line of class names. The drift shows in the browser, a few pixels at a time, and after ten such pull requests the product no longer looks like its design.
 
@@ -14,7 +16,7 @@ The fix is to stop asking people to see it. A check that measures the built page
 
 ![A loop of five steps: an agent opens a pull request, CI builds the project, the check measures the pages, a report comes out with exit code 0, 1 or 2, and the fix is pushed, which starts the job again. Exit code 0 leaves the loop as ready to merge.](/guides/strict-check-in-ci/loop.svg "The loop. Steps 2 to 4 run without a person.")
 
-## 1. Have a DESIGN.md with a strict block
+## 1. What do I need before I add the job?
 
 The check needs something to check against. That is a `DESIGN.md` in the project's root: a file that lists the design's tokens (its named colors, text sizes, spacing steps and corners) and ends its front matter with a `strict` block, the part that says which values are allowed.
 
@@ -22,7 +24,7 @@ If you have none, [measure one from your live site](/guides/design-md-from-your-
 
 The example here is a test project: a pricing page for a pottery studio in a shadcn, Vite and Tailwind 4 project. Its spec has ten colors, five text sizes, six spacing steps and three corners.
 
-## 2. Run it on your machine first
+## 2. How do I run Strict Check locally first?
 
 A CI job that fails on its first run for forty old reasons teaches nobody anything. Get to a pass locally, then add the job.
 
@@ -68,7 +70,7 @@ The exit code is what a CI job reads:
 
 We timed it on a Mac with Chrome. Eight runs on this one page took between 3.7 and 10.8 seconds each, with `npx` starting the package included. The source check alone took 1.3 seconds.
 
-## 3. See what a drift looks like
+## 3. What does design drift look like?
 
 To have something to catch, we made five changes to the plan cards in a copy of the project, each of a kind an agent makes when asked to "tidy the cards":
 
@@ -88,7 +90,7 @@ Here are the two pages. Try to find all five before you read on.
 
 The badge is easy. The rest is not, and this is one page seen side by side, which a reviewer never gets.
 
-## 4. Read a failing report
+## 4. How do I read a failing report?
 
 The same command on the drifted copy exits with `1` and prints this (shortened):
 
@@ -176,7 +178,7 @@ And one finding:
 }
 ```
 
-## 5. Add the job
+## 5. How do I add the job to GitHub Actions or GitLab CI?
 
 ### GitHub Actions
 
@@ -249,11 +251,11 @@ strict-check:
     expire_in: 1 week
 ```
 
-### The browser on the runner
+### Is there a browser on the CI runner?
 
-The rendered check uses the Chrome or Edge already on the machine, or the Chromium a Linux system installs from its own packages. It downloads nothing. GitHub's `ubuntu-latest` runner has Chrome. A bare `node:24` image has no browser, which is why the GitLab job installs one; the check's README puts that at about a minute. With no browser at all the check exits with `2`.
+The rendered check uses the Chrome or Edge already on the machine, or the Chromium a Linux system installs from its own packages. It downloads nothing. GitHub's `ubuntu-latest` runner has Chrome: the runner-images repository lists Google Chrome 158 and Chromium 158 on its Ubuntu 26.04 image, which `ubuntu-latest` maps to as of 10 December 2026, and Node 24 among its cached tool versions. A bare `node:24` image has no browser, which is why the GitLab job installs one; the check's README puts that at about a minute. With no browser at all the check exits with `2`.
 
-## 6. Fix, and push again
+## 6. How do I fix a failing job?
 
 Every error in the report names the value that is allowed, so the fix is mechanical: `gap-5` back to a step on the scale, the hex colors back to their tokens, the size back to one of the five. After reverting the five changes in the copy, the same command printed:
 
@@ -263,7 +265,7 @@ Passed: 100% of 3389 measured values follow the theme. 0 errors, 0 warnings.
 
 If the agent that opened the pull request can read the job's output, give it the report and let it fix its own work. The repo has a [skill](https://github.com/strictthemes/strictthemes/blob/master/skills/strict-check/SKILL.md) that tells an agent how to read the report and what it must not do to get a pass.
 
-## 7. Decide what to leave out
+## 7. How do I leave something out on purpose?
 
 Some things are off the design on purpose: a swatch of another palette, a third-party embed, a type specimen. There are three ways to leave something out.
 
@@ -287,7 +289,7 @@ It passes. Two things give it away: the "Not checked, on request" line, and the 
 - **Watch the count of measured values.** A page that gains UI and loses measured values has had something hidden.
 - **An ignore is fair when the thing is not yours to restyle** or is meant to show another design. It is cheating when it covers UI the pull request just added.
 
-## What it does not cover
+## What does Strict Check in CI not cover?
 
 - **Pages behind a login,** and anything that needs data from a server, are not opened. The source check still reads their code. For the rendered check, build a state that needs no sign-in, such as a static preview or a story page, and point `--path` at it.
 - **Only `/` is opened by default.** Add each page that matters to `paths`.
@@ -296,7 +298,7 @@ It passes. Two things give it away: the "Not checked, on request" line, and the 
 - **A wrong font that is still one of yours passes.** In the drift above, the label also lost its mono font, because the `text-label` class carried it. The check did not report that: the font it fell back to is one the spec declares.
 - **We could not run GitHub Actions for this guide.** The workflow above is the one in the check's README, and that README says the example has not been run as written. The action's script was run by hand on the drifted copy: it exited with `1`, wrote both reports and the summary, and set `passed=false`. The project's own workflow uses the action on its own site, on every pull request and on `master`.
 
-## After it ships
+## What happens after the merge?
 
 Everything above happens before a merge. The check tells you the page is on the design when the job runs. It says nothing about the page a week later: whether it is up, how fast it answers, whether its certificate is about to run out.
 
@@ -304,8 +306,32 @@ That is a second kind of watch, and it runs against the live address, not the bu
 
 The two fit together. CI answers "is this change right" once, on the pull request. A monitor answers "is the site still there" all the time.
 
+## FAQ
+
+### How do I run Strict Check in GitHub Actions?
+
+Save a workflow with `on: pull_request` that checks out the code, sets up Node, runs `npm ci` and `npm run build`, then uses `strictthemes/strictthemes@v1` with `dist: dist`. Step 5 has the whole file.
+
+### What do the exit codes mean?
+
+`0` means no errors (warnings may be listed), `1` means at least one error, and `2` means the check could not run: no spec, a spec with errors, no build or no browser. CI fails on `1` and `2`.
+
+### Does the runner need a browser installed?
+
+GitHub's `ubuntu-latest` image already has Chrome. A bare `node:24` image in GitLab CI has none, so the example installs Chromium first.
+
+### How long does the check take?
+
+On one page, eight local runs took between 3.7 and 10.8 seconds each, including `npx` start-up. The source check alone took 1.3 seconds.
+
+### Can an agent switch the check off to turn the job green?
+
+It can, with `strict-ignore`, `data-strict-ignore` or `--exclude`. The report then says "Not checked, on request" and the count of measured values falls, so review every new ignore like a design change. See step 7.
+
 ## Next
 
 - [Strict Check's README](https://github.com/strictthemes/strictthemes/tree/master/packages/check#readme): every rule, and what the check does not see yet.
 - [Make a DESIGN.md from a site you already have](/guides/design-md-from-your-site/), if you have no spec to check against.
+- [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/): run the check on a deployed page too.
+- [Dark mode with tokens in Tailwind 4](/guides/dark-mode-with-tokens-tailwind-4/): what the two-mode check catches.
 - [Give your coding agent a design skill](/guides/design-skill-for-your-agent/), so fewer pull requests fail in the first place.

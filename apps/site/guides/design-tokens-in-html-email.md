@@ -3,16 +3,30 @@ title: Carry your design tokens into HTML email
 description: Turn a DESIGN.md into a sheet of literal values, have your agent write a receipt email from it, and check the result. With real reports, a contrast table and a dark mode.
 kind: How to
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
 
 Your product's pages follow its `DESIGN.md`. Then a coding agent writes the welcome email, the receipt and the password reset, and they come out in another look: `#333` text, a 14px body, a blue button nobody chose. The agent did not forget the design. It lost the route to it.
 
-On a web page a token (a named design value, such as `primary`) lives in the CSS once and is used by name. Email HTML has no dependable place to keep a name. [caniemail.com](https://www.caniemail.com/features/css-variables/), which tests mail clients feature by feature, lists CSS variables as not supported in Gmail, Outlook and Yahoo Mail (its data file of 2026-09-16; several of those tests date from 2019 and 2020). So every value is typed out again in every tag, and a value typed again and again by an agent drifts.
+On a web page a token (a named design value, such as `primary`) lives in the CSS once and is used by name. Email HTML has no dependable place to keep a name. [caniemail.com](https://www.caniemail.com/features/css-variables/), which tests mail clients feature by feature, lists CSS variables as not supported in Gmail, Outlook (Windows, Mac, Outlook.com and the apps), Yahoo Mail and AOL, and its estimated support is 45.24% (the feature's test date is 25 February 2020). Apple Mail and Samsung Email support them. So every value is typed out again in every tag, and a value typed again and again by an agent drifts.
 
-This guide gives the agent a sheet of literal values made from the spec, builds a receipt email from it, and checks the email against the same `DESIGN.md` as the site.
+What caniemail lists for the features this guide relies on, as read on 10 December 2026:
+
+| Feature | Apple Mail | Gmail | Outlook for Windows | Outlook.com | Yahoo Mail | caniemail test date |
+| --- | --- | --- | --- | --- | --- | --- |
+| CSS variables | Yes | No | No | No | No | 25 Feb 2020 |
+| `<style>` in the head | Yes | Partial | Partial | Yes | Yes | 27 Jul 2023 |
+| `@font-face` | Yes | No | Partial | No | No | 19 Dec 2023 |
+| `display:flex` | Yes | Yes on web, partial in apps | No | Yes | Yes | 2 Nov 2021 |
+| `border-radius` | Yes | Yes | No | Yes | Partial | 9 Mar 2021 |
+| `prefers-color-scheme` | Yes | No | No | Yes | No | 8 Mar 2023 |
+| `padding` | Yes | Yes | Partial, table cells only | Yes | Yes | 25 Jul 2019 |
+
+To carry tokens into email, resolve every token to a literal value (a hex color, a size in pixels, a font stack with fallbacks) and write it inline on each element. This guide gives the agent a sheet of literal values made from the spec, builds a receipt email from it, and checks the email against the same `DESIGN.md` as the site.
+
+The caniemail claims below were read again on 10 December 2026. The data file still carried its 16 September 2026 date, so nothing changed. The terminal output and screenshots were produced with `@strictthemes/check` 0.7.1 and were not re-run: the npm registry lists 0.7.2 as the latest version since 16 November 2026, and the commands below pin 0.7.1 so you get the same output.
 
 ![A diagram. On the left a DESIGN.md with four tokens: primary #963614, body 16px with line height 1.6, spacing md 16px, rounded md 4px. One arrow leads to a web page, where the values are named once as CSS variables and used by class name. A second arrow leads to an email, where the same values are written out as literals inside a style attribute.](/guides/design-tokens-in-html-email/flow.svg "The same tokens reach a web page by name and an email as literal values")
 
@@ -258,11 +272,11 @@ Contrast is the ratio between the light from the text and from what is behind it
 | Button label | `on-primary` on `primary` | 6.93:1 | 7.09:1 |
 | Footer link | `primary` on `surface` | 6.89:1 | 6.83:1 |
 
-All pass. The footer is the reason to look. It holds the text a sender has to include and would like to keep quiet: the address, why you got this, the link to stop getting it. With no stylesheet to borrow a tested grey from, the grey is typed by hand, and at 12px it gets no large-text allowance. On this card, `#999999` is 2.65:1, `#888888` is 3.29:1, and `#767676`, which just passes on white at 4.54:1, is 4.22:1 and fails. The theme's own `neutral` gives 6.04:1. The link a reader needs most to find should not be the faintest thing in the message.
+All pass. The footer is the reason to look. It holds the text a sender has to include and would like to keep quiet: the address, why you got this, the link to stop getting it. With no stylesheet to borrow a vetted grey from, the grey is typed by hand, and at 12px it gets no large-text allowance. On this card, `#999999` is 2.65:1, `#888888` is 3.29:1, and `#767676`, which just passes on white at 4.54:1, is 4.22:1 and fails. The theme's own `neutral` gives 6.04:1. The link a reader needs most to find should not be the faintest thing in the message.
 
 ## 5. Add a dark mode
 
-A reader's device may be in dark mode, and a mail client can respond in more than one way: leave the email alone, apply the dark styles the email brings, or change the colors itself. Which client does which changes over time. We tested none of them for this guide.
+A reader's device may be in dark mode, and a mail client can respond in more than one way: leave the email alone, apply the dark styles the email brings, or change the colors itself. Which client does which changes over time. We did not run any of them for this guide.
 
 What you control is the second case. The spec has dark values for every color, and the sheet lists them. Put them in one `style` block in the head, in a media query that applies when the reader's system asks for dark, with a class on each element that changes:
 
@@ -281,7 +295,7 @@ What you control is the second case. The spec has dark values for every color, a
 </style>
 ```
 
-`!important` is needed because an inline style otherwise beats a rule in a `style` block.
+`!important` is needed because an inline style otherwise beats a rule in a `style` block. Keep the block small: caniemail's notes say Gmail on the web limits the size of a `<style>` tag to 16 KB and does not support `<style>` inside the body.
 
 In Chrome with the color scheme set to dark, the email without this block is the same picture as the light one, byte for byte. With it:
 
@@ -315,7 +329,7 @@ Where this block applies is not yours to decide. caniemail lists `prefers-color-
 
 Two things decide whether the email works, and neither can be measured from a file on your machine: how real clients draw it, and whether it arrives at all. Any pre-send test should cover how the email looks in the clients your readers use, in light and dark, whether your sending domain passes SPF, DKIM and DMARC (the DNS records that let a receiving server confirm the mail is from you), whether its content or sender trips spam filters or blacklists, and whether the links, alt text and plain-text part are in order.
 
-One tool of this kind is [Unspam](https://unspam.email/). Its home page describes a free email spam checker. The page gives you a testing address that is unique to your session, you send your email to that address from the platform you really send from, and it returns a spam score from 0 to 100, which the page says is calculated from authentication (SPF, DKIM, DMARC), sender reputation, blacklists and content signals. The same page shows an accessibility scan with contrast and alt text among its checks, and says the result includes previews of the email in more than 60 clients and devices, dark mode included. We did not send the receipt through it: this is what its pages say.
+One tool of this kind is [Unspam](https://unspam.email/). Its home page describes a free email spam checker. The page gives you a testing address that is unique to your session, you send your email to that address from the platform you really send from, and it returns a spam score from 0 to 100, which the page says is calculated from authentication (SPF, DKIM, DMARC), sender reputation, blacklists and content signals. The same page shows an accessibility scan with contrast and alt text among its checks, and says the result includes previews of the email in 55+ clients and devices, dark mode included (the page said more than 60 when we first wrote this guide, and its pricing page said 55+ on 10 December 2026). Its pricing page lists a free plan with 5 spam tests and 3 device previews a month, and one preview is one render on one device, so a test across many devices uses up the allowance quickly. We did not send the receipt through it: this is what its pages say.
 
 Send the test from the system that will send the real email. A test sent from your own mailbox tests your mailbox.
 

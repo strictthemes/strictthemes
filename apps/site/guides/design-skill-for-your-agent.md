@@ -3,26 +3,28 @@ title: Give your coding agent a design skill
 description: A skill tells a coding agent how to build UI in your design, step by step, and loads only when it is needed. Three ways to get one, and what one test of a skill taught.
 kind: How to
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
+
+**Quick answer:** A design skill is a folder with a `SKILL.md` file: a name, a description that says when to use it, and the steps for building UI in your design. There are three ways to get one: take a theme's ready skill with `curl`, generate one from your live site with `npx @strictthemes/check generate <url> --skill`, or write one by hand from the template in step 2. Write the description in the words of a request, because it decides whether the skill is ever opened.
 
 A `DESIGN.md` tells a coding agent what your design is: these colors, these sizes, these corners. It does not tell the agent what to do with a project that has none of them in its code yet, which font package to load under which name, or when to stop and ask. Left to work that out, an agent guesses, and the guesses are where a page goes off the design.
 
 A skill fills that gap. It is the procedure that goes with the spec. This guide shows what a skill is made of, three ways to get one for your design, and what one test of a generated skill showed about what a skill has to say.
 
-## 1. Know what a skill is
+## 1. What is a skill for a coding agent?
 
 A skill is a folder with a file named `SKILL.md` in it. The file has three parts:
 
-- **A name.** The same as the folder's name.
-- **A description.** One or two sentences that say what the skill is for and when to use it.
+- **A name.** The same as the folder's name. The [Agent Skills specification](https://agentskills.io/specification) allows up to 64 characters: lowercase letters, numbers and hyphens, with no leading, trailing or doubled hyphen.
+- **A description.** One or two sentences that say what the skill is for and when to use it. The specification caps it at 1,024 characters.
 - **The procedure.** Plain Markdown: steps, rules, a command to run at the end.
 
 ![A SKILL.md file drawn as five bands, each with a label beside it. The name, then the description, marked as the trigger that decides whether the rest is read, then the steps, the rules and stop conditions, and last the check, a command that says done or not.](/guides/design-skill-for-your-agent/skill-parts.svg "The parts of a skill. The description is the part that decides whether the rest is read.")
 
-A coding agent that supports skills reads each skill's name and description at the start of a session, and opens the rest of the file only when a task matches the description. That is the difference from an instruction file such as `AGENTS.md`, which is loaded whole into every session:
+A coding agent that supports skills reads each skill's name and description at the start of a session, and opens the rest of the file only when a task matches the description. The specification calls this progressive disclosure: about 100 tokens of metadata per skill at startup, the full body when the skill is activated, and its recommended size for the body is under 5,000 tokens and 500 lines. That is the difference from an instruction file such as `AGENTS.md`, which is loaded whole into every session:
 
 | | Instruction file | Skill |
 |---|---|---|
@@ -35,7 +37,7 @@ A design procedure fits the second column. It is long, and an agent fixing a dat
 
 Where the folder goes depends on the tool. The commands below write to `.claude/skills/<name>/SKILL.md` in the project, which is one common place. Check where your tool reads skills from, or paste the file's text into its instruction file as a fallback.
 
-## 2. Pick one of three ways to get one
+## 2. How do I get a design skill?
 
 | Way | When it fits | Length |
 |---|---|---|
@@ -144,7 +146,7 @@ What each part is for:
 - **A stop condition:** the line that begins "Need a value". Without it, an agent that lacks a color makes one up.
 - **The check:** a command with a pass or fail, so "done" is not the agent's opinion.
 
-### Writing the description so it triggers
+### How do I write the description so the skill triggers?
 
 The description is all the agent sees when it decides whether to open the skill. Three things make it work:
 
@@ -154,7 +156,7 @@ The description is all the agent sees when it decides whether to open the skill.
 
 A description such as "Design guidelines for Acme" names a topic and no occasion. It will sit unread.
 
-## 3. See what one test showed
+## 3. What did one test of a generated skill show?
 
 The generated skill has been put to one real test, and it is worth reading closely, because the skill changed after it.
 
@@ -208,9 +210,9 @@ The lesson is a division of labor:
 
 A value in the skill is a copy, and copies go stale. The generated skill says so itself: "If this list and `DESIGN.md` differ, the spec is right."
 
-## 4. Test your own skill
+## 4. How do I test my own skill?
 
-A skill reads as complete to the person who wrote it. Test it the way the generated one was tested:
+A skill reads as complete to the person who wrote it. Try it the way the generated one was tried:
 
 1. **Start a fresh session** in a copy of the project, so the agent knows nothing you told it earlier.
 2. **Give it one small task and do not name the skill:** "Add a FAQ section to the pricing page." If the skill is not opened, the description is the problem. Fix that first.
@@ -220,15 +222,39 @@ A skill reads as complete to the person who wrote it. Test it the way the genera
 
 Stop when the list of guesses is short and none of them shows on the page.
 
-## What a skill cannot do
+## What can a skill not do?
 
 - **It does not enforce anything.** A skill is advice the agent can skip or half-follow. The check is what holds; run it [in CI](/guides/strict-check-in-ci/) as well.
 - **It may never load.** A task that does not match the description goes ahead without it.
 - **A generated skill knows no layout.** It is written from measured values, so it has no container width and no page structure until you add them.
 - **Skill support differs between tools,** and so does the folder they read. The skills here are plain Markdown, so the text can go wherever your tool reads instructions.
 
+## FAQ
+
+### What is a SKILL.md file?
+
+It is a Markdown file with a `name` and a `description` in its front matter, followed by instructions. A coding agent reads the name and description at the start and loads the rest when a task matches.
+
+### What is the difference between a skill and AGENTS.md?
+
+An instruction file such as `AGENTS.md` is loaded in full into every session, so it should stay short. A skill loads its body only when needed, so it can be as long as the procedure requires. See the table in step 1 and [DESIGN.md, AGENTS.md and Cursor rules](/guides/design-md-agents-md-rules/).
+
+### How long can a skill description be?
+
+Up to 1,024 characters under the Agent Skills specification. Use the space to say when the skill applies, in the words people use in requests.
+
+### Do all coding tools read skills from the same folder?
+
+No. The commands in this guide write to `.claude/skills/<name>/SKILL.md`, one common place; other tools read other folders. The file is plain Markdown, so you can paste it into your tool's instruction file instead.
+
+### Can I generate a design skill from my existing site?
+
+Yes, with the `generate` command and the `--skill` option in step 2, part B. It took 20 seconds on the example here and wrote a skill of 701 words.
+
 ## Next
 
 - [DESIGN.md, AGENTS.md and Cursor rules](/guides/design-md-agents-md-rules/): what goes in which file.
 - [Keep an agent on your design: Strict Check in CI](/guides/strict-check-in-ci/): the check that holds when the skill is skipped.
+- [Make a DESIGN.md from a site you already have](/guides/design-md-from-your-site/): the spec half of the generate command.
+- [Use a DESIGN.md with Bootstrap](/guides/design-md-with-bootstrap/): the same idea for a Bootstrap project.
 - [The themes](/themes/): each has a ready skill, a spec and page prompts.

@@ -3,10 +3,12 @@ title: Put an agent-built page online, then check the live address
 description: Take a page from a dist folder to a public address, then measure the live page against its DESIGN.md, because what a host serves is not always what you built.
 kind: How to
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
+
+**Quick answer:** Build the project, check the `dist` folder with `npx @strictthemes/check --dist dist`, upload the contents of `dist` to a static host, then run the same check against the live address with `--url`. Compare the number of measured values with the local run: in our experiment a blank page passed with 22 values against 3,306 for the working one, and missing font files passed unnoticed. Vite builds need `base: "./"` if the site will sit in a subfolder.
 
 Your coding agent built a page and it looks right on your machine. That proves less than it seems. The page a visitor gets comes from another computer, from a folder you did not choose, through a cache you do not control. A stylesheet that loaded from `/assets/` on your machine may not exist at that address on the host.
 
@@ -16,7 +18,7 @@ So this guide has two halves. The first puts a built folder online. The second o
 
 The example is a test project: a pricing page for a pottery studio, in a shadcn, Vite and Tailwind 4 project, with a `DESIGN.md` in its root. A `DESIGN.md` is the file that lists a design's colors, text sizes, spacing steps and corners, and says which values are allowed. If you have none, [make one from a site you already have](/guides/design-md-from-your-site/) or take one of the [themes](/themes/).
 
-## 1. Build, and check the built folder
+## 1. How do I check the build before it goes online?
 
 Build the project, then check the build before it goes anywhere.
 
@@ -52,7 +54,7 @@ Write down the number of measured values. Of the 3,389 here, 83 come from readin
 
 Note how `--dist` works: it serves the folder at the root of a local address and opens `/`. That is one way to host the folder. Your host may do it another way.
 
-## 2. Know what a static host needs
+## 2. What does a static host need?
 
 A static host is a server that sends your files as they are, with no program running behind them. It needs very little, and each thing it needs is a place where a deploy can go wrong.
 
@@ -62,7 +64,7 @@ The host serves a folder. The file it sends for the address `/` is `index.html`.
 
 ### Asset paths that fit where the folder sits
 
-The built `index.html` points at its stylesheet and script. How it points at them decides where the site can live. Vite has an option for this, `base`. We built the test project twice, once as it was and once with one line added to `vite.config.ts`:
+The built `index.html` points at its stylesheet and script. How it points at them decides where the site can live. Vite has an option for this, `base`. Its [documentation](https://vite.dev/guide/build#public-base-path) accepts an absolute path such as `/my/public/path/`, or `"./"` or an empty string for paths relative to each file. We built the test project twice, once as it was and once with one line added to `vite.config.ts`:
 
 ```ts
 export default defineConfig({
@@ -92,7 +94,7 @@ A single-page app has one `index.html` and draws every route with JavaScript. Th
 
 Most hosts give you an address on their own domain first and let you connect your own later. The two can differ in exactly the way above: one puts your site at the top of a domain, another in a subfolder. Check the address your visitors will use, and check it over `https://`, because a page served over HTTPS has its plain `http://` stylesheets and scripts blocked by the browser.
 
-## 3. Put it online
+## 3. How do I put the built folder online?
 
 Any static host has to do three things: take the contents of your built folder, serve them over HTTPS at an address, and send `index.html` for `/`. If yours is a single-page app with routes, it must also offer the fallback from step 2.
 
@@ -119,7 +121,7 @@ unzip -l site.zip
 
 `index.html` is on the first line with no folder in front of it. That is what you want.
 
-## 4. Check the live address
+## 4. How do I check the live address?
 
 Now run the check against the address, from the project's folder:
 
@@ -172,7 +174,7 @@ Timed on a Mac with Chrome, with `npx` starting the package included:
 
 Each page is loaded four times: two color modes, two widths. Over a network that is most of the difference.
 
-## 5. See what a live check catches
+## 5. What does a live check catch, and what does it miss?
 
 To have deploy faults to look at, we served copies of the built test project from a local address in three faulty ways and ran the step 4 command against each. The local address stands in for a deployed one: the check does not know the difference, and neither does the browser.
 
@@ -247,7 +249,7 @@ The check passed, with all 3,306 values on the theme. It reads the font the styl
 | Right layout, wrong letters | Font files missing | Passed, same count. Not detected |
 | "Not found" on a deep address | No single-page-app fallback, or `index.html` one folder too deep | "could not run: ... answered 404", exit code `2` |
 
-## 6. Keep it checked
+## 6. How do I keep checking after every deploy?
 
 Each new deploy can break the address again, so run the same command after every one. The project's GitHub Action takes the live address in its `url` input, in place of `dist`, and the pages in `paths`:
 
@@ -263,7 +265,7 @@ Each new deploy can break the address again, so run the same command after every
 
 Because of fault 1, a job that only reads the exit code is not enough. Add `--report live.json` and compare its `checked` field with the number from your local run. In the experiment that field was 22 for the white page and 3,306 for the working one.
 
-## What it cannot do
+## What can the live check not do?
 
 - **Pages behind a login** are not opened. Check a public page, or a preview that needs no sign-in.
 - **A site that blocks headless browsers** may answer the check with an error page or a challenge. We did not test against such a site.
@@ -272,8 +274,31 @@ Because of fault 1, a job that only reads the exit code is not enough. Add `--re
 - **It does not check links, images or forms.** A broken link in a subfolder deploy is outside what it measures.
 - **The live example in step 4 is this site, not the test project.** The faults in step 5 were reproduced at a local address, not on a host.
 
+## FAQ
+
+### Why does my site look different after I deploy it?
+
+The host serves files from its own folder, through its own cache, at its own address. An absolute asset path such as `/assets/index.css` breaks in a subfolder, a stale cache can name a stylesheet that is gone, and font files can fail to load. Step 5 reproduces each one.
+
+### How do I check a live website against my DESIGN.md?
+
+Run `npx @strictthemes/check --spec DESIGN.md --url https://your-site.example --no-source`, adding `--path` for each page. It opens the page in light and dark mode at 1280px and 375px.
+
+### Can a check pass on a blank page?
+
+Yes. A page with nothing on it breaks no rule, so the check passed with exit code `0`. Compare the count of measured values with the local run: 22 against 3,306 in the example.
+
+### Why do I get a 404 when I reload a page on my static site?
+
+A single-page app has one `index.html`, and addresses such as `/plans` have no file. The host needs a single-page-app fallback that sends `index.html` for them.
+
+### Does the check see missing fonts?
+
+No. It reads the font the stylesheet asks for, not the one the browser drew. Look at the page, or look for failed font requests in the browser's network panel.
+
 ## Next
 
 - [Keep an agent on your design: Strict Check in CI](/guides/strict-check-in-ci/), to run the check on every pull request and after each deploy.
+- [Dark mode with tokens in Tailwind 4](/guides/dark-mode-with-tokens-tailwind-4/): make sure the live page is right in both modes.
 - [Make a DESIGN.md from a site you already have](/guides/design-md-from-your-site/), if the live site has no spec yet.
 - [Strict Check's README](https://github.com/strictthemes/strictthemes/tree/master/packages/check#readme): every option, including `--url`, `--path` and `--report`.

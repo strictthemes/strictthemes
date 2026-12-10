@@ -3,16 +3,18 @@ title: "AI slop in UI: the tells, and how to check for them"
 description: Ten signs that a page was generated and never designed, why coding agents produce them, which ones a machine can measure, and a review checklist that needs no tool.
 kind: Explained
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
+
+The ten tells of AI-generated UI are a purple-to-pink gradient, emoji as icons, cards inside cards, glowing colored shadows, everything fully round, a new grey for every element, text sizes that nearly match, centered everything, off-scale spacing and low-contrast grey text. Nine of them can be measured by a program once a design file lists the allowed values; centering and the quality of the copy need a person.
 
 "AI slop" is the name people give to output that was generated and never looked at. In UI it has a look you can spot from across the room: a purple gradient, a rocket emoji, three rounded cards in a row, everything centered. The page works. It also looks like every other page made the same way.
 
 This guide names ten tells, says where each comes from, and separates the ones a program can measure from the ones that need a person. To have something real to measure, we wrote a small page that contains all ten on purpose, ran Strict Check on it, fixed it, and ran the check again. The page is ours and made up for this guide. It is nobody's real site.
 
-## Why agents produce the same page
+## Why do AI coding agents produce the same page?
 
 A coding agent with no design to follow still has to pick a color, a size and a radius for every element. It picks the likeliest one. The likeliest value is the one that appears most often in the code it learned from, and that is a narrow set: a utility framework's default palette, its default text sizes, its largest shadow, the landing-page layout of a thousand templates.
 
@@ -23,7 +25,7 @@ Two things follow from that.
 
 So the cure is not "have better taste". It is to give the agent a short list of allowed values, and to check the result against the list.
 
-## The ten tells
+## What are the ten tells of AI-generated UI?
 
 ![The made-up landing page with ten numbered markers: a gradient heading and buttons, emoji icons, a box inside each card, a glowing button, pill shapes, several greys, close text sizes, centered text, uneven spacing and faint captions.](/guides/ai-slop-ui-tells/tells.png "The page we wrote for this guide, with every tell marked. The numbers match the table below.")
 
@@ -42,7 +44,7 @@ So the cure is not "have better taste". It is to give the agent a short list of 
 
 One tell alone proves nothing. A real designer may use a gradient. The look comes from several at once, and from the sameness under them: tells 6, 7 and 9 are one fault, a page with no system, seen in color, type and space.
 
-## What a machine can measure, and what it cannot
+## Which AI slop tells can a tool measure?
 
 Nine of the ten can be measured once you have a list of allowed values to compare against. That list is the job of a `DESIGN.md`: one file with the project's colors, text sizes, spacing steps and corners, and a `strict` block that says only those are allowed. Strict Check reads that file and checks two things: the source code as text, and the built page in a headless browser, where it reads what the browser computed for every visible element.
 
@@ -58,13 +60,13 @@ This is how each tell is detected. We read it from the check's source, `evaluate
 | Close text sizes | `type-off-scale` | Every font size has to be one of the spec's sizes. |
 | Off-scale spacing | `spacing-off-scale` | Every padding, margin and gap has to be a step of the spacing scale. |
 | Too round | `radius-off-scale` | Every corner has to be one of the spec's radii. A box whose radius is half its shorter side or more is a "full round" and passes only up to the size the spec allows. |
-| Faint text | `contrast` | Text against the color behind it: 4.5:1, or 3:1 for large text, at WCAG AA. |
+| Faint text | `contrast` | Text against the color behind it: 4.5:1, or 3:1 for large text, at [WCAG AA](https://www.w3.org/TR/WCAG22/#contrast-minimum). |
 
 The four `tell-` rules are switched on by the spec. All 23 themes in this repo set `purple-gradient` and `emoji-icons` to `error`. All but Strict One set `glow-shadows` to `error`, and all but Recital set `nested-cards` to `warn`. The scales are short on purpose: every one of the 23 has exactly five text sizes, five to seven spacing steps and one to three corner sizes. (Counted with a script over the themes' `strict` blocks.)
 
 Centering is the one in the list with no rule at all. More on that below.
 
-## The check, run on the page
+## What does the check report on a sloppy page?
 
 The page is plain HTML and one stylesheet, in a folder `site`, with the Strict One theme's `DESIGN.md` beside it. Strict One allows twelve colors, five text sizes (12, 16, 24, 36, 56px), five spacing steps (4, 8, 16, 32, 64px) and corners of 0, 2 and 4px.
 
@@ -131,7 +133,7 @@ Failed: 34.4% of 633 measured values follow the theme. 78 errors, 11 warnings.
 
 Among the lines cut are six `tell-emoji` errors, one for each emoji, which this page does not print. The numbers that describe the page best: all 158 measured spacing values were off the scale, in 14 different sizes, and the text used seven greys and twelve sizes where the theme has five sizes and one grey for quiet text.
 
-## What it missed
+## What does the check miss?
 
 Read the report against the picture and four things are absent. This is the part to remember when a check says "passed".
 
@@ -142,7 +144,7 @@ Read the report against the picture and four things are absent. This is the part
 
 Two smaller ones. In a first draft the inner box was about 70px tall and was not counted as a card, because of the 80px floor; we made it taller to show the rule. And four near-white greys such as `#f3f4f6` were treated as the theme's own colors, because they sit within the color tolerance of one. They got a warning for being written by hand, not an error.
 
-## The same page, held to the theme
+## What does the same page report after the fix?
 
 The fix changed no content structure: the same header, hero, three features and footer. The stylesheet now starts with the theme's tokens as CSS variables, and nothing after that block names a color or a size of its own. Emoji became three line icons. The inner boxes became a line of text above a 1px border. Text aligns to the left edge of the grid.
 
@@ -166,13 +168,13 @@ It measured more than twice as many values as before, mostly because the fixed p
 
 Passing does not make the page good. It makes it consistent, and it removes the ten defaults. Whether the headline says anything is still yours to judge.
 
-## Train the eye too
+## How do I train my eye for design?
 
 A check removes defaults. It cannot tell you what to put in their place, and neither can a list of rules. That comes from looking at a lot of designed work and asking why each choice was made: why this page has one accent and that one has none, why the heading is left-aligned, how much space separates two sections.
 
 A habit that works: once a week, pick one page you admire and write down its text sizes, its spacing steps and its colors, the way a `DESIGN.md` would. You will find a short list every time. For a steady supply of pages and the reasoning behind them, design publications help; [Designmodo](https://designmodo.com/) publishes articles on web and email design with examples, and its yearly trend pieces are a quick way to see what the field is moving toward and away from.
 
-## A review checklist that needs no tool
+## How do I review a page for AI slop without a tool?
 
 Open the page next to this list. Each line takes a few seconds.
 
@@ -190,6 +192,28 @@ Open the page next to this list. Each line takes a few seconds.
 12. **Read the copy.** "All-in-one platform for modern teams" is the same default, in words.
 
 Lines 11 and 12 are the ones no check here does for you.
+
+## FAQ
+
+### What is AI slop in UI?
+
+It is interface output that was generated and never designed or looked at. It shows as a set of defaults: a purple gradient, emoji for icons, boxes inside boxes, a glowing button, pill shapes, centered everything. The page works, and it looks like every other page made the same way.
+
+### How can I tell if a page was made by an AI coding agent?
+
+You cannot tell for certain, and one tell alone proves nothing, because a real designer may use a gradient. Look for several of the ten at once, and for the sameness under them: many greys, many near-identical text sizes and off-scale gaps are one fault, a page with no system. The review checklist above takes a few minutes.
+
+### Can a tool detect AI slop automatically?
+
+Partly. Strict Check measures nine of the ten from the source and the rendered page: gradient, emoji, nested cards, glow, off-token colors, text sizes, spacing, corners and contrast. It has no rule for centering, and it cannot judge whether the headline says anything.
+
+### Is a purple gradient always a sign of AI slop?
+
+No. It is a sign when it is a default that nobody chose. A brand that uses a gradient on purpose can set that tell to `off` in its spec. The check reports the gradient by default because the default is where the problem comes from.
+
+### How do I stop a coding agent from producing the same page?
+
+Give it a short list of allowed values and check the result against the list. [What is a DESIGN.md](/guides/what-is-design-md/) describes the file, [Design tokens for coding agents](/guides/design-tokens-for-coding-agents/) says how to name the values, and [DESIGN.md, AGENTS.md and Cursor rules](/guides/design-md-agents-md-rules/) says where to point the agent at it.
 
 ## Next
 
