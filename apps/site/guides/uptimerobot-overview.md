@@ -3,13 +3,13 @@ title: "UptimeRobot in 2027: free plan, features, pricing and limits"
 description: What UptimeRobot is, its monitor types, the 50-monitor free plan, paid plans and prices, the 2026 fair use policy and other changes, and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
-UptimeRobot is a hosted uptime monitor with a free plan that covers 50 monitors and allows commercial use. Paid plans add faster checks, more monitor types, status pages on your own domain and more alert integrations.
+UptimeRobot is a hosted uptime monitor for websites, servers and cron jobs, for anyone who wants many sites checked cheaply. The free plan covers 50 monitors at 5-minute checks and allows commercial use. Paid plans start at €9 a month billed yearly and add faster checks, more monitor types, status pages on your own domain and more alert integrations.
 
-This guide covers its monitor types, what changed in 2026, the free plan, the paid plans and their prices, and how it compares with a few alternatives. Every fact about UptimeRobot comes from its own pages (pricing, terms, fair use policy, MCP page and announcements blog), checked on 9 December 2026. Prices for the alternatives come from their own pricing pages.
+This guide covers its monitor types, what changed in 2026, the free plan, the paid plans and their prices, and how it compares with a few alternatives. Every fact about UptimeRobot comes from its own pages (pricing, terms, fair use policy, MCP page and announcements blog), checked on 10 December 2026. Prices for the alternatives come from their own pricing pages.
 
 ## What UptimeRobot does, and what changed in 2026
 
@@ -22,11 +22,13 @@ The changes in 2026, from its terms and announcements:
 - **SLA badges** (30 September), a new **Slack app** (12 November) and **per-monitor slow-response thresholds** (25 November).
 - **A hosted MCP server** with 60 tools, on every plan including Free, so ChatGPT, Cursor or another AI assistant can manage monitors.
 
-## The free plan
+## Is UptimeRobot free?
 
-The free plan has 50 monitors checked every 5 minutes, HTTP, keyword, ping and port monitors only, 3 months of history and one basic status page on an UptimeRobot address. Email, SMS, voice call and push alerts are listed for all team members, with SMS and voice credits bought separately on Free, plus five integrations: Google Chat, Discord, Pushover, Pushbullet and Splunk. Slack, Telegram and Microsoft Teams start on Solo. UptimeRobot's terms say the service is available for any use, including commercial use.
+Yes, the free plan costs €0 and covers 50 monitors with no time limit. It has 50 monitors checked every 5 minutes, HTTP, keyword, ping and port monitors only, 3 months of history and one basic status page on an UptimeRobot address. Email, SMS, voice call and push alerts are listed for all team members, with SMS and voice credits bought separately on Free, plus five integrations: Google Chat, Discord, Pushover, Pushbullet and Splunk. Slack, Telegram and Microsoft Teams start on Solo. UptimeRobot's terms say the service is available for any use, including commercial use.
 
-## Pricing
+## How much does UptimeRobot cost?
+
+Paid plans start at €9 a month billed yearly (Solo, 10 monitors) and reach €65 a month for Scale, as shown in euros on 10 December 2026.
 
 | | Free | Solo | Team | Scale |
 | --- | --- | --- | --- | --- |
@@ -60,11 +62,15 @@ Yes. Its terms say it is available for any use, including commercial and busines
 
 ### How much does UptimeRobot cost?
 
-The free plan is €0 for 50 monitors. Solo starts at €9 a month billed yearly, Team is €35 and Scale €65, as shown in euros on 9 December 2026.
+The free plan is €0 for 50 monitors. Solo starts at €9 a month billed yearly, Team is €35 and Scale €65, as shown in euros on 10 December 2026.
 
 ### How often does UptimeRobot check on the free plan?
 
 Every 5 minutes. Solo checks every 60 seconds, Team every 30 and Scale every 15.
+
+### Does UptimeRobot have an API?
+
+Yes, an API is available on every plan. It reached third-party service monitoring on 9 November 2026, alongside the MCP server and CLI.
 
 ### Does UptimeRobot have an MCP server?
 

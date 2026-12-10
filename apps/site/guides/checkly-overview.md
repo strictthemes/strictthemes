@@ -3,13 +3,13 @@ title: "Checkly in 2027: Playwright monitoring as code and pricing"
 description: Checkly in 2027 from its own pages: API and Playwright checks as code, uptime monitors, what changed in 2026, run-based pricing, overage and security.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
 Checkly is monitoring for developers. You write API checks and Playwright browser checks in TypeScript or JavaScript, keep them in Git, and deploy them with a CLI, Terraform or Pulumi, and Checkly runs them from up to 21 locations. It also has simpler uptime monitors, status pages and an AI root-cause tool called Rocky. The free Hobby plan includes 10 uptime monitors and a monthly allowance of check runs, and paid plans start at $24 a month billed yearly.
 
-This guide covers what Checkly does, what changed in 2026, what each plan includes, how overage works and what Checkly says about security. Every fact comes from Checkly's own pages (pricing, docs, changelog and security page), checked on 9 December 2026.
+This guide covers what Checkly does, what changed in 2026, what each plan includes, how overage works and what Checkly says about security. Every fact comes from Checkly's own pages (pricing, docs, changelog and security page), checked on 10 December 2026.
 
 ## What Checkly does
 
@@ -27,11 +27,16 @@ This guide covers what Checkly does, what changed in 2026, what each plan includ
 According to Checkly's changelog, in 2026 it shipped:
 
 - an MCP server, with write access added in September;
-- the GitHub Action, generally available from July;
+- the GitHub Action, from July;
+- gRPC, SSL and traceroute monitors out of beta in July;
+- component-based status pages in September;
+- an AI Assistant on all paid plans and trials in October;
+- Terraform provider v2 and Pulumi v3 in November;
 - CLI 10, with deploy previews, in October;
-- new Terraform and Pulumi providers;
 - visual regression checks;
 - a spending limit on overage for Starter and Team, in November.
+
+Two removals: the Bahrain region (me-south-1) was retired in November, and Agentic Checks stopped running on 1 December.
 
 ## Pricing
 
@@ -46,7 +51,9 @@ According to Checkly's changelog, in 2026 it shipped:
 | Fastest check | 2 minutes | 1 minute | 30 seconds |
 | Raw data kept | 7 days | 7 days | 30 days |
 
-Over the allowance, Starter pays $6.50 per 1,000 browser runs and $2.60 per 10,000 API runs; Team pays $6.25 and $2.50. Hobby is capped. Retries count as runs. Since November 2026, Starter and Team can set a spending limit on overage. Startups under two years old get 30% off and non-profits 50%. Enterprise is custom.
+Starter and Team include 100 and 200 SMS alerts a month (Hobby none), and Team adds 200 phone alerts. AI root-cause runs are 10, 50 and 150 a billing period. A browser check times out at 4 minutes. Extra uptime monitors cost $8 per block of 25.
+
+Over the allowance, Starter pays $6.50 per 1,000 browser runs and $2.60 per 10,000 API runs; Team pays $6.25 and $2.50. Hobby is capped. Retries count as runs. Since November 2026, Starter and Team can set a spending limit on overage; when it is reached, API and browser checks stop until the next period while uptime and heartbeat monitors keep running. Startups under two years old get 30% off and non-profits 50%. Enterprise is custom. Cards (Visa, Mastercard, American Express) are charged through Stripe, upgrades are prorated at once, and downgrades apply at the end of the cycle. The pricing page does not describe how to cancel, and does not state the trial length for Starter and Team.
 
 The thing to model is runs: a browser check every 5 minutes from 2 locations is about 17,000 runs a month, more than Team includes.
 

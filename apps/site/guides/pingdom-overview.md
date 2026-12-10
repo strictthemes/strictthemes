@@ -7,7 +7,7 @@ checked: 2026-12-09
 author: andrian
 ---
 
-Pingdom is SolarWinds' website monitoring service. It checks uptime as often as every minute from a network of 100+ servers, runs scripted transaction checks such as logins and checkouts in a real Chrome browser, measures page speed, and sells real-user monitoring as a separate product. You size each product on a slider, from €14.33 a month billed yearly. SolarWinds itself was acquired by Turn/River Capital in April 2025.
+Pingdom is SolarWinds' website monitoring service for teams that need scripted browser checks and real-user data, with no free plan, only a 30-day free trial. It checks uptime as often as every minute from a network of 100+ servers, runs scripted transaction checks such as logins and checkouts in a real Chrome browser, measures page speed, and sells real-user monitoring as a separate product. You size each product on a slider, from €14.33 a month billed yearly. SolarWinds itself was acquired by Turn/River Capital in April 2025.
 
 This guide covers what Pingdom does, how its pricing works, its security claims and how it compares with a few alternatives. Every fact about Pingdom comes from Pingdom's and SolarWinds' own pages (pricing, product pages, newsroom and trust center), checked on 9 December 2026. Prices for the alternatives come from their own pricing pages.
 
@@ -20,16 +20,16 @@ This guide covers what Pingdom does, how its pricing works, its security claims 
 - **Alerts** by email, SMS and push to iOS or Android, plus integrations with Slack, PagerDuty, OpsGenie and VictorOps. You can delay an alert by up to an hour and resend it up to four times.
 - **Public status pages and shareable reports**, included in all plans.
 
-## Pricing
+## How much does Pingdom cost?
 
-Pingdom sells two products, each on a slider:
+Pingdom costs from €14.33 a month billed yearly for either product, and it has no free plan. It sells two products, each on a slider:
 
 | Product | Smallest size | Largest size | From |
 | --- | --- | --- | --- |
 | Synthetic monitoring | 10 uptime checks, 1 advanced check, 50 SMS | 30,000 uptime, 2,500 advanced, 1,500 SMS | €14.33 a month billed yearly |
 | Real User Monitoring | 100,000 page views | 1 billion page views | €14.33 a month billed yearly |
 
-Pingdom's pricing page showed prices in euros for our location. Both products include unlimited users and a 30-day free trial. Transaction checks use the "advanced" allowance, so a store with several checkout flows needs a bigger tier than its uptime checks alone would suggest.
+Pingdom's pricing page showed prices in euros for our location. Its pricing page also lists infrastructure monitoring and APM (powered by SolarWinds AppOptics) and log management (SolarWinds Loggly) without prices, and RUM above roughly 500,000 page views a month is a quote. Both products include unlimited users and a 30-day free trial. Transaction checks use the "advanced" allowance, so a store with several checkout flows needs a bigger tier than its uptime checks alone would suggest.
 
 ## Security
 
@@ -56,7 +56,7 @@ Synthetic monitoring starts at €14.33 a month billed yearly for 10 uptime chec
 
 ### Does Pingdom have a free plan?
 
-No. It has a 30-day free trial that includes both Synthetic monitoring and RUM.
+No, Pingdom has no free plan. It has a 30-day free trial that includes both Synthetic monitoring and RUM.
 
 ### How often does Pingdom check a site?
 

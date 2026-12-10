@@ -3,13 +3,13 @@ title: "Cloudflare Pages in 2027: features, limits and Workers"
 description: What Cloudflare Pages is in 2027, what changed in 2026, why Cloudflare now points new projects to Workers, what stays free, the limits, reliability and security.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
-Cloudflare Pages hosts static sites and full-stack apps on Cloudflare's network, from Git, from a direct upload or from the command line. Requests for static files are free and unlimited, and server code is billed as Cloudflare Workers. The change that matters most for 2027 is not a price. Cloudflare's Pages docs now say: "For new static sites and full-stack applications, start with Cloudflare Workers."
+Cloudflare Pages hosts static sites and full-stack apps on Cloudflare's network, from Git, from a direct upload or from the command line. It is free for static files: requests are free and unlimited on every plan, with 500 builds a month on the free plan. Server code is billed as Cloudflare Workers, free up to 100,000 requests a day and from $5 a month beyond that. The change that matters most for 2027 is not a price. Cloudflare's Pages docs now say: "For new static sites and full-stack applications, start with Cloudflare Workers."
 
-This guide covers what Pages is, what changed in 2026, how Pages and Workers compare, what stays free, the limits, reliability, security and the main alternatives. Every fact below comes from Cloudflare's own pages: its docs, changelog, blog and status page, which we read on 9 December 2026.
+This guide covers what Pages is, what changed in 2026, how Pages and Workers compare, what stays free, the limits, reliability, security and the main alternatives. Every fact below comes from Cloudflare's own pages: its docs, changelog, blog and status page, which we read on 10 December 2026.
 
 ## What Cloudflare Pages is, and what changed in 2026
 
@@ -22,7 +22,9 @@ Pages connects to a GitHub or GitLab repository, builds each push, gives each br
 - **A new command-line tool** (8 December). Cloudflare's `cf` CLI reached 1.0, and its docs call it the recommended default for all Cloudflare projects.
 - **The steer to Workers.** The Pages overview, last updated 28 November, tells new projects to start with Workers. We found no end date for Pages, and Pages still gets changelog entries.
 
-## Pages or Workers in 2027
+## Should I use Cloudflare Pages or Workers in 2027?
+
+Use Workers for a new project, because Cloudflare's Pages docs, updated 28 November 2026, say to start there. Existing Pages projects keep working, and we found no deprecation notice.
 
 Cloudflare's docs say Workers supports most of what Pages does and is its main platform for applications. On price they are the same idea: static asset requests are free and unlimited on both, and server code is billed as Workers.
 
@@ -30,9 +32,9 @@ Two differences are worth knowing. On the free plan, if a Worker is set to run b
 
 Cloudflare has a guide for moving a Pages project to Workers.
 
-## Pricing and limits
+## How much does Cloudflare Pages cost?
 
-Static file requests and bandwidth are free and unlimited on every plan. Server code gets 100,000 requests a day with 10 ms of CPU each on the free plan. Workers Paid starts at $5 a month with 10 million requests and 30 million CPU ms included, then $0.30 per million requests and $0.02 per million CPU ms.
+It costs nothing for static files and from $5 a month if your server code outgrows the free plan. Static file requests and bandwidth are free and unlimited on every plan. Server code gets 100,000 requests a day with 10 ms of CPU each on the free plan. Pages Functions count toward the same Workers quota: the docs' example splits the 100,000 free daily requests as 50,000 Functions and 50,000 Workers requests, and the count resets at midnight UTC. Workers Paid starts at $5 a month with 10 million requests and 30 million CPU ms included, then $0.30 per million requests and $0.02 per million CPU ms. A spending limit, added in November, can block new invocations once charges above the included usage pass a threshold you set. It excludes the $5 fee and can interrupt every Worker on the account.
 
 Paid plans raise the build limit from 500 a month to 5,000 on Cloudflare Pro and 20,000 on Business. The free plan's other limits are in the FAQ below.
 

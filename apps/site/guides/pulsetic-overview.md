@@ -3,7 +3,7 @@ title: "Pulsetic in 2027: uptime, status pages, pricing, limits"
 description: What Pulsetic does for uptime checks, status pages on your own domain, alerts, dependency and real-user monitoring, its plans and limits, and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 

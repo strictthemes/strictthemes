@@ -3,13 +3,13 @@ title: "Oh Dear in 2027: every check on every plan, and pricing"
 description: Oh Dear in 2027 from its own pages: uptime, SSL, broken links, Lighthouse, cron and DNS checks, status pages, the MCP server, per-site pricing and limits.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
 Oh Dear is a website monitor made by two developers in Belgium. One plan covers every check for every site: uptime, SSL certificates, broken links and mixed content, Lighthouse and Core Web Vitals, DNS changes, domain expiry, scheduled tasks, application health, AI browser checks and status pages. Plans differ only in how many sites you monitor, from €15 a month for 2. There is no free plan, but every plan has a 10-day trial.
 
-This guide covers what Oh Dear checks, what changed in 2026, what each plan costs, and how the company handles data and security. Every fact comes from Oh Dear's own pages (pricing, features, docs, security, GDPR, terms and changelog), checked on 9 December 2026. Oh Dear's pricing page showed prices in euros, so we quote them as shown.
+This guide covers what Oh Dear checks, what changed in 2026, what each plan costs, and how the company handles data and security. Every fact comes from Oh Dear's own pages (pricing, features, docs, security, GDPR, terms and changelog), checked on 10 December 2026. Oh Dear's pricing page showed prices in euros, so we quote them as shown.
 
 ## What Oh Dear does
 
@@ -18,7 +18,7 @@ This guide covers what Oh Dear checks, what changed in 2026, what each plan cost
 - **Scheduled tasks** (cron heartbeats) and **application health** endpoints, with first-class Laravel support.
 - **AI browser checks,** with the first five runs free and then your own OpenAI, Anthropic, Gemini or xAI key.
 - **Unlimited status pages** on your own domain, with email, Slack and RSS subscribers.
-- **16 notification channels,** including email, Slack, Teams, Discord, Telegram, PagerDuty, Opsgenie and webhooks. SMS and phone calls go through your own Vonage or Twilio account.
+- **16 notification channels,** including email, Slack, Teams, Discord, Telegram, PagerDuty, Opsgenie and webhooks. SMS goes through your own Vonage or Twilio account, and phone calls through Twilio.
 - **An API and an MCP server** with OAuth, read access by default and write access opt-in.
 
 ## What changed in 2026
@@ -26,10 +26,13 @@ This guide covers what Oh Dear checks, what changed in 2026, what each plan cost
 According to Oh Dear's changelog:
 
 - **24 July:** pricing moved to agency-focused plans.
+- **2 October:** up to 90 days of uptime history on status pages.
 - **4 September:** the MCP server added ChatGPT support. It now works with ChatGPT, Cursor and other AI assistants.
 - **6 November:** free standalone checking tools.
 - **13 November:** Core Web Vitals.
-- **4 December:** SMS and phone call alerts through Twilio.
+- **20 November:** MCP security and access controls.
+- **27 November:** a higher scheduled task limit.
+- **4 December:** SMS and phone call alerts through Twilio, plus Spike and incident.io as notification destinations.
 
 ## Pricing
 
@@ -45,7 +48,7 @@ According to Oh Dear's changelog:
 | Portfolio Plus | 150 | €329 |
 | Scale | 200 | €399 |
 
-Every plan has every feature, unlimited users, SSO and unlimited status pages. Yearly billing gives two months free. There are no bundled SMS credits, because SMS goes through your own provider. There is a 10-day trial with no card and a 30-day money-back guarantee. The pricing page says prices exclude VAT, while the terms say they include Belgian VAT where required.
+Every plan has every feature, unlimited users, SSO and unlimited status pages. The pricing page lists Enterprise for more than 200 sites at a custom price, and says yearly billing on Freelance, Studio and Agency gets two months free. You can upgrade or downgrade at any time with prorated billing, and pay by card, wire transfer, iDEAL, Bancontact or SEPA Direct Debit. There are no bundled SMS credits, because SMS goes through your own provider. There is a 10-day trial with no card, a 30-day money-back guarantee for new customers, and the page says you can cancel anytime. The pricing page says prices exclude VAT, while the terms say they include Belgian VAT where required.
 
 For cheaper options and what each one does not check, see [Oh Dear alternatives in 2027](/guides/oh-dear-alternatives/).
 
@@ -73,7 +76,7 @@ For a longer list, see [Oh Dear alternatives in 2027](/guides/oh-dear-alternativ
 
 ### Does Oh Dear have a free plan?
 
-No. Every plan starts with a 10-day free trial with no card needed. It also offers free standalone tools for cron, SSL, redirects and DNS.
+No, there is no free plan, only a trial. Every plan starts with a 10-day free trial with no card needed. It also offers free standalone tools for cron, SSL, redirects and DNS.
 
 ### How much does Oh Dear cost?
 
@@ -85,4 +88,12 @@ Every minute by default, and you can set it from 1 to 60 minutes per site. Broke
 
 ### Can I get SMS alerts on Oh Dear?
 
-Yes, through your own Vonage or Twilio account. Twilio also supports phone call alerts.
+Yes, through your own Vonage or Twilio account. Twilio is also the only provider for phone call alerts, which Oh Dear sends for problems only.
+
+### Does Oh Dear have an MCP server?
+
+Yes. Oh Dear's MCP server uses OAuth, gives read access by default with write access opt-in, and works with ChatGPT, Cursor and other AI assistants.
+
+### How do I cancel Oh Dear?
+
+The pricing page says you can cancel anytime. New customers also get a 30-day money-back guarantee.

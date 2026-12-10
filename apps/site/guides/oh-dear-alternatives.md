@@ -44,7 +44,7 @@ Prices exclude VAT. Every plan starts with a 10-day free trial with no card, and
 
 - **No free plan.** After the 10-day trial you pay, even for one personal site.
 - **You only need part of it.** If you only watch uptime and SSL, you pay for checks you don't use.
-- **SMS needs your own Vonage account.** Oh Dear's docs ask you to create a Vonage account and paste in its API key and secret. You pay Vonage for the messages.
+- **SMS needs your own Vonage or Twilio account.** Oh Dear's docs ask you to bring an API key and secret from Vonage, or use Twilio, which Oh Dear added on 4 December 2026 and which also places phone calls. You pay the provider for the messages.
 - **Checks every minute is the fastest.** Some alternatives check every 30 seconds on paid plans.
 
 ## Oh Dear alternatives at a glance
@@ -145,4 +145,4 @@ Every minute, from a primary location. A second location confirms a failure befo
 
 ### Can I get SMS alerts on Oh Dear?
 
-Yes, through your own Vonage account. You add Vonage's API key and secret in Oh Dear and pay Vonage for the messages. Pulsetic, UptimeRobot and Healthchecks.io include SMS credits on paid plans.
+Yes, through your own Vonage or Twilio account. You add the provider's credentials in Oh Dear and pay it for the messages. Twilio support, including phone calls, was added on 4 December 2026. Pulsetic, UptimeRobot and Healthchecks.io include SMS credits on paid plans.

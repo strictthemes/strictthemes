@@ -3,13 +3,13 @@ title: "Site24x7 in 2027: Zoho monitoring, free plan, prices, limits"
 description: What Site24x7 monitors, from websites to servers and cloud, its free plan, web and infrastructure prices, 2026 AI features, security and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
 Site24x7 is Zoho's monitoring platform. It watches websites, APIs and browser transactions from 130+ locations, and also servers, cloud services on AWS, Azure and Google Cloud, applications, networks, logs and real users. The free plan covers 50 websites checked every 5 minutes. Website plans start at $9 a month billed yearly, and full infrastructure plans at the same price.
 
-This guide covers what Site24x7 monitors, what changed in 2026, the free plan, the paid plans and their prices, its security claims and how it compares with a few alternatives. Every fact about Site24x7 comes from its own pages (pricing, website monitoring, free plan, features, what's new, security, MCP and help pages), checked on 9 December 2026. Prices for the alternatives come from their own pricing pages.
+This guide covers what Site24x7 monitors, what changed in 2026, the free plan, the paid plans and their prices, its security claims and how it compares with a few alternatives. Every fact about Site24x7 comes from its own pages (pricing, website monitoring, free plan, features, what's new, security, MCP and help pages), checked on 10 December 2026. Prices for the alternatives come from their own pricing pages.
 
 ## What Site24x7 does
 
@@ -37,8 +37,9 @@ The free plan is free forever: 50 website monitors checked every 5 minutes from 
 | Enterprise Plus Web | $999 | $899 | 2,500 websites, 100 transaction monitors, 16 locations |
 | Lite (infrastructure) | $10 | $9 | 2 servers and 5 websites |
 | Professional | $49 | $42 | 5 servers, 20 websites, 4 GB of logs, 10 network components |
+| MSP (for managed service providers) | $59 | $54 | 9 customers, 5 servers, 15 websites, 8 locations |
 
-Site24x7 has a 30-day free trial. API access is not included on Web Uptime; Web Perf allows 200 calls a day per monitor.
+Site24x7 has a 30-day free trial with no card needed. The pricing page we read has no refund or cancellation terms. API access is not included on Web Uptime; Web Perf allows 200 calls a day per monitor.
 
 ## Security
 
@@ -61,11 +62,15 @@ Site24x7's security page says it follows ISO/IEC 27001, 27017 and 27018 and GDPR
 
 ### Is Site24x7 free?
 
-Yes. The free plan monitors up to 50 websites every 5 minutes from one location, with email alerts and one status page, with no trial period or expiry.
+Yes, Site24x7 has a free forever plan. It monitors up to 50 websites every 5 minutes from one location, with email alerts and one status page, with no trial period or expiry.
 
 ### How much does Site24x7 cost?
 
 Web Uptime is $10 a month, or $9 billed yearly, for 25 websites at 1-minute checks. Web Perf is $39, or $36 yearly. Infrastructure plans start at the same $9 for 2 servers and 5 websites.
+
+### Does Site24x7 have a free trial?
+
+Yes, 30 days with no credit card, on the paid plans.
 
 ### How many locations does Site24x7 check from?
 

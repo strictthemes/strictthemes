@@ -3,13 +3,13 @@ title: "Replit in 2027: Agent, credits, hosting and pricing"
 description: What Replit is in 2027, what changed in 2026, how Agent credits and pay-as-you-go work, what the plans and app hosting cost, and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
-Replit is a cloud workspace where Replit Agent builds apps from a chat, and where the same apps are hosted, with their database, on Replit. In 2026 it cut its hosting prices, replaced the free Starter plan with a 3-day Core trial for new users, added a free Agent mode with a usage allowance, and launched agents that work on company codebases.
+Replit is a cloud workspace where Replit Agent builds apps from a chat and the same apps are hosted, with their database, on Replit, for anyone from beginners to professional developers. It has no free plan for new users: Core costs $20 a month ($18 billed yearly) and includes $20 of credits, and Pro starts at $100 a month. In 2026 it cut its hosting prices, replaced the free Starter plan with a 3-day Core trial for new users, added a free Agent mode with a usage allowance, and launched agents that work on company codebases.
 
-This guide covers what Replit does, what changed in 2026, how credits and pay-as-you-go work, what the plans and hosting cost, and its security record. Every fact about Replit comes from Replit's own pages (pricing, docs and blog), checked on 9 December 2026.
+This guide covers what Replit does, what changed in 2026, how credits and pay-as-you-go work, what the plans and hosting cost, and its security record. Every fact about Replit comes from Replit's own pages (pricing, docs and blog), checked on 10 December 2026; the section on user opinions is the exception and is labelled.
 
 ## What Replit is, and what changed in 2026
 
@@ -28,7 +28,7 @@ One credit balance pays for everything on Replit: building with Agent, publishin
 
 When the credits run out, you buy a credit pack or pay for the extra at pay-as-you-go rates. Monthly credits reset on your renewal date; on Pro, unused credits roll over for two months. You can set budget limits and alerts.
 
-## Pricing
+## How much does Replit cost?
 
 | Plan | A month | Billed yearly | Credits a month | What it adds |
 | --- | --- | --- | --- | --- |
@@ -36,9 +36,9 @@ When the credits run out, you buy a credit pack or pay for the extra at pay-as-y
 | Pro | From $100 | From $90 a month | From $100, with higher tiers | 15 collaborators, 28-day database rollback, premium support |
 | Enterprise | Custom | Custom | Custom | SSO, SCIM, audit logs |
 
-Pro has larger credit tiers, up to $2,000 a month billed yearly. Prices are before tax.
+Pro has larger credit tiers, up to $2,000 a month billed yearly. Prices are before tax. Replit's pricing page says yearly billing is up to 10% off, and also lists Pro tiers of $215, $425, $825 and $2,000 a month without saying how many credits each includes. Core's Free Mode allowance is up to 30 hours of chat and 60 projects.
 
-**Hosting a published app** is billed from the same credits. Static sites are free to host, with data transfer at $0.05 per GB. Autoscale apps pay $0.60 per million compute units and $0.40 per million requests, plus a small base fee. A Reserved VM, always on, starts at $15 a month for a shared 0.5 vCPU with 2 GB, and $35 for a dedicated vCPU with 4 GB.
+**Hosting a published app** is billed from the same credits. Static sites are free to host, with data transfer at $0.05 per GB. Autoscale apps pay $0.60 per million compute units and $0.40 per million requests, plus a small monthly base fee: Replit's deployment pricing page lists $2, while its August price-change page lists $1, so check the current figure before you publish. A Reserved VM, always on, starts at $15 a month for a shared 0.5 vCPU with 2 GB, and $35 for a dedicated vCPU with 4 GB; larger dedicated sizes are $50 (2 vCPU, 8 GB) and $130 (4 vCPU, 16 GB).
 
 ## Who owns the code
 
@@ -65,6 +65,23 @@ Whatever builds it, the result should look like your design. A [DESIGN.md file](
 - **Skip it if** you want a free plan: new users get a 3-day Core trial, then Core at $20 a month.
 - **Skip it if** you need to know your bill in advance: Agent work and hosting are both billed by usage.
 
+## What users say about Replit
+
+These are public opinions, not our own. We read the 23 reviews with visible text on Replit's [Trustpilot page](https://www.trustpilot.com/review/replit.com), dated June to December 2026. Trustpilot reviews are individual, unverified opinions and the counts below are of what we read, not a rating. People who write a review tend to have a problem to report, so complaints are likely over-represented.
+
+**What users praise**
+- A strong first experience that later declined: 7 of 23 reviews (September and December 2026) say it was great at the start, which is praise with a caveat.
+- The cloud editor as a coding tool, for learning to code, running Python and cloud development: 4 of 23 (December 2026).
+- Building sites and apps from prompts: 2 of 23 (November and December 2026).
+- Friendly support staff, even where they could not fix the problem: 2 of 23 (July and September 2026).
+
+**What users complain about**
+- Unexpected or excessive charges, including top-ups, repeat charges and billing after cancelling: 8 of 23 (October to December 2026).
+- Being locked out of projects or features unless they upgrade, or the free tier being removed: 8 of 23 (November and December 2026).
+- An unreliable Agent that ignores instructions or introduces errors: 7 of 23 (June to December 2026).
+- Code tools being hidden in favour of AI prompting: 6 of 23 (December 2026).
+- Support that is bot-heavy or cannot escalate: 4 of 23 (July to December 2026).
+
 ## FAQ
 
 ### Is Replit free?
@@ -78,6 +95,10 @@ Core and Pro include a Free Mode allowance that refreshes every five hours. Beyo
 ### How much does it cost to host an app on Replit?
 
 Static sites are free to host, with data transfer at $0.05 per GB. Autoscale apps pay per compute and per request, and an always-on Reserved VM starts at $15 a month. Hosting is paid from the same credits as Agent work.
+
+### How do I cancel Replit?
+
+Replit's pricing page lists cancellation and refunds in its FAQ, but the answers were not visible when checked, so check the page before relying on a specific term. Reviewers on Trustpilot (October to December 2026) mention billing that continued after they cancelled, so confirm in your billing settings that the subscription has ended.
 
 ### Does Replit train on my code?
 
