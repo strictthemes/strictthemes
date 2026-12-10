@@ -3,13 +3,13 @@ title: "GlockApps pricing in 2027: what 360 credits really buys"
 description: GlockApps' Essential plan has 360 spam test credits a year, or 30 a month. What each plan costs monthly and yearly, what one credit buys, the credit packs, and what the same testing costs elsewhere.
 kind: Pricing
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
 GlockApps costs $0 on the free plan (2 credits), then $59 a month billed yearly for Essential ($85 billed monthly), $99 for Growth ($142) and $129 for Enterprise ($185). Each plan's credits are tests: Essential includes 30 a month, which is the 360 a year. GlockApps sells email deliverability tests. Its main test, Inbox Insight, sends your email to a seed list and reports where it landed at each mailbox provider: inbox, tabs, spam or missing. Each test uses one spam test credit. The paid plans bundle credits with DMARC reports, uptime monitors and IP reputation monitors.
 
-The number people notice is 360. That is how many credits the Essential plan includes, but only when you pay for a year. It works out to 30 tests a month. This guide explains what each plan costs, what one credit buys, and what the same testing costs with other tools. We read every number on GlockApps' pricing page on 25 November 2026. On 10 December 2026 we read the page again: the yearly prices, credits and plan limits were unchanged. The page's monthly-billing prices and its credit packs sit behind a toggle and tabs that did not load for us, so those figures stay as read on 25 November.
+The number people notice is 360. That is how many credits the Essential plan includes, but only when you pay for a year. It works out to 30 tests a month. This guide explains what each plan costs, what one credit buys, and what the same testing costs with other tools. We read every number on GlockApps' pricing page on 25 November 2026. On 10 December 2026 we read the page again: the yearly prices, credits and plan limits were unchanged. We also read the monthly-billing prices in a browser: $85, $142 and $185 a month for Essential, Growth and Enterprise, with 30, 90 and 150 credits a month. Its pricing page also says the annual discount is 30% until 31 December 2026 and 20% from 1 January 2027, and that existing customers keep their current renewal price. The credit packs stay as read on 25 November.
 
 ![GlockApps' pricing page with annual billing, showing Free at $0, Essential at $59, Growth at $99 and Enterprise at $129 a month.](/guides/glockapps-pricing/glockapps-annual.jpg "GlockApps' pricing page, billed annually, 25 November 2026")
 
