@@ -1,21 +1,21 @@
 ---
-title: "Railway pricing in 2027: the Free plan, Hobby, Pro and usage rates"
-description: What Railway costs in 2027. The Free plan's $1 of monthly usage, the 30-day trial, Hobby at $5 and Pro at $20 with usage included, CPU and memory rates, and how to cap a bill.
+title: "Railway pricing in 2027: Free, Hobby, Pro and usage"
+description: What Railway costs in 2027. The Free plan's $5 of monthly usage, the 30-day trial, Hobby at $5 and Pro at $20 with usage included, CPU and memory rates, and how to cap a bill.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
-Railway charges for the CPU, memory, storage and bandwidth your app uses, billed as it runs. Each plan has a monthly minimum that comes back to you as usage credit. Free is $0 with $1 of usage a month. Hobby is $5 a month with $5 of usage included, and Pro is $20 a month with $20 included. You pay more only when your usage goes over that amount.
+Railway has a Free plan with $5 of usage a month and no card, Hobby at $5 a month and Pro at $20 a month. It charges for the CPU, memory, storage and bandwidth your app uses, billed as it runs. Each paid plan's fee comes back to you as usage credit: Hobby includes $5 of usage and Pro $20, and you pay more only when your usage goes over that amount.
 
-This guide is for developers who deploy an app, an API or a database to Railway, including apps built with a coding agent. We read every number below on Railway's pricing page and in its docs on 19 November 2026.
+This guide is for developers who deploy an app, an API or a database to Railway, including apps built with a coding agent. The screenshot below is dated 19 November 2026. We re-read Railway's pricing page and docs on 10 December 2026, and one thing changed: the Free plan's usage is now $5 a month, where our November version said $1. Railway's older reference pages and several third-party guides still say $1; the pricing page, the plans docs and the free-plan docs we read now say $5. Hobby also now lists 3 members per project and 2 custom domains, and Pro 20 custom domains.
 
 ![Railway's pricing page, with the Free plan at $0, Hobby at $5 and Pro at $20 minimum usage.](/guides/railway-pricing/railway.jpg "Railway's pricing page, 19 November 2026")
 
 ## TL;DR
 
-- **Free is $0 with $1 of usage a month,** no card. Services sleep after 5 to 10 minutes without outbound traffic. When the $1 is used, services stop until next month.
+- **Free is $0 with $5 of usage a month,** no card. Services sleep after 5 to 10 minutes without outbound traffic. When the $5 is used, services stop until next month. No custom domains.
 - **New accounts get a 30-day trial** with a one-time $5 credit and higher limits, then move to Free.
 - **Hobby is $5 a month, with $5 of usage included.** If your usage is $3, you pay $5. If it is $7, you pay $7.
 - **Pro is $20 a month, with $20 of usage included,** unlimited seats and 30 days of logs.
@@ -27,15 +27,16 @@ This guide is for developers who deploy an app, an API or a database to Railway,
 | | Free | Hobby | Pro | Enterprise |
 | --- | --- | --- | --- | --- |
 | Price | $0 | $5 a month | $20 a month | Custom |
-| Usage included | $1 a month | $5 a month | $20 a month | Custom |
+| Usage included | $5 a month | $5 a month | $20 a month | Custom |
 | Card needed | No | Yes | Yes | Not listed |
 | Always on | No, sleeps when idle | Yes | Yes | Yes |
 | Projects | 1 | 50 | 100 | Unlimited |
 | Services per project | 3 | 50 | 100 | Unlimited |
 | Memory per service | Up to 0.5 GB | Up to 48 GB | Up to 1 TB | Up to 2.4 TB |
 | Volume storage | 0.5 GB | Up to 5 GB | Up to 1 TB | Up to 5 TB |
-| Seats | Not listed | 1 | Unlimited | Unlimited |
-| Log history | Not listed | 7 days | 30 days | 90 days |
+| Members per project | 1 | 3 | Unlimited | Unlimited |
+| Log history | 3 days | 7 days | 30 days | 90 days |
+| Custom domains | 0 | 2 | 20 | Per agreement |
 
 Railway's docs say Hobby's subscription fee is waived for a small set of active builders, judged on things like platform usage and GitHub account. If you qualify, the dashboard tells you.
 
@@ -64,13 +65,14 @@ Included usage resets every billing cycle and does not roll over. You pay the su
 
 Railway's Free plan docs set these rules:
 
-- **$1 of usage a month,** no card. It resets each cycle.
+- **$5 of usage a month,** no card. It resets each cycle and does not roll over. Railway's docs say $5 buys about 500 MB of memory, or 0.25 vCPU, or 100 GB of egress for a month, each on its own; usage draws from all of them together.
 - **Services sleep** after 5 to 10 minutes without outbound traffic, and wake on the next request. A sleeping service costs nothing. A service that keeps sending traffic, such as a bot holding a WebSocket, stays awake.
-- **When the $1 runs out,** your services stop until the next cycle or until you upgrade. Volumes and stored files are kept.
-- **Databases** such as Postgres, Redis, MySQL and MongoDB deploy on Free as single-node databases with a 0.5 GB volume, and sleep too.
-- **Custom domains, cron jobs and always-on services** need Hobby.
+- **When the $5 runs out,** your services stop until the next cycle or until you upgrade. Volumes and bucket files are kept.
+- **Limits:** 1 project with up to 3 services, each up to 1 vCPU and 0.5 GB of memory, plus one 0.5 GB volume.
+- **Databases** such as Postgres, Redis, MySQL and MongoDB deploy on Free as single-node databases, and sleep too. High-availability clusters need Hobby.
+- **Custom domains, cron jobs and always-on services** need Hobby. Each Free service gets a `*.up.railway.app` address.
 
-New accounts start with a 30-day trial: a one-time $5 credit, higher limits and services that do not sleep. After 30 days the account continues on Free.
+New accounts start with a 30-day trial: a one-time $5 credit on top of the Free plan, with higher limits (up to 2 vCPU and 1 GB per service) and services that do not sleep. Custom domains and cron jobs work during the trial. Railway's docs say accounts not verified through GitHub get a Limited Trial with restricted outbound network access. When the 30 days or the $5 end, services stop: switch to Free or upgrade to Hobby, then redeploy.
 
 ## What a small app costs on Railway
 
@@ -86,7 +88,7 @@ The biggest unknown is memory. A Node or Python app that holds 0.5 GB all month 
 
 ## How to cap a Railway bill
 
-Railway's cost control docs describe usage limits you set per workspace. A custom email alert warns you at an amount you choose. A hard limit takes all your workloads offline when usage reaches it, and Railway emails you as you approach it, starting at 75%.
+Railway's cost control docs describe usage limits you set per workspace. A custom email alert warns you at an amount you choose, and your services keep running. A hard limit takes all your workloads offline when usage reaches it, and Railway sends reminders at 75%, 90% and 100% of it. The minimum hard limit is $10. You can also set one from the CLI with `railway usage limit set`.
 
 Usage for Railway's AI agent is tracked separately, with a default hard limit of $5 on Hobby and $20 on Pro.
 
@@ -126,11 +128,11 @@ What it does not do: it runs no server code, so your API stays on Railway. There
 
 **Good for:** documentation and open source projects that already live on GitHub.
 
-For other app hosts, see the [Railway alternatives](https://bootstrap.build/articles/railway-alternatives/) and [Render vs Railway](https://bootstrap.build/articles/render-vs-railway/) on bootstrap.build. To compare prices, see [Render pricing in 2027](/guides/render-pricing/), [Heroku pricing in 2027](/guides/heroku-pricing/) and [Fly.io pricing in 2027](/guides/fly-io-pricing/).
+Railway and Render are the closest pair: Railway bills by use, Render by fixed instance sizes, as [Render pricing](/guides/render-pricing/) shows. For other app hosts, see the [Railway alternatives](https://bootstrap.build/articles/railway-alternatives/) and [Render vs Railway](https://bootstrap.build/articles/render-vs-railway/) on bootstrap.build. To compare prices, see [Render pricing in 2027](/guides/render-pricing/), [Heroku pricing in 2027](/guides/heroku-pricing/) and [Fly.io pricing in 2027](/guides/fly-io-pricing/).
 
 ## Which Railway plan should you choose?
 
-- **A demo or a bot that can sleep:** Free, with $1 of usage a month.
+- **A demo or a bot that can sleep:** Free, with $5 of usage a month.
 - **A side project that must stay up, or needs a custom domain:** Hobby at $5. Small apps often stay inside the included $5.
 - **A team, or an app in production:** Pro at $20, with unlimited seats and 30 days of logs.
 - **Any paid plan:** set a hard usage limit you can afford.
@@ -142,7 +144,7 @@ Wherever you deploy, check the live page, not only the build. [Put an agent-buil
 
 ### Is Railway free?
 
-Yes, there is a Free plan with $1 of usage a month and no card. Its services sleep when idle, and stop when the $1 is used up until the next month. New accounts also get a 30-day trial with a one-time $5 credit.
+Yes, there is a Free plan with $5 of usage a month and no card. Its services sleep when idle, and stop when the $5 is used up until the next month. It has no custom domains. New accounts also get a 30-day trial with a one-time $5 credit.
 
 ### How much does Railway cost per month?
 
@@ -154,11 +156,11 @@ No. Railway's docs say Hobby is $5 a month and you always pay the fee, even if y
 
 ### What happens when Railway's free credit runs out?
 
-On the Free plan, your services stop until the next billing cycle or until you upgrade. Volumes and stored files are kept.
+On the Free plan, your services stop until the next billing cycle or until you upgrade. Volumes and bucket files are kept.
 
 ### Can I set a spending limit on Railway?
 
-Yes. You can set an email alert and a hard limit on your workspace's usage page. At the hard limit, Railway takes all your workloads offline so usage stops.
+Yes. You can set an email alert and a hard limit on your workspace's usage page, with a minimum hard limit of $10. At the hard limit, Railway takes all your workloads offline so usage stops.
 
 ### Does Railway charge for builds?
 

@@ -1,5 +1,5 @@
 ---
-title: "Brevo pricing in 2027: the free plan, Starter, Standard and email credits"
+title: "Brevo pricing in 2027: free plan, Starter and Standard"
 description: What Brevo costs in 2027. The free plan's 300 emails a day, Starter and Standard prices by email volume, Professional, pay-as-you-go email credits, and transactional email.
 kind: Pricing
 date: 2026-11-19
@@ -9,7 +9,7 @@ author: andrian
 
 Brevo prices its plans by the number of emails you send a month, and each volume comes with a contact allowance. The free plan sends up to 300 emails a day. Starter is $9 a month for 5,000 emails, Standard is $18, and Professional starts at $499 for 150,000. If you send rarely, you can buy email credits that never expire instead of a plan.
 
-This guide is for anyone who sends marketing or transactional email through Brevo, including developers who send from an app. We read every number below on Brevo's pricing pages on 19 November 2026, with the currency set to US dollars. The page showed us euros by default, so check the currency switch when you compare.
+This guide is for anyone who sends marketing or transactional email through Brevo, including developers who send from an app. We read every number below on Brevo's pricing pages on 19 November 2026, with the currency set to US dollars. The page showed us euros by default, so check the currency switch when you compare. Brevo's pricing page is rendered by script and did not load for us on 10 December 2026, so these figures are as of 19 November. A third-party guide we found on 10 December listed different email volumes per price, so check the plan builder for your own volume before you buy.
 
 ![Brevo's pricing page in US dollars, with Starter, Standard, Professional and Enterprise plans.](/guides/brevo-pricing/brevo.jpg "Brevo's pricing page, shown with yearly billing, 19 November 2026")
 

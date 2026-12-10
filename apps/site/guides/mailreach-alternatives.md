@@ -1,5 +1,5 @@
 ---
-title: "MailReach alternatives in 2027: warm-up and spam tests, together or apart"
+title: "MailReach alternatives in 2027: warm-up and spam tests"
 description: MailReach bundles email warm-up with spam test credits. Five alternatives in 2027 for cheaper warm-up, cheaper testing, or both in one plan, with prices from each vendor's own page.
 kind: Roundup
 date: 2026-11-25
@@ -9,13 +9,13 @@ author: andrian
 
 MailReach sells two things. Its All-In-One plan warms up a mailbox and includes spam test credits, which send your email to a seed list and show where it lands. Its Spam Tester sells those test credits on their own. Most people looking for an alternative want one of three things: cheaper warm-up, cheaper testing, or a plan that does both with more support.
 
-This guide covers each case. For a full guide to warm-up tools, see [email warm-up tools in 2027](/guides/email-warm-up-tools/). If you are comparing on cost per mailbox, [Warmy alternatives](/guides/warmy-alternatives/) has a table for 1, 3 and 10 mailboxes. We read every price on each vendor's own page on 25 November 2026, leaving out seasonal sales and first-month discounts.
+This guide covers each case. For a full guide to warm-up tools, see [email warm-up tools in 2027](/guides/email-warm-up-tools/). If you are comparing on cost per mailbox, [Warmy alternatives](/guides/warmy-alternatives/) has a table for 1, 3 and 10 mailboxes. We read every price on each vendor's own page on 25 November 2026 and re-read them on 10 December 2026, leaving out seasonal sales and first-month discounts. One price changed: Warmup Inbox's $15 per inbox is the yearly-billing rate, and its monthly-billing rate is $19. Screenshot captions keep their 25 November date.
 
 ![MailReach's pricing page with the All-In-One plan selected, at €25 per mailbox a month.](/guides/mailreach-alternatives/mailreach.jpg "MailReach's pricing page, billed monthly, 25 November 2026")
 
 ## TL;DR
 
-- **Cheapest warm-up per mailbox:** Warmup Inbox, from $15 per inbox a month. It has no test credits, so pair it with a placement test.
+- **Cheapest warm-up per mailbox:** Warmup Inbox, from $15 per inbox a month billed yearly ($19 billed monthly). It has no test credits, so pair it with a placement test.
 - **Cheapest placement tests:** Unspam. 3 inbox placements a month free, then $0.50 each, from a $5 monthly minimum. It does not do warm-up.
 - **Warm-up with expert calls:** Mailwarm, from $69 a month billed yearly for 1 mailbox.
 - **Warm-up and placement tests in one plan:** Warmy, from $49 a month, priced by warm-up volume.
@@ -52,7 +52,7 @@ MailReach's FAQ says the first warm-up phase should last at least 14 days, with 
 | Tool | Does | Free option | 1 mailbox, monthly | Test credits included |
 | --- | --- | --- | --- | --- |
 | MailReach | Warm-up and tests | No | €25 | 20 |
-| Warmup Inbox | Warm-up | 7-day trial | $15 (Basic) | None listed |
+| Warmup Inbox | Warm-up | Free plan (15 warm-up emails a week) and 7-day trial | $19 (Basic), or $15 billed yearly | None listed |
 | Unspam | Tests only | Free plan | Not applicable | 3 placements and 5 spam tests free a month |
 | Mailwarm | Warm-up with expert calls | No | $79, or $69 billed yearly | None listed |
 | Warmy | Warm-up and tests | 7-day trial | From $49 | Shared allowance, not published |
@@ -61,7 +61,7 @@ MailReach's FAQ says the first warm-up phase should last at least 14 days, with 
 **One mailbox and about 20 placement tests a month**, at list prices:
 
 - MailReach All-In-One: €25.
-- Warmup Inbox Basic plus 20 Unspam placements: $15 + $10 = $25.
+- Warmup Inbox Basic plus 20 Unspam placements: $19 + $10 = $29 billed monthly, or $15 + $10 = $25 billed yearly.
 - Mailwarm Starter: $79 monthly, with placement insights but no listed test count.
 - Warmy: from $49, with test credits you confirm with Warmy's team.
 
@@ -73,7 +73,7 @@ The prices are in different currencies, so check the rate on the day.
 
 ![Warmup Inbox's pricing page, with Basic at $15, Pro at $49 and Max at $79 per inbox a month.](/guides/mailreach-alternatives/warmupinbox.jpg "Warmup Inbox's pricing page, 25 November 2026")
 
-**Pricing:** Basic is $15 per inbox a month for 75 warm-up messages a day. Pro is $49 for 250 a day. Max is $79 for 1,000 a day. Billed yearly, they are $180, $588 and $948 per inbox. A volume discount starts at 6 inboxes. There is a 7-day trial with no card.
+**Pricing:** billed yearly, Basic is $15 per inbox a month for 75 warm-up messages a day, Pro is $49 for 250 a day and Max is $79 for 1,000 a day. That is $180, $588 and $948 per inbox a year. Billed monthly they are $19, $59 and $99. A volume discount starts at 6 inboxes (Basic falls to $13.50 each). There is a free plan with unlimited inboxes at 15 warm-up emails a week, and paid plans have a 7-day trial with no card.
 
 **Limitations:** no test credits on the pricing page. It lists spam and category monitoring and a reputation check, but not a seed placement test. Pro and Max cost more per inbox than MailReach.
 
@@ -97,7 +97,7 @@ The prices are in different currencies, so check the rate on the day.
 
 ![Mailwarm's pricing page, with Starter at $69, Growth at $159 and Scale at $479 a month, billed yearly.](/guides/mailreach-alternatives/mailwarm.jpg "Mailwarm's pricing page, billed yearly, 25 November 2026")
 
-**Pricing:** Starter is $79 a month, or $69 billed yearly, for 1 mailbox and up to 50 warm-up emails a day. Growth is $189, or $159 billed yearly, for 3 mailboxes. Scale is $549, or $479 billed yearly, for 10 mailboxes.
+**Pricing:** Starter is $79 a month, or $69 billed yearly, for 1 mailbox, up to 50 warm-up emails a day and 1 expert call a month. Growth is $189, or $159 billed yearly, for 3 mailboxes. Scale is $549, or $479 billed yearly, for 10 mailboxes.
 
 **Limitations:** the most expensive option here for one mailbox. Starter allows 50 warm-up emails a day, half of MailReach's 100.
 
@@ -121,7 +121,7 @@ The prices are in different currencies, so check the rate on the day.
 
 ![GlockApps' pricing page, with Free, Essential at $59, Growth at $99 and Enterprise at $129 a month, billed yearly.](/guides/mailreach-alternatives/glockapps.jpg "GlockApps' pricing page, billed yearly, 25 November 2026")
 
-**Pricing:** there is a free plan. Essential is $59 a month billed yearly ($708 a year), Growth is $99 ($1,188) and Enterprise is $129 ($1,548). [GlockApps pricing in 2027](/guides/glockapps-pricing/) explains what the credits buy.
+**Pricing:** there is a free plan. Essential is $59 a month billed yearly ($708 a year, 360 spam test credits), Growth is $99 ($1,188) and Enterprise is $129 ($1,548). [GlockApps pricing in 2027](/guides/glockapps-pricing/) explains what the credits buy.
 
 **Limitations:** no warm-up. A yearly plan is a bigger commitment than MailReach's Spam Tester.
 
@@ -129,7 +129,7 @@ The prices are in different currencies, so check the rate on the day.
 
 ## Which MailReach alternative should you choose?
 
-- **You only want warm-up, cheaply:** Warmup Inbox, from $15 per inbox.
+- **You only want warm-up, cheaply:** Warmup Inbox, from $15 per inbox billed yearly.
 - **You only want placement tests:** Unspam, free for 3 a month, then $0.50 each.
 - **You want both, on one bill, for one or two mailboxes:** stay on MailReach.
 - **You want both, plus a person to call:** Mailwarm.
@@ -149,7 +149,7 @@ One credit is one spam test. MailReach sends your email to its seed list and sho
 
 ### Is there a cheaper alternative to MailReach?
 
-For warm-up alone, Warmup Inbox Basic is $15 per inbox a month. For tests alone, Unspam's free plan includes 3 placement tests a month, and its Custom plan charges $0.50 per placement from a $5 minimum.
+For warm-up alone, Warmup Inbox Basic is $15 per inbox a month billed yearly, or $19 billed monthly. For tests alone, Unspam's free plan includes 3 placement tests a month, and its Custom plan charges $0.50 per placement from a $5 minimum.
 
 ### Can I use one tool for warm-up and another for testing?
 

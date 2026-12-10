@@ -3,13 +3,13 @@ title: "Hostinger Website Builder alternatives for designers in 2027"
 description: Five Hostinger Website Builder alternatives for designers, with prices read on each vendor's own page. Siter.io, Webflow, Framer, Squarespace and Carrd, and when Hostinger is still the better buy.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
 Hostinger Website Builder is a drag-and-drop editor that comes with Hostinger's web hosting plans. It is aimed at getting a business online fast: templates, an AI site generator, email and a free domain for the first year. Designers often want something else. They want to place elements freely, set each screen size by hand, start from a Figma file, or keep a CMS under control.
 
-This guide covers five alternatives for designers and what each costs. We read every price on each vendor's own page on 25 November 2026. Framer and Squarespace showed prices in euros for our location, so those are in euros.
+This guide covers five alternatives for designers and what each costs. We read every price on each vendor's own page on 25 November 2026, and re-read the plan prices on 10 December 2026 with no change. Framer and Squarespace showed prices in euros for our location, so those are in euros.
 
 ![Hostinger's website builder page during its November sale, showing the Premium, Unlimited and Cloud Startup plans, each with its renewal price under the plan.](/guides/hostinger-website-builder-alternatives/hostinger.jpg "Hostinger's website builder plans during its November sale. The renewal line under each plan is the price to plan around. 25 November 2026")
 
@@ -30,7 +30,7 @@ The builder is included in Hostinger's web hosting plans, so you pay for hosting
 | --- | --- | --- | --- |
 | Premium | 3 | $10.99 a month | $12.99 a month |
 | Unlimited | Unlimited, with ecommerce free for 1 year | $16.99 a month | $18.99 a month |
-| Cloud Startup | Unlimited | $25.99 a month | $27.99 a month |
+| Pro (was Cloud Startup) | Unlimited | $25.99 a month | $27.99 a month |
 
 The first term costs less than the renewal rate, and that first-term price changes with each promotion. A sale was running when we checked, so we leave it out. Mailboxes and the custom domain are free for the first year. [Hostinger renewal prices in 2027](/guides/hostinger-renewal-prices/) works through the cost over several years.
 

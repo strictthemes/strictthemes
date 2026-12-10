@@ -1,22 +1,22 @@
 ---
-title: "Amazon SES pricing in 2027: the new plans, à la carte rates and the sandbox"
+title: "Amazon SES pricing in 2027: plans, à la carte, sandbox"
 description: What Amazon SES costs in 2027. The Essentials, Pro and Enterprise plans new accounts now start on, the $0.10 per 1,000 à la carte rate, attachments, dedicated IPs, and the sandbox limits.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
-Amazon SES is the cheapest of the big email services per email, but its pricing changed in 2026. SES now has three plans, Essentials, Pro and Enterprise. Since 21 July 2026, new accounts start on Essentials at $0.16 per 1,000 emails. The old pay-as-you-go rate of $0.10 per 1,000 still exists as "à la carte" pricing, and you can switch to it at any time.
+Amazon SES costs $0.10 per 1,000 emails on à la carte pricing, the lowest per-email price of the big email services, plus $0.12 per GB of attachments. Its pricing changed in 2026: SES now has three plans, Essentials, Pro and Enterprise. Since 21 July 2026, new accounts start on Essentials at $0.16 per 1,000 emails. The old pay-as-you-go rate of $0.10 per 1,000 still exists as "à la carte" pricing, and you can switch to it at any time.
 
-This guide is for developers who send email from an app on AWS or anywhere else. We read every number below on the Amazon SES pricing page and in the SES developer guide on 19 November 2026.
+This guide is for developers who send email from an app on AWS or anywhere else. We read every number below on the Amazon SES pricing page and in the SES developer guide on 19 November 2026, and re-read them on 10 December 2026. None changed.
 
 ![The Amazon SES pricing page, with the Essentials, Pro and Enterprise plans priced per 1,000 emails.](/guides/amazon-ses-pricing/ses.jpg "Amazon SES pricing plans, 19 November 2026")
 
 ## TL;DR
 
 - **New accounts start on Essentials at $0.16 per 1,000 emails,** with no monthly fee. That applies to accounts with no SES activity since 1 June 2025.
-- **À la carte is $0.10 per 1,000 emails,** with each extra feature billed on its own. You can switch to it any time, and AWS says a first switch from a default plan takes effect at once.
+- **À la carte is $0.10 per 1,000 emails,** with each extra feature billed on its own. You can switch to it any time, and AWS says that if you were defaulted to Essentials, your first switch to à la carte takes effect at once; other downgrades start at the next billing cycle, and upgrades are immediate.
 - **Pro is $0.22 per 1,000 plus $105 a month,** and includes managed dedicated IPs, email validation and deliverability tools. Enterprise is $0.23 per 1,000 plus $500.
 - **Attachments add $0.12 per GB.** Receiving email is $0.10 per 1,000 on à la carte.
 - **New accounts are in a sandbox:** 200 emails a day, 1 a second, and only to addresses you have verified, until AWS grants production access.
@@ -51,9 +51,9 @@ The tiers apply in steps, like tax brackets: each rate only covers the emails wi
 
 So for plain sending, à la carte is 37.5% cheaper than Essentials: $0.10 against $0.16 per 1,000. Essentials is worth its rate if you would otherwise pay for its included features one by one.
 
-## What Amazon SES costs, worked out
+## How much does Amazon SES cost for 10,000 or 250,000 emails?
 
-From the rates above, for messages without attachments:
+Amazon SES costs $1 a month for 10,000 emails on à la carte and $25 for 250,000, with no monthly fee. From the rates above, for messages without attachments:
 
 | Emails a month | À la carte | Essentials | Pro |
 | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ AWS's developer guide says every new SES account starts in a sandbox, separately
 - You can send at most 200 emails in 24 hours.
 - You can send at most 1 email a second.
 
-To leave it, you request production access in the SES console, saying whether you send marketing or transactional email. AWS says that if it can, it grants the request within 96 hours, and that it may ask for more information first.
+Sandbox limits count recipients, not messages: an email to 10 recipients counts as 10. To leave it, you request production access in the SES console (or with the AWS CLI), saying whether you send marketing or transactional email and giving your website URL. AWS says verifying your domain first helps the request get approved faster. AWS says its support team gives an initial response within 96 hours and, if it can, grants the request in that time, and that it may ask for more information first.
 
 So SES has no free plan in the usual sense. New AWS customers get up to $200 in AWS Free Tier credits that can be spent on SES, and a free account plan for 6 months. The sandbox is for building and testing, not for sending to customers.
 
@@ -99,6 +99,8 @@ What it does not do: it is not a sandbox for development email, and it does not 
 **Good for:** a check before launch, and after any change to your domain's DNS or your email's template.
 
 ## Which Amazon SES pricing should you choose?
+
+Choose à la carte if you only need to send email, and a plan only if the features it bundles would cost more separately.
 
 - **You just send email and handle deliverability yourself:** switch to à la carte. It is the lowest price per email.
 - **You want dedicated IPs, validation and deliverability reports from SES:** Pro, if their à la carte prices would add up to more than $105 a month.

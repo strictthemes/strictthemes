@@ -1,15 +1,15 @@
 ---
-title: "Cloudflare Pages and Workers pricing in 2027: what is free, and what costs"
+title: "Cloudflare Pages and Workers pricing in 2027"
 description: Cloudflare Pages and Workers pricing in 2027. Static files are free, Workers Paid starts at $5 a month, functions bill as Workers, and the limits on builds, files and KV.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
 Cloudflare Pages is free for static files, with no charge for bandwidth or for requests that only fetch a file. You start paying in two cases: when your site runs server code through Pages Functions, and when you need more builds or files than the free plan allows. There is also a change to know about first. Cloudflare's own Pages docs now tell you to start new sites on Workers instead.
 
-This guide is for anyone who deploys to Cloudflare by hand, from Git or from a coding agent. We read every number below in Cloudflare's docs and on its pricing pages on 18 November 2026, and checked them again on 9 December.
+This guide is for anyone who deploys to Cloudflare by hand, from Git or from a coding agent. We read every number below in Cloudflare's docs and on its pricing pages on 18 November 2026, and read them again on 10 December: the Workers pricing page (changed 8 December) and the Pages limits page (changed 28 November) show the same numbers as below. For what Pages is and what changed in 2026, see [Cloudflare Pages in 2027](/guides/cloudflare-pages-overview/).
 
 ![The Cloudflare Pages documentation, last updated 28 November 2026, saying: for new static sites and full-stack applications, start with Cloudflare Workers.](/guides/cloudflare-pages-pricing/pages-docs.jpg "Cloudflare's Pages docs, 9 December 2026")
 
@@ -106,6 +106,20 @@ Static files also stop being free if you turn on Workers Caching. Cloudflare's W
 
 So for a new static site on Cloudflare, Workers is now the safer choice. An existing Pages site keeps working, and Cloudflare has a guide for moving it to Workers.
 
+## Cloudflare Pages or Netlify: which is cheaper?
+
+Cloudflare Pages is cheaper for static files: its static requests are free and unlimited, while Netlify's free plan has 300 credits a month and pauses every site when they run out. Figures below are from each vendor's pricing page or docs, read on 10 December 2026.
+
+| | Cloudflare Pages (free) | Netlify Free |
+| --- | --- | --- |
+| Price | $0 | $0 |
+| Static file traffic | Free and unlimited | Bandwidth costs 20 credits per GB, from a pool of 300 |
+| Builds | 500 a month, 1 at a time | A production deploy costs 15 credits |
+| When the free allowance ends | Server code is capped at 100,000 requests a day | Every site on the account is paused until next month |
+| Paid plan | Workers Paid, $5 a month | Personal $9 or Pro from $20 a month |
+
+See [Netlify pricing in 2027](/guides/netlify-pricing/) for the credit rates.
+
 ## If you would rather not run Cloudflare
 
 Cloudflare is hard to beat on price for static files. What it asks in return is comfort with its dashboard, its limits and, for builds and functions, its command-line tools. If you want a static site online without those, these are three ways to compare:
@@ -147,6 +161,10 @@ For more hosts, see the Cloudflare Pages alternatives on [bootstrap.build](https
 However you publish, check the live page against your design, not only the build. [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/) shows how.
 
 ## FAQ
+
+### Is Cloudflare Pages cheaper than Netlify?
+
+For static files, yes: Cloudflare serves them free and unlimited, while Netlify's free plan has a 300-credit monthly pool that pauses your sites when used up. For builds and functions the answer depends on usage: see the comparison table above.
 
 ### Is Cloudflare Pages free?
 

@@ -1,21 +1,22 @@
 ---
-title: "Cursor pricing in 2027: now Grok Build, with weekly usage and third-party models"
+title: "Cursor pricing in 2027: now Grok Build, weekly usage"
 description: What Cursor costs in 2027, now that it is called Grok Build and sold as part of The X Subscription. Free, Plus, Premium, Super, Ultra and Teams, the weekly usage pool, and how third-party models are billed.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
 Cursor is now called Grok Build. SpaceX completed its acquisition of Cursor in August 2026, and on 30 November the editor was renamed the Grok Build desktop app. Grok's announcement says the editor, your agent sessions and third-party models work as before. Plans are sold as part of The X Subscription, one subscription for Grok, Grok Build and X, and cursor.com/pricing now redirects to Grok's pricing page. There are five individual plans: Free, Plus at $8 a month, Premium at $30, Super at $100 and Ultra at $200. Each paid plan includes a weekly pool of usage for Cursor's own models. Third-party models, from OpenAI, Anthropic, Google and others, are not in the pool: on Premium and up you pay their API list price from prepaid credit.
 
-This guide is for developers who use Cursor or are choosing a coding agent. We read every number below on Grok's pricing page and in the Grok Build docs on 9 December 2026. If you are on an older Cursor plan, such as Pro or Pro+, it keeps working: see [the section on legacy plans](#if-you-are-on-a-legacy-cursor-plan).
+This guide is for developers who use Cursor or are choosing a coding agent. We read every number below on Grok's pricing page and in the Grok Build docs on 9 December 2026, and read the pricing page again on 10 December: the monthly prices and usage multiples are unchanged. That page shows monthly prices only, so the yearly prices below are not confirmed there, and it lists no Teams prices. Teams seat prices come from the Grok Build docs. For what Cursor is now and its security record, see [Cursor in 2027](/guides/cursor-overview/). If you are on an older Cursor plan, such as Pro or Pro+, it keeps working: see [the section on legacy plans](#if-you-are-on-a-legacy-cursor-plan).
 
 ![Grok's pricing page, where cursor.com/pricing now leads, with Free at $0, Plus at $8 and Premium at $30 a month.](/guides/cursor-pricing/grok-pricing.jpg "Grok's pricing page, 9 December 2026")
 
 ## TL;DR
 
 - **Cursor is now Grok Build,** sold as part of The X Subscription, which also covers Grok and X features. Old Cursor plans keep working unless you switch.
+- **How much is Cursor? $0 to $200 a month,** with Free, Plus, Premium, Super and Ultra tiers.
 - **Plus is $8 a month,** with Cursor's own models only: no third-party models, no Cloud Agents, no own API keys.
 - **Premium is $30 a month,** with 4 times Plus's usage, Cloud Agents, code review, and third-party models at API list price.
 - **Super is $100 and Ultra $200,** with 15 and 50 times Plus's usage.
@@ -34,7 +35,7 @@ This guide is for developers who use Cursor or are choosing a coding agent. We r
 | Teams | $30, $100 or $200 per seat | Not listed | Matches the seat's tier | API list price, plus the Grok Build Token Rate |
 | Enterprise | Custom | Custom | Pooled | API list price, plus the Grok Build Token Rate |
 
-Prices exclude tax. Annual billing is $80 a year for Plus, $300 for Premium, $1,000 for Super and $2,000 for Ultra, which saves up to two months a year.
+Prices exclude tax. Grok's pricing page shows monthly prices only; the yearly prices here are from earlier pricing pages and were not visible on 10 December. Annual billing is $80 a year for Plus, $300 for Premium, $1,000 for Super and $2,000 for Ultra, which saves up to two months a year.
 
 **What each plan adds.** Plus runs Agent with Cursor's own models at fixed settings, with no Auto mode: medium effort, with Fast mode off. Premium adds Cloud Agents and Automations, code hosting on Cursor's Origin, code review with Bugbot, third-party models and Grok Bot. Super adds priority model access at peak times. Ultra adds the earliest access to new products and models.
 
@@ -118,6 +119,14 @@ What it does not do: it runs no server code, so a Next.js app with server render
 However you publish, check the live page against your design. [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/) shows how. For other coding tools, see [Windsurf pricing in 2027](/guides/windsurf-pricing/) and [Bolt.new pricing in 2027](/guides/bolt-new-pricing/), or compare them in [v0 alternatives in 2027](/guides/v0-alternatives/).
 
 ## FAQ
+
+### How do I cancel Cursor?
+
+Cancel at least 24 hours before the renewal date to avoid another charge, according to Grok's pricing page. Spent prepaid credit is not refundable; the trial and refund details are in [Cursor in 2027](/guides/cursor-overview/#how-do-i-cancel-cursor).
+
+### Is Cursor free?
+
+Yes, there is a Free plan with limited agent and chat requests, and no third-party models. Paid plans start at $8 a month.
 
 ### How much does Cursor cost?
 

@@ -1,15 +1,15 @@
 ---
-title: "Fly.io pricing in 2027: machines, volumes, bandwidth and the free trial"
-description: What Fly.io costs in 2027. Machine prices by size, volumes, bandwidth by region, IP addresses, the $1 free trial, support plans, and how to keep a small app's bill low.
+title: "Fly.io pricing in 2027: machines, volumes and the free plan"
+description: What Fly.io costs in 2027. Machine prices by size, volumes, bandwidth by region, IP addresses, the Free plan with $5 of monthly usage, support plans, and how to keep a bill low.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
-Fly.io has no plans to pick from. You pay for what you run: machines by the second, volumes by the GB you provision, and bandwidth by the GB that leaves Fly. The smallest machine, shared-cpu-1x with 256 MB of memory, is $2.19 a month if it runs all month. New accounts get a $1 trial credit with no card.
+Fly.io has no plans to pick from. You pay for what you run: machines by the second, volumes by the GB you provision, and bandwidth by the GB that leaves Fly. The smallest machine, shared-cpu-1x with 256 MB of memory, is $2.19 a month if it runs all month. New accounts start on a Free plan: $1 of credit with no card, which expires after 7 days, and $5 of usage a month once you add a card.
 
-This guide is for developers who deploy an app or an API to Fly, including apps built with a coding agent. We read every number below on Fly's pricing page and in its docs on 19 November 2026. Prices are for Fly's default region, Ashburn in the United States. Other regions can cost a little more.
+This guide is for developers who deploy an app or an API to Fly, including apps built with a coding agent. We read every number below on Fly's pricing page and in its docs on 19 November 2026, and re-read them on 10 December 2026. What changed: the old "waived if under $5" rule is now a Free plan with $5 of usage a month, the free-trial limits are different, and reservation discounts are 10% to 30%. Machine, volume and bandwidth prices are the same. Prices are for Fly's default region, Ashburn in the United States. Other regions can cost a little more.
 
 ![Fly.io's pricing page, headed Start for free, pay as you grow, with the line $1 free to start, no credit card needed.](/guides/fly-io-pricing/fly.jpg "Fly.io's pricing page, 19 November 2026")
 
@@ -19,8 +19,8 @@ This guide is for developers who deploy an app or an API to Fly, including apps 
 - **Stopped machines cost almost nothing.** You pay $0.15 per GB a month for their root filesystem, not for CPU or memory. Fly's auto-stop feature uses this.
 - **Volumes are $0.15 per GB a month,** billed on the size you provision, even when no machine uses them.
 - **Bandwidth out is $0.02 per GB in North America and Europe,** and up to $0.12 in Africa and India. Inbound is free.
-- **Fly waives a personal organization's bill if it comes to less than $5 a month.** That makes a very small app close to free, once a card is on file.
-- **The trial is $1 of credit for 7 days,** with no card. When it runs out, machines stay stopped until you add a card.
+- **The Free plan gives $5 of usage a month once you add a card.** A very small app can stay inside it. Past $5, the organization moves to Pay As You Go and the whole month is billed at standard rates.
+- **Without a card you get $1 of credit for 7 days,** and machines stop after 5 minutes of continuous running. When the credit runs out you cannot create new resources until you add a card.
 
 ## Fly.io machine prices
 
@@ -29,7 +29,10 @@ These are the monthly prices on Fly's pricing page for a machine that runs all m
 | Machine | CPU | Memory | A month |
 | --- | --- | --- | --- |
 | shared-cpu-1x | 1 shared | 256 MB | $2.19 |
+| shared-cpu-1x | 1 shared | 512 MB | $3.69 |
+| shared-cpu-1x | 1 shared | 1 GB | $6.70 |
 | shared-cpu-2x | 2 shared | 512 MB | $4.39 |
+| shared-cpu-2x | 2 shared | 2 GB | $13.39 |
 | shared-cpu-4x | 4 shared | 1 GB | $8.78 |
 | shared-cpu-8x | 8 shared | 2 GB | $17.55 |
 | performance-1x | 1 dedicated | 2 GB | $33.00 |
@@ -38,7 +41,7 @@ These are the monthly prices on Fly's pricing page for a machine that runs all m
 | performance-8x | 8 dedicated | 16 GB | $264.01 |
 | performance-16x | 16 dedicated | 32 GB | $528.02 |
 
-Fly also lists shared-cpu-6x and the even performance sizes in between. You can add memory to any machine at $6 per GB a month, up to 128 GB.
+Fly also lists shared-cpu-6x and the even performance sizes in between. On 10 December 2026 Fly's page showed the rows for shared-cpu-1x, shared-cpu-2x 2 GB, performance-1x and performance-2x; the other rows are from our 19 November read. You can add memory to any machine at $6 per GB a month, up to 128 GB.
 
 Shared CPUs are fine for most web apps and small APIs. Performance CPUs are dedicated cores, for work that keeps the CPU busy.
 
@@ -59,22 +62,23 @@ Shared CPUs are fine for most web apps and small APIs. Performance CPUs are dedi
 
 Every app gets a shared IPv4 address and IPv6 addresses at no charge. A dedicated IPv4 address is optional. Volumes are the line that catches people out: they are billed on the size you ask for, not what you use, and they keep billing when no machine is attached.
 
-## The Fly.io free trial
+## The Fly.io Free plan and trial
 
-Fly's free trial docs set these terms:
+Fly's free plan docs set these terms:
 
-- **$1 of credit, no card, for 7 days.** The pricing page shows the same: "$1 free to start".
-- **Small limits.** Up to 10 machines, at most shared-cpu-2x with 4 GB, and volumes up to 20 GB.
-- **Trial machines stop after 5 minutes.** So a trial app is for trying a deploy, not for hosting.
-- **When the credit runs out,** your machines stay stopped. Fly may delete trial resources, though the apps themselves are kept. Adding a card lifts the limits.
+- **No card:** a one-time $1 credit that expires after 7 days. Machines stop after 5 minutes of continuous running. When the credit runs out, you cannot create new resources until you add a card.
+- **With a card:** $5 of usage each month, with a fresh $5 on the 1st. It covers machines, volumes, data transfer and the $4 Managed Postgres Developer plan.
+- **Limits:** 1 member, up to 3 machines with no performance machines, volumes up to 5 GB each, and community support only.
+- **When the $5 runs out,** the organization moves to Pay As You Go automatically, and the whole month is billed at standard rates from the first cent. The Free plan limits are lifted.
+- **Some things are free on every plan:** the first 10 GB of volume snapshots, the first 10 single-hostname SSL certificates, inbound data, a shared IPv4 address and IPv6.
 
-Accounts on Fly's older plans, which it stopped offering in October 2024, keep the free allowances those plans included. New accounts do not get them.
+The Free plan does not expire, but the $1 credit does. Fly's docs say accounts on its older plans, which it stopped offering in October 2024, keep the allowances those plans included; we did not find that line again on 10 December.
 
 ## Support, reservations and credits
 
 **Support** is a separate monthly plan: Standard at $29, Premium at $199, and Enterprise from $2,500. Community support is free.
 
-**Reservations** give a 40% discount if you prepay a year. For example, $36 a year buys $5 a month of credit for shared machines in one region. The credit covers CPU and extra memory only, and does not roll over. They make sense once you know what you run every month.
+**Reservations** are a 12-month commitment. A regional reservation, paid 12 months upfront, is 30% off. A global reservation is 20% off if you pay upfront, or 10% off if you pay monthly. They make sense once you know what you run every month.
 
 **Startups** can apply for up to $15,000 in credits.
 
@@ -84,7 +88,7 @@ Fly's own docs point to auto-stop: a machine that stops when no requests arrive,
 
 The other habits are plain ones. Pick the smallest machine that works and size up when you see it struggle. Delete volumes you no longer use, since they bill while detached. Skip the dedicated IPv4 address unless something needs it. And keep an eye on bandwidth from machines in Africa, India or Asia Pacific, where data leaving Fly costs two to six times more.
 
-Fly's docs work through examples. A background worker on one shared-cpu-1x machine, running all month, is $2.21. A small web app with a 10 GB volume and Fly's Managed Postgres is $43.67, and most of that is the database: the app machine and its volume are $5.19. So a small app with no managed database can stay under the $5 that Fly waives for a personal organization. Fly's docs are clear that there is no free tier, but in practice that waiver works like one.
+Fly's docs work through examples. A background worker on one shared-cpu-1x machine, running all month, is $2.21. Fly's Managed Postgres has a $4 Developer plan, which the Free plan's $5 can cover, and a Basic plan at $38 plus $0.28 per GB of storage, so a database is where a small bill grows. A small app with no managed database can stay inside the $5 of monthly usage on the Free plan.
 
 ## If your site is only static files
 
@@ -126,7 +130,7 @@ For other app hosts, see the [Heroku alternatives](https://bootstrap.build/artic
 
 ## Is Fly.io right for you?
 
-- **A small API or a side project:** yes. One shared-cpu-1x machine with auto-stop can stay under the $5 Fly waives.
+- **A small API or a side project:** yes. One shared-cpu-1x machine with auto-stop can stay inside the Free plan's $5.
 - **An app with users in many regions:** yes, it is what Fly is built for. Budget for higher bandwidth outside North America and Europe.
 - **A database you run yourself:** possible on a volume. Remember volumes bill on provisioned size and you manage backups.
 - **A team that wants a support contract:** add Standard at $29 or Premium at $199.
@@ -138,7 +142,7 @@ Wherever you deploy, check the live page, not only the build. [Put an agent-buil
 
 ### Is Fly.io free?
 
-Not for new accounts. Fly's docs say there is no free tier. New accounts get a 7-day trial with $1 of credit and no card. After that you add a card and pay for usage, though Fly waives a personal organization's bill if it is under $5 a month, so a very small app can cost nothing. Accounts on plans from before October 2024 keep their old free allowances.
+Partly. New accounts start on a Free plan: $1 of credit with no card, which expires after 7 days, then $5 of usage a month once you add a card. The Free plan allows up to 3 machines and volumes up to 5 GB each. If usage passes $5, the organization moves to Pay As You Go and the whole month is billed at standard rates.
 
 ### How much does Fly.io cost per month?
 
@@ -154,7 +158,7 @@ Outbound data is $0.02 per GB in North America and Europe, $0.04 in Asia Pacific
 
 ### What happens when the Fly.io trial ends?
 
-When the $1 credit runs out, your machines stay stopped and Fly may delete trial resources. Your apps are kept. Adding a card lifts the trial limits.
+When the $1 credit runs out or 7 days pass, you cannot create new resources until you add a card. Without a card, machines also stop after 5 minutes of continuous running. Adding a card gives $5 of usage a month and lifts those limits.
 
 ### Does Fly.io charge for IP addresses?
 

@@ -1,15 +1,15 @@
 ---
-title: "Postmark pricing in 2027: Basic, Pro, Platform and the free plan"
+title: "Postmark pricing in 2027: Basic, Pro, Platform, free plan"
 description: What Postmark costs in 2027 at each volume, from the free 100 emails a month to 1.5 million, what each plan adds, the add-ons, and how it compares with Resend.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-11-18
+checked: 2026-12-10
 author: andrian
 ---
 
 Postmark sends transactional email: password resets, receipts, sign-in links. It has a free developer plan with 100 emails a month, and three paid plans whose price rises with the number of emails you send. At 10,000 emails a month, Basic is $15, Pro is $16.50 and Platform is $18.
 
-This guide is for developers who send email from an app. It covers what each plan costs at each volume, what the plans add, the add-ons, and what Postmark does not tell you about where your email lands. We read every number below on Postmark's pricing page on 18 November 2026.
+This guide is for developers who send email from an app. It covers what each plan costs at each volume, what the plans add, the add-ons, and what Postmark does not tell you about where your email lands. We read every number below on Postmark's pricing page on 18 November 2026, and re-read the page on 10 December 2026. The plan prices at 10,000 emails, overage rates and add-on prices were the same; the larger volume steps in the tables are from 18 November.
 
 ![Postmark's pricing page, headed Simple pricing that scales with your business, with a slider for monthly email volume.](/guides/postmark-pricing/postmark.jpg "Postmark's pricing page, 18 November 2026")
 
@@ -56,7 +56,9 @@ So Pro costs 10% more than Basic, and Platform 20% more, at every volume. Overag
 
 Postmark's feature table also lists the REST API and SMTP, templates, webhooks, a sandbox mode for testing, bounce and spam data, and DKIM, SPF and DMARC authentication. Postmark keeps transactional and bulk email in separate message streams, so a newsletter does not share a stream with your password resets.
 
-**Add-ons:** dedicated IPs start at $50 a month per IP, for customers who send 300,000 emails a month or more, on Pro or higher. Custom data retention starts at $5 a month, also on Pro or higher.
+**Add-ons:** dedicated IPs start at $50 a month per IP, for customers who send 300,000 emails a month or more, on Pro or higher. Custom data retention starts at $5 a month, also on Pro or higher. DMARC monitoring starts at $14 a month per domain.
+
+**Billing rules on the page:** unused emails do not roll over to the next month. Overage emails are worked out at the end of the billing cycle and added to the next month's bill. Postmark does not offer annual plans yet.
 
 ## Postmark vs Resend on price
 

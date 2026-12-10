@@ -7,9 +7,9 @@ checked: 2026-11-25
 author: andrian
 ---
 
-GlockApps sells email deliverability tests. Its main test, Inbox Insight, sends your email to a seed list and reports where it landed at each mailbox provider: inbox, tabs, spam or missing. Each test uses one spam test credit. The paid plans bundle credits with DMARC reports, uptime monitors and IP reputation monitors.
+GlockApps costs $0 on the free plan (2 credits), then $59 a month billed yearly for Essential ($85 billed monthly), $99 for Growth ($142) and $129 for Enterprise ($185). Each plan's credits are tests: Essential includes 30 a month, which is the 360 a year. GlockApps sells email deliverability tests. Its main test, Inbox Insight, sends your email to a seed list and reports where it landed at each mailbox provider: inbox, tabs, spam or missing. Each test uses one spam test credit. The paid plans bundle credits with DMARC reports, uptime monitors and IP reputation monitors.
 
-The number people notice is 360. That is how many credits the Essential plan includes, but only when you pay for a year. It works out to 30 tests a month. This guide explains what each plan costs, what one credit buys, and what the same testing costs with other tools. We read every number on GlockApps' pricing page on 25 November 2026.
+The number people notice is 360. That is how many credits the Essential plan includes, but only when you pay for a year. It works out to 30 tests a month. This guide explains what each plan costs, what one credit buys, and what the same testing costs with other tools. We read every number on GlockApps' pricing page on 25 November 2026. On 10 December 2026 we read the page again: the yearly prices, credits and plan limits were unchanged. The page's monthly-billing prices and its credit packs sit behind a toggle and tabs that did not load for us, so those figures stay as read on 25 November.
 
 ![GlockApps' pricing page with annual billing, showing Free at $0, Essential at $59, Growth at $99 and Enterprise at $129 a month.](/guides/glockapps-pricing/glockapps-annual.jpg "GlockApps' pricing page, billed annually, 25 November 2026")
 
@@ -37,7 +37,9 @@ The page adds "Taxes may apply". For larger volumes it offers a custom plan thro
 
 ![GlockApps' pricing page with monthly billing, showing Essential at $85, Growth at $142 and Enterprise at $185 a month, with 30, 90 and 150 credits.](/guides/glockapps-pricing/glockapps-monthly.jpg "GlockApps' pricing page, billed monthly, 25 November 2026")
 
-## What 360 credits really buys
+## What do 360 GlockApps credits buy?
+
+They buy 360 Inbox Insight tests over a year on Essential billed yearly, which is 30 a month.
 
 **One credit is one Inbox Insight test.** GlockApps' FAQ says a test is one email sent to the full seed list or a shorter one, followed by one delivery report. However many seed addresses the test reaches, it counts as one test.
 
@@ -140,6 +142,10 @@ For more tools, see [cold email going to spam: a checklist and the tools that he
 - **You only need a spam score, not placement:** mail-tester.com is cheaper.
 
 ## FAQ
+
+### Is GlockApps worth it?
+
+It is worth it if you test often and also use its DMARC reports and monitors: on Essential billed yearly a test works out to about $1.97 with those tools included. For a few tests a month, packs or a pay-per-test tool cost less; see the worked example above.
 
 ### How much does GlockApps cost?
 

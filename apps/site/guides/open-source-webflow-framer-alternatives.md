@@ -3,13 +3,13 @@ title: "Open-source Webflow and Framer alternatives in 2027"
 description: Five open-source visual builders compared with Webflow and Framer. Webstudio, Silex, GrapesJS, Onlook and Puck, with their licenses, what each is for, and what self-hosting takes.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
 Webflow and Framer are closed platforms. Your site lives on their servers, in their format, at their price. An open-source builder lets you read the code, run it yourself, and keep your site if the company changes course. The catch is that "open-source Webflow alternative" covers very different things: a finished builder you can use today, a framework you build an editor with, or a code editor for designers.
 
-This guide sorts five real projects by what they are. We read each project's GitHub page and license on 25 November 2026. Star counts are from that day.
+This guide sorts five real projects by what they are. We read each project's GitHub page and license on 25 November 2026 and re-read them on 10 December 2026. Star counts in the table are from 10 December and licenses are unchanged. Webstudio's pricing page blocked our fetch on 10 December, so its prices are from 25 November. Screenshot captions keep their 25 November date.
 
 ![The Webstudio pricing page, with a choice between Cloud, where Webstudio hosts, and Self-host, where you host.](/guides/open-source-webflow-framer-alternatives/webstudio.jpg "Webstudio's pricing page, with cloud and self-host options, 25 November 2026")
 
@@ -24,12 +24,12 @@ This guide sorts five real projects by what they are. We read each project's Git
 
 ## At a glance
 
-| Project | License | What it is | Hosted option | Self-host | GitHub stars, 25 Nov 2026 |
+| Project | License | What it is | Hosted option | Self-host | GitHub stars, 10 Dec 2026 |
 | --- | --- | --- | --- | --- | --- |
 | Webstudio | AGPL-3.0 | Visual website builder | Free, Pro $15 a month billed yearly | Yes | 9.2k |
-| Silex | AGPL-3.0 | Visual builder for static sites | Free online editor | Yes, Docker or Node.js | 3.0k |
-| GrapesJS | BSD-style | Framework for web builders | Grapes Studio, free or $8.33 a month billed yearly | You build the app | 26.4k |
-| Onlook | Apache-2.0 | Desktop editor for code | No, it runs locally | Runs on your machine | 27.9k |
+| Silex | AGPL-3.0 | Visual builder for static sites | Free online editor | Yes, Docker or Node.js | 3.1k |
+| GrapesJS | BSD-style | Framework for web builders | Grapes Studio, free or $8.33 a month billed yearly | You build the app | 26.5k |
+| Onlook | Apache-2.0 | Desktop editor for code | No, it runs locally | Runs on your machine | 28.3k |
 | Puck | MIT | React visual editor library | Puck Cloud | You embed it | 13.8k |
 
 ## What "open source" changes, and what it doesn't
@@ -76,7 +76,7 @@ This guide sorts five real projects by what they are. We read each project's Git
 
 ![The GrapesJS GitHub README, describing a free and open-source web builder framework, with a diagram of where it sits between a CMS and a front end.](/guides/open-source-webflow-framer-alternatives/grapesjs.jpg "GrapesJS on GitHub, 25 November 2026")
 
-**Pricing:** the framework is free. Its team also runs Grapes Studio, a hosted builder: Starter is free with HTML and CSS export, and Pro is $8.33 a month billed yearly, or $10 monthly, with custom domains and no branding.
+**Pricing:** the framework is free. Its team also runs Grapes Studio, a hosted builder: Starter is free with HTML and CSS export, and Pro is $8.33 a month billed yearly, or $10 monthly, with 10 GB of cloud space, custom domains and no branding. Starter has 0.1 GB of cloud space.
 
 **License:** a BSD-style license in the repository. GitHub doesn't detect a standard license name for it, so read the file.
 
@@ -90,7 +90,7 @@ This guide sorts five real projects by what they are. We read each project's Git
 
 ![Puck's GitHub README, describing an open-source visual editor for React that you embed in your own app.](/guides/open-source-webflow-framer-alternatives/puck.jpg "Puck on GitHub, 25 November 2026")
 
-**Pricing:** the library is free. Its README also introduces Puck Cloud, a hosted service.
+**Pricing:** the library is free. Puck Cloud, a hosted backend, is sold separately: its AI module is available, while Pages, Auth, Assets and Multiplayer were in early access on 10 December 2026. Its prices are on a separate pricing page.
 
 **License:** MIT, which allows internal and commercial use.
 
@@ -108,7 +108,7 @@ This guide sorts five real projects by what they are. We read each project's Git
 
 **License:** Apache-2.0.
 
-**Limitations:** it edits an app's code, so you need a code project, and a developer to set it up and deploy it. It doesn't host sites.
+**Limitations:** it is an Electron app for macOS and Windows with no published Linux build, it edits an app's code, so you need a code project, and a developer to set it up and deploy it. It doesn't host sites.
 
 **Good for:** designers on product teams who want to edit the real front end instead of handing over mockups.
 

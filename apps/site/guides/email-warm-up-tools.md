@@ -1,22 +1,22 @@
 ---
-title: "Email warm-up tools in 2027: what they cost, and when a placement test is enough"
+title: "Email warm-up tools compared: prices and what to pick"
 description: Six email warm-up tools compared in 2027 with their prices, plus how inbox placement testing differs, what each costs per mailbox or per test, and which one you actually need.
 kind: Roundup
 date: 2026-11-20
-checked: 2026-11-20
+checked: 2026-12-10
 author: andrian
 ---
 
 Email warm-up and inbox placement testing are often sold together, but they do different jobs. A warm-up tool sends and engages with email from your mailbox so it builds a sending history. A placement test sends one real message to a list of test inboxes and tells you which folder each copy landed in. One acts on your reputation. The other measures where you stand.
 
-This guide compares six warm-up tools and shows where a placement test fits. We read every price below on each vendor's own pricing page on 20 November 2026. We did not run any of these tools, so we compare what vendors publish, not results.
+This guide compares six warm-up tools and shows where a placement test fits. We read every price below on each vendor's own pricing page on 20 November 2026 and re-read them on 10 December 2026. Nothing changed for Warmy, Instantly, InboxAlly or Folderly. lemlist's page showed the same amounts in dollars where we saw euros before, and we could not confirm MailReach's single-mailbox price or Unspam's per-test rates (details below). Image captions keep their 20 November dates. We compare what vendors publish, not results.
 
 ## TL;DR
 
-- **Warm-up pricing differs by vendor.** MailReach is €25 per mailbox a month as shown, and Folderly's core product is $96 per mailbox a month on a yearly plan. Warmy, Instantly, lemlist and InboxAlly price by plan.
+- **Warm-up pricing differs by vendor.** MailReach was €25 per mailbox a month on 20 November (not reconfirmed), and Folderly's core product is $96 per mailbox a month on a yearly plan. Warmy, Instantly, lemlist and InboxAlly price by plan.
 - **Instantly bundles warm-up with sending,** from $47 a month with unlimited accounts and unlimited warm-up. It is a cold email sending platform, so you also move your sending to it.
 - **InboxAlly starts at $149 a month.** It trains inbox providers with engagement from its seed inboxes, and is built for senders with a placement problem.
-- **A placement test is a different tool.** It does not warm anything up. It tells you whether mail lands in the inbox, in Promotions or in spam. Unspam charges $0.50 per inbox placement test on its Custom plan, with a free plan that includes 3.
+- **A placement test is a different tool.** It does not warm anything up. It tells you whether mail lands in the inbox, in Promotions or in spam. Unspam's free plan includes 3 inbox placements a month, and its Custom plan is pay per test above a $5 monthly minimum.
 - **Which comes first depends on the sender.** Warm-up is sold for new cold-email mailboxes with no history. If your domain already sends to real subscribers, a test is a quicker first check.
 
 ## What each kind of tool does
@@ -36,10 +36,10 @@ A placement test reports the result, as Unspam puts it: Inbox, Promotions, Spam,
 
 | Tool | Price as shown | Billing unit | Free option | Placement tests |
 | --- | --- | --- | --- | --- |
-| MailReach | €25 a mailbox a month, 20% off yearly | Per mailbox | None listed | 20 spam test credits included |
+| MailReach | €25 a mailbox a month on 20 November, 20% off yearly | Per mailbox | None listed | 20 spam test credits included |
 | Warmy | From $49 a month | Plan, by warm-up volume | 7-day trial, no card | Shared test credits, allowance not published |
 | Instantly | From $47 a month | Plan | 2 free placement tests | Unlimited on paid plans |
-| lemlist (lemwarm) | From 55€ a month, billed yearly | Plan | Free trial | Deliverability testing included |
+| lemlist (lemwarm) | From 55 a month billed yearly (shown as 55€ or $55 by location) | Plan | 14-day free trial | Deliverability testing included |
 | InboxAlly | From $149 a month | Plan, by seed emails a day | 10-day trial, no card | Included |
 | Folderly | $96 a mailbox a month, billed yearly | Per mailbox | Inbox Insights: 2 tests a month | Inbox Insights, separate |
 
@@ -51,9 +51,9 @@ A placement test reports the result, as Unspam puts it: Inbox, Promotions, Spam,
 
 ![MailReach's pricing page, with the All-In-One plan at 25 euros per mailbox per month.](/guides/email-warm-up-tools/mailreach.jpg "MailReach's pricing page, 20 November 2026")
 
-The All-In-One plan is €25 per mailbox a month, shown in euros, and the Annually switch says it saves 20%. It includes warm-up with up to 100 emails a day, 20 spam test credits, a reputation dashboard and domain and inbox health checks for blacklists, SPF, DKIM and DMARC. A separate Spam Tester option sells test credits from 20 to 10,000 a month. Agencies are asked to ask for custom pricing.
+The All-In-One plan was €25 per mailbox a month on 20 November, shown in euros, and the Annually switch says it saves 20%. On 10 December the page used a mailbox slider and showed $19.50 a mailbox at a larger mailbox count, so we could not confirm a single-mailbox price. It includes warm-up with up to 100 emails a day, 20 spam test credits, a reputation dashboard and domain and inbox health checks for blacklists, SPF, DKIM and DMARC. A separate Spam Tester option sells test credits from 20 to 10,000 a month. Agencies are asked to ask for custom pricing.
 
-What it does not do: the price scales with every mailbox you warm, so ten mailboxes is ten times the price. The page also shows an Autumn sale of 20% off the first 30 days.
+What it does not do: the price scales with every mailbox you warm, so ten mailboxes is ten times the price. MailReach also runs seasonal first-month discounts.
 
 **Good for:** a few sending mailboxes that need warm-up and the occasional test together.
 
@@ -83,11 +83,11 @@ What it does not do: it is a sending platform, so warm-up comes with moving your
 
 ### 4. lemlist (lemwarm): best if you already use lemlist
 
-[lemlist](https://www.lemlist.com/) bundles its warm-up and deliverability hub into its outreach plans. The Email plan starts at 55€ a month billed yearly, shown for 50,000 emails a month, or 69€ billed monthly. Multichannel is 87€ yearly or 109€ monthly.
+[lemlist](https://www.lemlist.com/) bundles its warm-up and deliverability hub into its outreach plans. The Email plan starts at 55 a month billed yearly (20% off), shown for 50,000 emails a month, or 69 billed monthly. Multichannel is 87 yearly or 109 monthly. The amounts were the same on 10 December, shown in dollars rather than euros.
 
 ![lemlist's pricing page, with the Email plan at 55 euros and Multichannel at 87 euros a month on yearly billing.](/guides/email-warm-up-tools/lemlist.jpg "lemlist's pricing page, shown in euros, 20 November 2026")
 
-The Email plan lists email warm-up and a deliverability hub, with deliverability testing and alerts. Prices are shown in euros for our location, and the page says local currency billing is available.
+The Email plan lists email warm-up and a deliverability hub, with deliverability testing and alerts. The currency follows the visitor's location, and the page lists local currency billing in $, € or £. lemlist's FAQ describes a 14-day free trial.
 
 What it does not do: you pay for the whole outreach platform, so it is more than you need if you only want warm-up.
 
@@ -125,7 +125,7 @@ What it does not do: pricing is spread across several products, so it is harder 
 
 ![Unspam's pricing page, with the free plan at $0 a month and 21 tests included.](/guides/email-warm-up-tools/unspam.jpg "Unspam's pricing page, 20 November 2026")
 
-The Free plan is $0 and includes 21 tests a month, with 3 inbox placements. The Custom plan is a monthly plan you size by test type: the page priced a default mix of 25 tests at $6.40 a month, with $0.50 for an inbox placement and $0.18 for a spam test. It never charges per inbox or per seat. DMARC monitoring is free for the first domain, then $6 for each extra domain.
+The Free plan is $0 and includes 21 tests a month: 5 spam tests, 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps. The Custom plan is pay per test above a $5 monthly minimum, and rates drop as you grow. On 20 November the page priced a default mix of 25 tests at $6.40 a month, with $0.50 for an inbox placement and $0.18 for a spam test. On 10 December it listed only the $5 minimum and $6.40 per 1,000 for email verification, so confirm the per-test rates before budgeting. We could not reconfirm the DMARC monitoring price (free for the first domain, $6 for each extra, on 20 November).
 
 What it does not do: it does not warm up mailboxes, send conversations or repair a reputation. It tells you where you land, so you can decide whether a warm-up tool is needed. For how it works with a sender, see [Resend pricing in 2027](/guides/resend-pricing/).
 
@@ -147,7 +147,7 @@ Warm-up builds a sending history by exchanging engaged emails between your mailb
 
 ### How much does an email warm-up tool cost?
 
-MailReach is €25 per mailbox a month, Folderly's core product is $96 per mailbox, Instantly starts at $47 a month, Warmy at $49 a month, lemlist at 55€ a month and InboxAlly at $149 a month. They bill by different units and currencies, so price your own setup. Prices are on each vendor's page and change.
+MailReach was €25 per mailbox a month on 20 November, Folderly's core product is $96 per mailbox, Instantly starts at $47 a month, Warmy at $49 a month, lemlist at 55 a month billed yearly and InboxAlly at $149 a month. They bill by different units and currencies, so price your own setup. Prices are on each vendor's page and change.
 
 ### Do I need warm-up for a newsletter?
 

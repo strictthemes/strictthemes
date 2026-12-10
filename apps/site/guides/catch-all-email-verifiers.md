@@ -3,13 +3,13 @@ title: "Best email verifiers for catch-all domains in 2027"
 description: Six email verifiers compared on how they handle catch-all (accept-all) domains, whether you pay for addresses they can't confirm, and what 1,000 checks cost.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
 Some mail servers say yes to every address on their domain. Ask about `jane@example.com` or `zzz123@example.com`, and the answer is the same: accepted. These are catch-all, or accept-all, domains. They are common at companies, which makes them a problem for anyone verifying a B2B list.
 
-This guide compares six email verifiers on what they do with catch-all addresses, whether they charge for results they can't confirm, and what 1,000 checks cost. We read every price and feature on each vendor's own pages on 25 November 2026.
+This guide compares six email verifiers on what they do with catch-all addresses, whether they charge for results they can't confirm, and what 1,000 checks cost. We read every price and feature on each vendor's own pages on 25 November 2026 and re-read them on 10 December 2026. The one change: Emailable now shows its prices in US dollars ($38 for 5,000 credits), where we saw euros before. Kickbox's pricing page would not load on 10 December, so its prices are from 25 November.
 
 ## TL;DR
 
@@ -40,7 +40,7 @@ What verifiers do about it:
 | Bouncer | Resolves catch-alls on Google and Microsoft infrastructure, by its own description | Unknowns are free | $6 (10,000 for $60) | Not listed |
 | ZeroBounce | `catch-all` status, plus AI Scoring at 1 credit per address | Unknowns are free | $9.90 on ZeroBounce ONE (10,000 for $99 a month) | 100 credits a month |
 | Kickbox | Labels accept-all addresses as Risky | Unknowns are refunded | $7 (10,000 for $70) | 100 verifications |
-| Emailable | Accept-all detection flag | Unknowns and duplicates are refunded | €7.60 (5,000 for €38) | 250 credits |
+| Emailable | Accept-all detection flag | Unknowns and duplicates are refunded | $7.60 (5,000 for $38) | 250 credits |
 | Unspam | Labels catch-alls as Risky | Unknowns are free. Risky results use a credit | $6.40 on the Custom plan | 10 single checks a day |
 
 ## 1. MillionVerifier: best for resolving catch-alls
@@ -107,7 +107,7 @@ What verifiers do about it:
 
 **What you pay for:** one credit per verification. Duplicates and unknown results are refunded to your balance when the list finishes.
 
-**Pricing:** priced in euros on our visit. 5,000 credits cost €38 at the regular price. A new account includes 250 free credits, and credits never expire.
+**Pricing:** 5,000 credits cost $38 ($0.0076 each), the minimum purchase and the only pack price the page lists. We saw the same amount in euros on 25 November, so the currency follows the visitor. A new account includes 250 free credits.
 
 **Limitations:** it detects accept-all addresses but doesn't claim to resolve them.
 

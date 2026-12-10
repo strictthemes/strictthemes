@@ -1,15 +1,15 @@
 ---
-title: "StatusGator and IsDown alternatives in 2027: tools that watch the services you depend on"
+title: "StatusGator and IsDown alternatives in 2027"
 description: Five ways to know when Stripe, AWS or GitHub has an incident before your team starts debugging. Prices, catalogue sizes and limits for StatusGator, IsDown, Pulsetic, StatusPal and Atlassian Statuspage.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
 Your app depends on services you don't run: a payment provider, an email API, a cloud host, an AI model. When one of them has an incident, your app breaks, and your team may spend an hour debugging code that was never the problem. Dependency monitoring fixes that. A tool watches the official status pages of the services you rely on and tells you when one of them opens an incident.
 
-StatusGator and IsDown are the two best-known tools built only for this. This guide covers them and three alternatives: an uptime monitor that adds dependency monitors to its plans, and two status page tools that can show a provider's status on your own page. We checked every price and limit on each vendor's own pages on 25 November 2026.
+StatusGator and IsDown are the two best-known tools built only for this. This guide covers them and three alternatives: an uptime monitor that adds dependency monitors to its plans, and two status page tools that can show a provider's status on your own page. We checked every price and limit on each vendor's own pages on 25 November 2026 and re-read them on 10 December 2026. Nothing changed, except that StatusPal now shows a Business plan at $299 a month, with a 50% launch discount for 12 months until 15 December.
 
 ![StatusGator's pricing page, with Free, Starter at $72, Team at $137 and Corporate at $274 a month, billed yearly.](/guides/statusgator-alternatives/statusgator.jpg "StatusGator's pricing page, billed yearly, 25 November 2026")
 
@@ -43,7 +43,7 @@ It has two limits worth knowing:
 
 ### 1. Pulsetic: best value if you also need uptime monitoring
 
-[Pulsetic](https://pulsetic.com/dependency-monitoring/) is an uptime monitor with dependency monitors in its plans. You pick services from a catalogue of 4,300+, and Pulsetic emails you when a provider opens an incident, each time it posts an update, and when it resolves the incident. Each dependency gets its own page with a 90-day incident history, the median time to resolve, and response times checked from 15 locations. You can add a dependency to your Pulsetic status page, so customers see the provider's incident next to your own monitors.
+[Pulsetic](https://pulsetic.com/dependency-monitoring/) (see our [Pulsetic overview](/guides/pulsetic-overview/)) is an uptime monitor with dependency monitors in its plans. You pick services from a catalogue of 4,300+, and Pulsetic emails you when a provider opens an incident, each time it posts an update, and when it resolves the incident. Each dependency gets its own page with a 90-day incident history, the median time to resolve, and response times checked from 15 locations. You can add a dependency to your Pulsetic status page, so customers see the provider's incident next to your own monitors.
 
 ![Pulsetic's dependency monitoring page, headed Get an email when a service you depend on has an incident, with a catalogue of 4,300+ services.](/guides/statusgator-alternatives/pulsetic.jpg "Pulsetic dependency monitoring, 25 November 2026")
 
@@ -113,7 +113,7 @@ These are status page tools first. They put a provider's status on your page for
 
 ![StatusPal's documentation on external dependencies, which display a SaaS provider's status on your status page.](/guides/statusgator-alternatives/statuspal.jpg "StatusPal documentation, 25 November 2026")
 
-**Pricing:** external services status is listed on the Startup plan, $99 a month, and above. The Hobby plan, $46 a month, does not list it. Every plan has a 14-day trial with no card.
+**Pricing:** external services status is listed on the Startup plan, $99 a month, and above. Business is $299 a month, shown at $149.50 with a 50% discount for 12 months until 15 December 2026. The Hobby plan, $46 a month, does not list it. Every plan has a 14-day trial with no card.
 
 **Limitations:** it is a status page product, so the entry price for this feature is high if you only want alerts. StatusPal does not publish how many providers it supports.
 

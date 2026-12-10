@@ -1,26 +1,26 @@
 ---
-title: "Windsurf pricing in 2027: now Devin Desktop, with Free, Pro, Max and Teams"
+title: "Windsurf pricing in 2027: now Devin Desktop"
 description: What Windsurf costs in 2027, now that it is called Devin Desktop. The Free, Pro, Max and Teams plans, how the daily and weekly usage allowance works, and what extra usage costs.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
-Windsurf has a new name. Cognition, the company behind it, now calls it Devin Desktop, and windsurf.com sends you to devin.ai. Its FAQ says Devin Desktop "is the new name for Windsurf" and that plans and pricing stay the same. The plans are Free, Pro at $20 a month, Max at $200 a month, and Teams at a flat $80 a month.
+Windsurf costs $0 on Free, $20 a month on Pro, $200 a month on Max and a flat $80 a month on Teams. It has a new name: Cognition renamed it Devin Desktop on 2 June 2026, and windsurf.com now sends you to devin.ai. Cognition's announcement and FAQ say plans and pricing stay the same.
 
-This guide is for developers who use Windsurf or are choosing a coding agent. We read every number below on Devin's pricing page and Devin Desktop's FAQ on 19 November 2026.
+This guide is for developers who use Windsurf or are choosing a coding agent. The screenshot below is dated 19 November 2026. We re-read Devin's pricing page, the Devin Desktop FAQ and the rename announcement on 10 December 2026. The prices are unchanged. We corrected two things: Max's allowance refreshes weekly, not daily and weekly, and the free model on Pro is called only "a free SWE model" on the pricing page, not SWE-2.
 
 ![Devin's pricing page for individuals, with Free at $0, Pro at $20 and Max at $200 a month.](/guides/windsurf-pricing/devin.jpg "Devin pricing for individuals, 19 November 2026")
 
 ## TL;DR
 
-- **Windsurf is now Devin Desktop.** The FAQ says it arrives as an update, and your plan, pricing, extensions and settings carry over.
+- **Windsurf is now Devin Desktop,** renamed on 2 June 2026. It arrives as an update, and your plan, pricing, extensions and settings carry over. Devin Local replaces the Cascade agent.
 - **Free is $0,** with a light quota for agents, limited models, and unlimited Tab completions and inline edits.
-- **Pro is $20 a month,** with frontier models from the major labs, cloud agents and free use of Cognition's SWE-2 model.
+- **Pro is $20 a month,** with higher quotas including frontier models, cloud agents (Devin Cloud) and a free SWE model.
 - **Max is $200 a month,** with much higher quotas and Devin Bots.
 - **Teams is a flat $80 a month** for up to 100 members, with shared on-demand credits and SSO.
-- **Usage refreshes daily and weekly.** Past it, you buy extra usage at API pricing.
+- **Usage refreshes daily and weekly on Pro, weekly on Max.** Past it, you buy extra usage at API pricing.
 
 ## Windsurf (Devin Desktop) plans in 2027
 
@@ -32,7 +32,7 @@ This guide is for developers who use Windsurf or are choosing a coding agent. We
 | Models | Limited | Full, including frontier models | Full | Full | Full |
 | Cloud agents | No | Yes | Yes | Yes | Yes |
 | Devin Bots | No | No | Yes | Yes | Yes |
-| Extra usage | No | At API pricing | At API pricing | Shared on-demand credits | Custom |
+| Extra usage | No | At API pricing | Not stated | Shared on-demand credits | Custom |
 
 Pro, Max and Teams can also use your ChatGPT plan. Teams adds multiplayer sessions, SAML or OIDC single sign-on, centralized billing, cost controls with 3 usage tiers and a Slack support channel. Enterprise adds SCIM, role-based access, deployment in your own cloud and dedicated account support.
 
@@ -40,11 +40,21 @@ Pro, Max and Teams can also use your ChatGPT plan. Teams adds multiplayer sessio
 
 ## How usage works
 
-Devin's FAQ says each paid plan comes with a usage allowance that refreshes automatically, both daily and weekly. The cost of each message depends on the model, the size of the task and how much reasoning it needs. Devin says most users will never hit their limits.
+Devin's pricing page says Pro's usage allowance refreshes daily and weekly, and Max's refreshes weekly. Teams has no per-member allowance: every member draws on shared on-demand credits. The cost of each message depends on the model, the size of the task and how much reasoning it needs. Devin says most users will never hit their limits.
 
 If you do, you can buy extra usage, which is consumed at API pricing. To make the allowance last, Devin's FAQ suggests shorter, more precise prompts, and smaller models for routine work: mini models and open source models use less.
 
 The page does not publish the allowance in tokens or messages, so you cannot work out in advance how far $20 goes. Check your usage in the app during the first week.
+
+## What changed when Windsurf became Devin Desktop?
+
+Cognition's announcement of 2 June 2026 lists these changes, and says the plan, pricing, extensions and other features remain the same:
+
+- **Agent Command Center** is the default view, showing local and cloud agents on a board.
+- **Devin Local** replaces Cascade as the main local agent. Cognition said the legacy Cascade agent would stay available until 1 July 2026, so it should now be gone.
+- **Third-party agents** can run inside the editor through the Agent Client Protocol.
+- **JetBrains:** the Windsurf plugin for JetBrains IDEs is in maintenance mode, and newer JetBrains releases can break it. The FAQ points to Devin over ACP instead.
+- **Accounts:** legacy Windsurf plan users can still manage settings at windsurf.com, and legacy Windsurf Enterprise plans keep working.
 
 ## Is Windsurf cheaper than Cursor?
 
@@ -102,7 +112,7 @@ However you publish, check the live page against your design. [Put an agent-buil
 
 ### Is Windsurf now called Devin Desktop?
 
-Yes. Devin Desktop's FAQ says it is the new name for Windsurf, built on the Windsurf IDE. It arrives as an update, and your plan, pricing, extensions and settings carry over. Windsurf for JetBrains IDEs is still available.
+Yes. Cognition renamed Windsurf to Devin Desktop on 2 June 2026. It is built on the Windsurf IDE and arrives as an update, and your plan, pricing, extensions and settings carry over. The Windsurf plugin for JetBrains IDEs still exists but is in maintenance mode.
 
 ### How much does Windsurf cost?
 
@@ -110,11 +120,11 @@ Free is $0, Pro is $20 a month and Max is $200 a month. Teams is a flat $80 a mo
 
 ### Did Windsurf's pricing change with the new name?
 
-No, according to Devin Desktop's FAQ: current plans and pricing stay the same, including legacy Windsurf Enterprise plans.
+No. Devin Desktop's FAQ says your current plan continues to work as it does today, including legacy Windsurf Enterprise plans.
 
 ### What happens when I reach my Windsurf usage limit?
 
-On a paid plan you can buy extra usage, consumed at API pricing. The allowance also refreshes on its own, daily and weekly.
+On Pro you can buy extra usage, consumed at API pricing. The allowance also refreshes on its own: daily and weekly on Pro, weekly on Max. The pricing page does not say what extra usage costs on Max.
 
 ### Is Windsurf Teams priced per user?
 

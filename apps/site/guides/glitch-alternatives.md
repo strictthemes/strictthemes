@@ -3,13 +3,13 @@ title: "Glitch alternatives in 2027: where to move your projects"
 description: Glitch ended project hosting in July 2025. Seven places to host what you built there in 2027, split into static sites and apps that need a server, with prices and limits.
 kind: Roundup
 date: 2026-11-18
-checked: 2026-11-18
+checked: 2026-12-10
 author: andrian
 ---
 
 Glitch ended project hosting on 8 July 2025. Its announcement kept dashboards and code downloads open through the end of 2025. On 18 November 2026, glitch.com sends you to the Glitch blog, and a project address we tried, `hello-express.glitch.me`, answers with "410 Gone".
 
-So the question now is where to put the code you saved. This guide splits the answer in two, because Glitch hosted both kinds of project. A static site is a folder of HTML, CSS, JavaScript and images, and almost any host will take it. An app that runs a Node server needs a host that runs code. We checked every price and limit below on the hosts' own pages on 18 November 2026.
+So the question now is where to put the code you saved. This guide splits the answer in two, because Glitch hosted both kinds of project. A static site is a folder of HTML, CSS, JavaScript and images, and almost any host will take it. An app that runs a Node server needs a host that runs code. We checked every price and limit below on the hosts' own pages on 18 November 2026, and re-read them on 10 December 2026. The Glitch redirect to its blog, the Val Town and Deno Deploy notices and every price were unchanged; only the Fly.io invoice sentence was updated.
 
 ![The Glitch blog post from 22 May 2025, headed Important Changes are Coming to Glitch.](/guides/glitch-alternatives/glitch.jpg "The announcement on the Glitch blog, 22 May 2025")
 
@@ -129,7 +129,7 @@ Many Glitch projects were Node apps: an Express server, a bot, a small API. Thos
 
 ![Fly.io's pricing page, headed Start for free, pay as you grow.](/guides/glitch-alternatives/fly.jpg "Fly.io's pricing page, 18 November 2026")
 
-**Pricing:** new accounts get $1 of free usage with no card. The smallest preset on the pricing page, a shared CPU with 256 MB of memory, is $2.19 a month in the region shown, with prices varying by region. Egress in North America and Europe is $0.02 per GB. Fly.io says it waives invoices under $5.
+**Pricing:** new accounts get $1 of free usage with no card. The smallest preset on the pricing page, a shared CPU with 256 MB of memory, is $2.19 a month in the region shown, with prices varying by region. Egress in North America and Europe is $0.02 per GB. Fly.io's pricing docs also list $5 of usage a month once a card is added, with limits on the free plan such as 3 machines.
 
 **Limitations:** you deploy with a command-line tool and a config file, which takes more setup than Glitch did. The bill depends on what you run, so use its cost calculator first.
 

@@ -3,13 +3,13 @@ title: "Azure Static Web Apps pricing in 2027: Free vs Standard"
 description: What Azure Static Web Apps costs in 2027. The Free plan's limits and what happens when you go over, Standard at $9 per app, bandwidth, storage, custom domains and APIs.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
-Azure Static Web Apps has two plans. Free costs nothing, for hobby and personal projects. Standard is $9 per app a month, for production. Both include 100 GB of bandwidth a month per Azure subscription. The difference that matters most is what happens when you go over: on Standard you pay $0.20 per GB, and on Free, Microsoft says it will stop serving your site.
+Azure Static Web Apps Free costs $0 and Standard costs $9 per app a month. Free is for hobby and personal projects, Standard for production. Both include 100 GB of bandwidth a month per Azure subscription. The difference that matters most is what happens when you go over: on Standard you pay $0.20 per GB, and on Free, Microsoft says it will stop serving your site.
 
-This guide is for developers who host a static site or a front end with an API on Azure. We read every number below on Microsoft's pricing page and in the Static Web Apps docs on 19 November 2026.
+This guide is for developers who host a static site or a front end with an API on Azure. We read every number below on Microsoft's pricing page and in the Static Web Apps docs on 19 November 2026. On 10 December 2026 we re-read the plans and quotas docs: the limits, the $0.20 per GB overage and the Dedicated retirement are unchanged. Microsoft's pricing page showed the Standard and edge prices as blanks when we re-read it, so the $9 and $17.52 figures are from 19 November.
 
 ![Microsoft's pricing table for Azure Static Web Apps, comparing the Free plan with Standard at $9 per app a month.](/guides/azure-static-web-apps-pricing/azure.jpg "Azure Static Web Apps pricing, 19 November 2026")
 
@@ -17,7 +17,7 @@ This guide is for developers who host a static site or a front end with an API o
 
 - **Free is $0,** with 100 GB of bandwidth per subscription, 2 custom domains per app and 0.5 GB of storage. If you go over, the site is not served.
 - **Standard is $9 per app a month,** billed by the hour. Bandwidth past 100 GB is $0.20 per GB.
-- **Standard adds custom authentication, more domains, more storage and an SLA,** and lets you bring your own Azure Functions app.
+- **Standard adds custom authentication, private endpoints, more domains, more storage and an SLA,** and lets you bring your own Azure Functions app.
 - **Enterprise-grade edge, with Azure Front Door, is $17.52 per app a month** on top of Standard.
 - **The Dedicated plan was retired on 31 October 2025.** Free and Standard are what is left.
 
@@ -33,12 +33,13 @@ This guide is for developers who host a static site or a front end with an API o
 | Apps per subscription | 10 | 100 |
 | Preview environments | 3 | 10 |
 | Custom authentication | No | Yes |
+| Private endpoint | No | Yes |
 | APIs with Azure Functions | Managed | Managed, or bring your own |
 | SLA | No | Yes |
 
 Standard's price is based on 730 hours a month, and Microsoft bills it by the hour. Both plans include free SSL certificates and Azure's built-in sign-in providers. A deployment can hold at most 15,000 files, on either plan.
 
-One number disagrees between Microsoft's own pages. The pricing page and the plans doc give Standard 5 custom domains per app. The quotas doc gives 6. Plan for 5.
+One number disagrees between Microsoft's own pages. The pricing page and the plans doc give Standard 5 custom domains per app. The quotas doc, updated 28 September 2026, still gives 6. Plan for 5.
 
 ## What the Free plan includes, and where it stops
 
@@ -59,6 +60,10 @@ Two other limits are easy to hit. Storage is 0.25 GB per deployment, so a site w
 Each app is priced on its own. Three sites on Standard are $27 a month before any overage.
 
 **Enterprise-grade edge** adds Azure Front Door to a Standard app, for DDoS protection and faster delivery worldwide. It is $17.52 per app a month on top of the $9.
+
+## Why is my Azure Static Web Apps bill higher than $9?
+
+Check the Cost Analysis meters first. A Microsoft Q&A thread from April 2026 describes one Standard app whose bill went from about $9 to $27 a month from 17 February, with no configuration change. The moderator suggested counting environments and instances. The asker had only one Standard environment, and the only fix that worked was deleting and recreating the app. A second user wrote in May 2026 that they saw the same on at least two accounts for about three months, until it was fixed on 14 May. Treat this as one reported incident, not Microsoft's stated policy. If your bill looks wrong, open a support ticket.
 
 ## APIs and other costs
 
@@ -118,7 +123,7 @@ Wherever you deploy, check the live page, not only the build. [Put an agent-buil
 
 ### Is Azure Static Web Apps free?
 
-Yes, there is a Free plan for hobby and personal projects. It includes 100 GB of bandwidth a month per subscription, 2 custom domains per app and free SSL. If you exceed its quotas, Microsoft says it will not serve your site.
+Yes, the Free plan costs $0. It is for hobby and personal projects and includes 100 GB of bandwidth a month per subscription, 2 custom domains per app and free SSL. If you exceed its quotas, Microsoft says it will not serve your site.
 
 ### How much does Azure Static Web Apps Standard cost?
 

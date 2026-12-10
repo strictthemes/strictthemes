@@ -1,21 +1,21 @@
 ---
-title: "Uptime.com alternatives in 2027: what the add-ons really cost"
+title: "Uptime.com alternatives in 2027: what add-ons cost"
 description: Uptime.com now sells monitoring, status pages, real user monitoring and extra probe locations as separate modules. Four alternatives that bundle more into one price, with what each costs.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
-Uptime.com is a mature uptime monitor with a long list of check types, 100+ probe servers and SLA reporting. Since 2025 it has been sold as separate modules. Website monitoring starts at $9 a month. Status pages, real user monitoring and extra probe locations are each priced on their own, so the bill grows as you add them.
+Uptime.com is a mature uptime monitor with a long list of check types, 100+ probe servers and SLA reporting. Since 2025 it has been sold as separate modules. Website monitoring starts at $9 a month, or $7 a month billed yearly ($84 a year). Status pages, real user monitoring and extra probe locations are each priced on their own, so the bill grows as you add them.
 
-This guide is for Uptime.com customers, and people comparing it, who want to know what the add-ons cost and where else to go. It covers four alternatives. We read every price on each vendor's own pricing page on 25 November 2026. Black Friday discounts are left out.
+This guide is for Uptime.com customers, and people comparing it, who want to know what the add-ons cost and where else to go. It covers four alternatives. We read every price on each vendor's own pricing page on 25 November 2026 and re-read them on 10 December 2026. Black Friday discounts are left out. On 10 December we confirmed Uptime.com's entry price and the Better Stack, HetrixTools and UptimeRobot plans. Uptime.com's higher tiers, status page, real user monitoring and probe location prices load by JavaScript and were not re-read, so they are as of 25 November. For Uptime.com's own details, see our [Uptime.com overview](/guides/uptime-com-overview/).
 
 ![Uptime.com's pricing page, billed yearly, with Website Monitoring starting at $7 a month for 10 Basic Checks, 1 Advanced Check and 25 SMS alerts.](/guides/uptime-com-alternatives/uptime-com.jpg "Uptime.com's pricing page, billed yearly, 25 November 2026")
 
 ## TL;DR
 
-- **Uptime.com's entry price is low, but status pages cost extra.** Monitoring starts at $9 a month. A status page adds $13 a month, and real user monitoring from $7.
+- **Uptime.com's entry price is low, but status pages cost extra.** Monitoring starts at $9 a month, or $7 billed yearly. A status page adds $13 a month, and real user monitoring from $7.
 - **Best all-in-one replacement: Pulsetic.** $9 a month includes monitoring at 60-second intervals, unlimited status pages and real user monitoring. It has no multi-step transaction checks.
 - **Best free plan with 1-minute checks: HetrixTools.** 15 monitors free, checked every minute, with status pages.
 - **Best free plan for many monitors: UptimeRobot.** 50 monitors free at a 5-minute interval.
@@ -27,7 +27,7 @@ Uptime.com's calculator prices each module by tier. These are the first tiers, f
 
 | Module | Smallest tier | Monthly | Yearly |
 | --- | --- | --- | --- |
-| Website monitoring | 10 Basic Checks, 1 Advanced Check, 25 SMS alerts | $9 | $84 |
+| Website monitoring | 10 Basic Checks, 1 Advanced Check, 25 SMS alerts | $9 | $84 ($7 a month) |
 | Website monitoring | 25 Basic Checks, 3 Advanced Checks, 50 SMS alerts | $19 | $180 |
 | Website monitoring | 50 Basic Checks, 5 Advanced Checks, 75 SMS alerts | $38 | $360 |
 | Status pages | 1 status page, 250 subscribers | $13 | $120 |
@@ -69,7 +69,7 @@ UptimeRobot showed us prices in euros. Its pricing notes say these are the amoun
 
 ## 1. Pulsetic: best all-in-one replacement
 
-[Pulsetic](https://pulsetic.com/) is an uptime monitor with status pages, real user monitoring and dependency monitoring in the same plan. It checks HTTP, SSL, ports, TCP, ping, keywords, cron jobs, domains and DNS. Dependency monitors watch the status of services you rely on, such as your payment or email provider.
+[Pulsetic](https://pulsetic.com/) (see our [Pulsetic overview](/guides/pulsetic-overview/)) is an uptime monitor with status pages, real user monitoring and dependency monitoring in the same plan. It checks HTTP, SSL, ports, TCP, ping, keywords, cron jobs, domains and DNS. Dependency monitors watch the status of services you rely on, such as your payment or email provider.
 
 ![Pulsetic's pricing page, showing the plan buttons and the add-ons: $0.20 per monitor, $5 per 100,000 RUM page views and $0.10 per SMS or call alert.](/guides/uptime-com-alternatives/pulsetic.jpg "Pulsetic's pricing page, 25 November 2026")
 
@@ -104,7 +104,7 @@ Solo includes 5 check regions, 30 SMS or call alerts, 10,000 real user monitorin
 
 ## 3. UptimeRobot: best free plan for many monitors
 
-[UptimeRobot](https://uptimerobot.com/) is a long-running uptime monitor with a large free plan. Paid plans add faster checks, more status pages and team seats.
+[UptimeRobot](https://uptimerobot.com/) (see our [UptimeRobot overview](/guides/uptimerobot-overview/)) is a long-running uptime monitor with a large free plan. Paid plans add faster checks, more status pages and team seats.
 
 ![UptimeRobot's pricing page, billed yearly, with Solo at €9, Team at €35 and Scale at €65 a month.](/guides/uptime-com-alternatives/uptimerobot.jpg "UptimeRobot's pricing page, billed yearly, as shown in euros, 25 November 2026")
 
@@ -116,13 +116,13 @@ Solo includes 5 check regions, 30 SMS or call alerts, 10,000 real user monitorin
 
 ## 4. Better Stack: best for on-call and transaction checks
 
-[Better Stack](https://betterstack.com/) combines uptime monitoring with on-call scheduling, incident management, status pages and logs. Its monitors check as often as every 30 seconds, and its transaction monitoring runs real browser sessions with Playwright.
+[Better Stack](https://betterstack.com/) (see our [Better Stack overview](/guides/better-stack-overview/)) combines uptime monitoring with on-call scheduling, incident management, status pages and logs. Its monitors check as often as every 30 seconds, and its transaction monitoring runs real browser sessions with Playwright.
 
 ![Better Stack's pricing page, Uptime monitoring section, with 10 monitors included and an additional 50 monitors at $21 a month billed yearly.](/guides/uptime-com-alternatives/better-stack.jpg "Better Stack's pricing page, billed yearly, 25 November 2026")
 
 **Pricing:** free for 10 monitors and heartbeats with 1 status page. A Responder license is $34 a month, or $29 billed yearly, and includes on-call, unlimited phone and SMS alerts, and status pages. Each extra 50 monitors is $25 a month, or $21 yearly. Extra status pages are $15 a month each, or $12 yearly. Transaction monitoring is $1 per 100 Playwright minutes. There is a 60-day money-back guarantee.
 
-**Limitations:** the price grows with each responder and each add-on, such as password protection at $50 a page a month. It is more than a monitor, which is more than some teams need.
+**Limitations:** the price grows with each responder and each add-on, such as password protection at $50 a page a month, or $42 billed yearly. It is more than a monitor, which is more than some teams need.
 
 **Good for:** engineering teams that want on-call, incidents and browser-based transaction checks in one tool.
 
@@ -138,7 +138,7 @@ Solo includes 5 check regions, 30 SMS or call alerts, 10,000 real user monitorin
 
 ### How much does Uptime.com cost in 2027?
 
-Website monitoring starts at $9 a month, or $84 a year, for 10 Basic Checks, 1 Advanced Check and 25 SMS alerts. Status pages start at $13 a month and real user monitoring at $7 a month. Extra probe locations start at $38 a month.
+Website monitoring starts at $9 a month, or $7 a month billed yearly ($84 a year), for 10 Basic Checks, 1 Advanced Check and 25 SMS alerts. Status pages start at $13 a month and real user monitoring at $7 a month. Extra probe locations start at $38 a month.
 
 ### Did Uptime.com raise its prices?
 
