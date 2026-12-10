@@ -1,15 +1,15 @@
 ---
-title: "Bolt.new pricing in 2027: Free, Pro, Teams and how tokens work"
+title: "Bolt.new pricing in 2027: Free, Pro, Teams and tokens"
 description: What Bolt.new costs in 2027. The free plan's daily and monthly token limits, Pro at $25 a month with 10 million tokens, Teams per member, token rollover, hosting limits and yearly prices.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
 Bolt.new builds apps and websites from prompts, and it prices that work in tokens. The free plan gives 1 million tokens a month, at most 300,000 a day. Pro is $25 a month and starts at 10 million tokens, with no daily limit and a custom domain. Teams is $30 per member a month. Yearly billing brings Pro down to $18 a month.
 
-This guide is for anyone building with Bolt.new, from a first prototype to a site for a client. We read every number below on Bolt's pricing page and its pricing FAQ on 19 November 2026.
+This guide is for anyone building with Bolt.new, from a first prototype to a site for a client. We read every number below on Bolt's pricing page and its pricing FAQ on 19 November 2026, and re-read the pricing page on 10 December 2026. Monthly prices, token allowances and hosting limits are unchanged. The page now shows only "up to 28%" for yearly billing and no yearly dollar amounts, so the yearly prices below are from 19 November.
 
 ![Bolt.new's pricing page, with Free at $0 and Pro at $25 a month billed monthly.](/guides/bolt-new-pricing/bolt.jpg "Bolt.new's pricing page, 19 November 2026")
 
@@ -51,7 +51,7 @@ A large project uses more tokens per prompt, because Bolt reads more files. Bolt
 
 ## Teams
 
-Teams costs $30 per paid member a month. Each paid member gets their own token allowance; tokens are not shared between members. You can add free members who can view team projects, but they get no tokens, so they cannot send prompts.
+Teams costs $30 per paid member a month. Each paid member gets their own token allowance; tokens are not shared between members. Bolt's pricing FAQ says up to 3 members without a paid seat can also prompt, using the Free allowance of 1 million tokens a month and 300,000 a day. These are the first 3 eligible members to join, and a spot opens at the start of the next billing period if one leaves. Other members without a paid seat can view projects but cannot prompt.
 
 ## Changing or cancelling a plan
 
@@ -118,7 +118,7 @@ On paid plans, yes. Unused tokens stay in your balance for up to two months whil
 
 ### How does Bolt.new Teams pricing work?
 
-Teams is $30 per paid member a month, or $27 billed yearly. Each paid member has their own token allowance. Free members can view team projects but cannot send prompts.
+Teams is $30 per paid member a month, or $27 billed yearly. Each paid member has their own token allowance. Up to 3 members without a paid seat can prompt on the Free allowance; others can only view projects.
 
 ### Can I use a custom domain on Bolt's free plan?
 

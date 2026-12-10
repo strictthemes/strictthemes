@@ -1,15 +1,15 @@
 ---
-title: "Render pricing in 2027: the free tier, workspace plans and compute"
+title: "Render pricing in 2027: free tier, plans and compute"
 description: What Render costs in 2027. The free tier's sleep, hours and database limits, the Hobby, Pro and Scale workspace plans, compute prices, bandwidth and build minutes.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
-Render charges in two layers. A workspace plan sets the team features, bandwidth and build minutes: Hobby is $0, Pro is $25 a month and Scale is $499. Then each service pays for its own compute, from $0 on the free instance to $7 a month for the smallest paid one. Static sites are free to deploy on every plan.
+Render costs $0 to start and $7 a month for the smallest always-on service. It charges in two layers: a workspace plan (Hobby $0, Pro $25 a month, Scale $499) for team features, bandwidth and build minutes, plus compute for each service, from $0 on the free instance to $7 a month for the smallest paid one. Static sites are free to deploy on every plan. For what Render is and what changed in 2026, see [Render in 2027](/guides/render-overview/).
 
-This guide is for developers who deploy an app, an API or a database to Render, including apps built with a coding agent. It covers the free tier's limits first, because that is where most questions start. We read every number below on Render's pricing page and in its docs on 19 November 2026.
+This guide is for developers who deploy an app, an API or a database to Render, including apps built with a coding agent. It covers the free tier's limits first, because that is where most questions start. The screenshots below are dated 19 November 2026. We re-read the prices and limits on Render's pricing page, free-tier docs and changelog on 10 December 2026: no price changed. We corrected how spend limits work, and added the November change to pull request previews and the free Key Value size.
 
 ![Render's pricing page, headed Predictable pricing that scales with you, with the Hobby, Pro, Scale and Enterprise plans.](/guides/render-pricing/render.jpg "Render's pricing page, 19 November 2026")
 
@@ -48,9 +48,9 @@ Each web service, worker or cron job picks a compute size. Render bills it by th
 | 4 | 16 GB | $225 |
 | 8 | 16 GB | $300 |
 
-The table runs up to 12 CPUs and 96 GB of memory for $1,500 a month. Persistent disks are $0.25 per GB a month.
+The table is a selection. Render's full list runs up to 12 CPUs and 96 GB of memory for $1,500 a month, with memory-heavy sizes such as 2 CPUs and 16 GB at $200 and 4 CPUs and 32 GB at $350. Persistent disks are $0.25 per GB a month.
 
-**Postgres** has its own sizes: free, then $6 a month for 256 MB of memory, $19 for 1 GB and $40 for 2 GB, with storage at $0.30 per GB. **Key Value**, Render's Redis-compatible store, also has a free size that keeps data in memory only.
+**Postgres** has its own sizes: free, then $6 a month for 256 MB of memory, $19 for 1 GB and $40 for 1 CPU and 2 GB, with expandable storage at $0.30 per GB. **Key Value**, Render's Redis-compatible store, also has a free size, 25 MB of memory, that keeps data in memory only: all data is lost on restart, and when you upgrade to a paid plan.
 
 ## What Render's free tier includes, and its limits
 
@@ -61,7 +61,8 @@ Render's free docs say the free instances are for testing, hobby projects and tr
 - **Bandwidth and builds are shared with the plan.** If free services use up the month's bandwidth and you have no payment method, Render suspends them for the rest of the month. If build minutes run out, new builds stop, but services keep running on their last build.
 - **No saved files.** The filesystem is ephemeral, so anything written to disk is lost when the service sleeps or redeploys.
 - **No email ports.** Free web services cannot send traffic out on ports 25, 465 or 587, so they cannot send email over SMTP. Use an email API instead.
-- **Free Postgres is 1 GB and lasts 30 days.** After it expires you have 14 days to upgrade it to a paid size, then Render deletes it. It has no backups.
+- **Free Postgres is 1 GB and lasts 30 days.** After it expires you have 14 days to upgrade it to a paid size, then Render deletes it. It has no backups and no managed connection pooling, and you get one per workspace.
+- **Upgrading the workspace does not upgrade free services.** Render's docs say you must change each service's compute plan to remove the free limits.
 
 So the free tier is good for a demo and a weekend project. Anything people rely on needs at least the $7 instance, and a $6 database if it stores data.
 
@@ -78,7 +79,7 @@ Three common setups, from the prices above:
 
 These add no bandwidth over the plan's allowance. On Hobby, 5 GB a month is small for a site with images. Each GB over it is $0.15.
 
-Render lets you set a spend limit. If build minutes run out and the limit is reached, new builds stop for the rest of the month, while your services keep running.
+You can cap what you spend on build minutes each month. Render's docs do not describe a cap on the whole bill. Since 18 November 2026, each pull request in a stack can get its own preview, and Render's changelog warns that each preview is billed at its compute plan, so automatic previews can raise a bill.
 
 ## If your site is only static files
 
@@ -119,6 +120,16 @@ What it does not do: it runs no server code, so an API stays on Render. There is
 
 For other app hosts, see the [Render alternatives](https://bootstrap.build/articles/render-alternatives/) and [Heroku alternatives](https://bootstrap.build/articles/heroku-alternatives/) on bootstrap.build. To compare with paying per machine, see [Fly.io pricing in 2027](/guides/fly-io-pricing/), and for the other app platforms, [Heroku pricing](/guides/heroku-pricing/) and [Railway pricing](/guides/railway-pricing/).
 
+## Render vs Vercel, Railway and Fly.io on price
+
+| Host | Free option | Cheapest always-on | Billing |
+| --- | --- | --- | --- |
+| Render | Free instance, sleeps after 15 minutes | $7 a month | Workspace plan plus compute, by the second |
+| Railway | Free plan, $5 of monthly usage | Hobby $5 a month, usage included | CPU and memory used, by the second |
+| Vercel | Hobby, personal use only | Pro $20 a month per deploying seat | Seats plus metered usage |
+
+Render is the most predictable of the three for an always-on API: a fixed price per instance. Railway can be cheaper for a small app that uses little memory, but its bill moves with use. Vercel is built for front ends; see [Vercel in 2027](/guides/vercel-overview/) and [Vercel pricing](/guides/vercel-pricing/). For the other two, see [Railway pricing](/guides/railway-pricing/) and [Fly.io pricing](/guides/fly-io-pricing/).
+
 ## Which Render plan should you choose?
 
 - **A demo or a weekend project:** Hobby with free instances. Expect a slow first request after 15 minutes idle, and move the database off free Postgres before 30 days.
@@ -137,7 +148,7 @@ Partly. The Hobby plan is $0, static sites are free to deploy, and web services,
 
 ### How much does Render cost per month?
 
-The Hobby plan is $0 and Pro is $25 a month, plus compute for each service. The smallest always-on web service is $7 a month, and the smallest paid Postgres is $6. A small app with a database is about $13 a month on Hobby.
+The Hobby plan is $0 and Pro is $25 a month, plus compute for each service. Pro was $19 per member before 23 April 2026, and Render says compute prices did not change. The smallest always-on web service is $7 a month, and the smallest paid Postgres is $6. A small app with a database is about $13 a month on Hobby.
 
 ### Why is my Render free service slow to load?
 

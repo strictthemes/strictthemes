@@ -3,13 +3,13 @@ title: "Mailgun pricing in 2027: Free, Basic, Foundation and Scale"
 description: What Mailgun costs in 2027. The free plan's 100 emails a day, Basic, Foundation and Scale prices by volume, overage rates, log retention, dedicated IPs and validations.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
 Mailgun has four plans for sending email. Free sends 100 emails a day. Basic is $15 a month for 10,000 emails. Foundation is $35 a month for 50,000, and Scale is $90 a month for 100,000. Foundation and Scale rise with the volume you choose, and both come with one month free.
 
-This guide is for developers who send email from an app. We read every number below on Mailgun's pricing page on 19 November 2026, with the currency set to US dollars.
+This guide is for developers who send email from an app. We read every number below on Mailgun's pricing page on 19 November 2026, with the currency set to US dollars, and re-read it on 10 December 2026. The plan prices, overage rates and free plan were the same. The page showed prices only for 50,000 and 100,000 emails on the 10 December read, so the higher volume steps below are from 19 November.
 
 ![Mailgun's pricing page, with Free at $0, Basic at $15, Foundation at $35 and Scale at $90 a month.](/guides/mailgun-pricing/mailgun.jpg "Mailgun Send pricing, 19 November 2026")
 
@@ -57,7 +57,7 @@ At 100,000 emails, Scale is only $15 a month more than Foundation, and adds 30 d
 
 **Email validations** check that an address exists before you send to it. They are an add-on on Basic and Foundation, from $1.20 per 100. Scale includes 5,000, then from $0.80 per 100.
 
-**Dedicated IPs.** Mailgun's feature table lists access to dedicated IPs from the 50,000 volume, and one dedicated IP included at volumes of 100,000 and up. Scale adds dedicated IP pools and automated IP warm-up.
+**Dedicated IPs.** Mailgun's feature table lists access to dedicated IPs from the 50,000 volume, and one dedicated IP included at volumes of 100,000 and up. Scale adds dedicated IP pools and automated IP warm-up. Mailgun's FAQ lists extra dedicated IPs at $59 per IP a month.
 
 **Data region.** Mailgun says you can send through the US or the EU from one account, so your data stays in the region you choose.
 

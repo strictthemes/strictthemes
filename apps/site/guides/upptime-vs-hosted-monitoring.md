@@ -3,13 +3,13 @@ title: "Upptime vs hosted uptime monitoring in 2027"
 description: Upptime turns GitHub Actions, Issues and Pages into a free uptime monitor and status page. What GitHub's scheduler and billing limits mean for it, and when a hosted monitor is the better choice.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
 [Upptime](https://upptime.js.org/) is an open-source uptime monitor with no server to run. GitHub Actions checks your sites on a schedule, GitHub Issues records each outage, and GitHub Pages hosts the status page. In a public repository it costs nothing.
 
-That design is also where its limits come from. Checks run when GitHub's scheduler runs them, and GitHub's own docs say scheduled runs can be late or dropped. This guide covers what those limits mean in practice, and compares Upptime with three hosted monitors. We read every fact on the project's and vendors' own pages on 25 November 2026.
+That design is also where its limits come from. Checks run when GitHub's scheduler runs them, and GitHub's own docs say scheduled runs can be late or dropped. This guide covers what those limits mean in practice, and compares Upptime with three hosted monitors. We read every fact on the project's and vendors' own pages on 25 November 2026, and re-read the GitHub docs, Upptime docs and prices on 10 December 2026. None of the figures in this guide changed.
 
 If you'd rather run a monitor on your own server, see [Gatus vs Uptime Kuma vs hosted monitoring](/guides/gatus-vs-uptime-kuma/).
 
@@ -91,7 +91,7 @@ By default each check runs from a GitHub-hosted runner. Upptime can instead run 
 
 ### Pulsetic: best hosted all-in-one
 
-[Pulsetic](https://pulsetic.com/) checks uptime, SSL, keywords, ports and cron jobs, with status pages and real user monitoring in the same plan. When a check fails, it confirms the failure from other regions before it alerts you.
+[Pulsetic](https://pulsetic.com/) (see our [Pulsetic overview](/guides/pulsetic-overview/)) checks uptime, SSL, keywords, ports and cron jobs, with status pages and real user monitoring in the same plan. When a check fails, it confirms the failure from other regions before it alerts you.
 
 ![The Pulsetic home page, headed Uptime monitoring and alerts. The call is yours.](/guides/upptime-vs-hosted-monitoring/pulsetic.jpg "Pulsetic, 25 November 2026")
 
@@ -113,7 +113,7 @@ By default each check runs from a GitHub-hosted runner. Upptime can instead run 
 
 ### UptimeRobot: best free plan for many monitors
 
-[UptimeRobot](https://uptimerobot.com/pricing/) has the largest free plan here.
+[UptimeRobot](https://uptimerobot.com/pricing/) has the largest free plan here. See our [UptimeRobot overview](/guides/uptimerobot-overview/) for more.
 
 **Pricing:** free for 50 monitors at a 5-minute interval, with 1 status page. Solo is €9 a month billed yearly (€10 monthly) for 10 monitors at 60 seconds. Team is €35 billed yearly (€41 monthly) for 100 monitors at 30 seconds. UptimeRobot showed us prices in euros only.
 

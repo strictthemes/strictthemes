@@ -1,15 +1,15 @@
 ---
-title: "Carrd pricing in 2027: Pro Lite, Standard and Plus, by number of sites"
+title: "Carrd pricing in 2027: Pro Lite, Standard and Plus"
 description: What Carrd costs in 2027. The free plan, Pro Lite from $9 a year, Pro Standard from $19 and Pro Plus from $49, the price at each number of sites, and what each tier adds.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
 Carrd builds one-page websites, and it is priced by the year, not the month. The free plan publishes up to 3 sites on Carrd's own addresses, with Carrd branding. Pro Lite is $9 a year, Pro Standard is $19 a year and Pro Plus is $49 a year. Each Pro tier costs more as you add sites: Pro Standard is $19 for 10 sites and $599 for 1,000.
 
-This guide is for anyone building a landing page, link page or small site with Carrd. We read every number below on Carrd's Pro page on 19 November 2026.
+This guide is for anyone building a landing page, link page or small site with Carrd. We read every number below on Carrd's Pro page on 19 November 2026, and re-read it on 10 December 2026. No price changed.
 
 ![Carrd's Compare Plans table, with Pro Lite at $9, Pro Standard at $19 and Pro Plus at $49 a year.](/guides/carrd-pricing/carrd.jpg "Carrd's Pro plans, 19 November 2026")
 
@@ -35,7 +35,7 @@ This guide is for anyone building a landing page, link page or small site with C
 | Analytics | No | No | Yes | Yes |
 | Site downloads, redirects, password protection | No | No | No | Yes |
 
-All Pro tiers add high-quality and larger images and videos, no element limit, premium templates, site icons, share images and QR codes. Pro Lite's "premium URLs" are unbranded Carrd addresses, such as a .crd.co address, not your own domain.
+All Pro tiers add high-quality and larger images and videos (images and GIFs up to 16 MB, videos up to 64 MB), no element limit, premium templates, site icons, share images and QR codes. Pro Lite's "premium URLs" are unbranded Carrd addresses, such as a .crd.co address, not your own domain.
 
 You can renew yearly or pay as you go, with PayPal or a card.
 
@@ -62,9 +62,9 @@ Carrd's free plan lets you build and publish up to 3 sites on Carrd's addresses.
 
 The 7-day Pro trial lets you try custom domains and advanced forms without a card.
 
-## Is Carrd cheap?
+## Is Carrd worth $19 a year?
 
-Very, for what it does. Pro Standard at $19 a year is less than two dollars a month for a one-page site on your own domain with forms. The trade-off is that Carrd builds single pages in its editor. If you need several pages, or you have a site built elsewhere, such as with a coding agent, you need a host instead.
+For one page on your own domain, yes: it is cheap for what it does. Pro Standard at $19 a year is less than two dollars a month for a one-page site on your own domain with forms. The trade-off is that Carrd builds single pages in its editor. If you need several pages, or you have a site built elsewhere, such as with a coding agent, you need a host instead.
 
 | Host | Price | Custom domain | What you publish |
 | --- | --- | --- | --- |

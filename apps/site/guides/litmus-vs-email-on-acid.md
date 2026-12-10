@@ -3,13 +3,13 @@ title: "Litmus vs Email on Acid in 2027 (and a cheaper third option)"
 description: Litmus is now sold inside Validity Engage on a sales quote. Email on Acid has become Mailgun Inspect, from $99 a month. What each covers, what moving to Inspect means, and when a pay-per-preview tool costs less.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
 Litmus and Email on Acid have been the two big names in email previews for years. Both show how your email will look in 100+ email clients and devices before you send it. Both are now sold inside larger products. Litmus is now part of Validity Engage, and its pricing page is a contact form. Email on Acid is now Mailgun Inspect, part of Mailgun, which Sinch owns, and its prices are on the page.
 
-This guide compares the two, explains what the move to Mailgun Inspect means for Email on Acid customers, and adds a third option for teams that only test a few emails a month. We read every price and feature on each vendor's own pages on 25 November 2026.
+This guide compares the two, explains what the move to Mailgun Inspect means for Email on Acid customers, and adds a third option for teams that only test a few emails a month. We read every price and feature on each vendor's own pages on 25 November 2026 and re-read them on 10 December 2026. No price or plan changed. Screenshot captions keep their 25 November date.
 
 ## TL;DR
 
@@ -72,7 +72,7 @@ Two features set it apart:
 
 ## Email on Acid (Mailgun Inspect)
 
-[Mailgun Inspect](https://www.mailgun.com/products/inspect/) is the next version of Email on Acid. It previews your email in 100+ clients and devices, with dark mode. Accessibility tests check against WCAG 2.2, which matters for the European Accessibility Act, and Mailgun says they flag 45+ issues.
+[Mailgun Inspect](https://www.mailgun.com/products/inspect/) is the next version of Email on Acid. It previews your email in 100+ clients and devices, with dark mode. Accessibility tests cover ADA and European Accessibility Act checks, and Mailgun says they flag 45+ issues before you send.
 
 ![The Email on Acid pricing page, with Mailgun Inspect Basic at $99 a month, Premium at $199 a month and Contract at custom pricing.](/guides/litmus-vs-email-on-acid/email-on-acid.jpg "Email on Acid pricing for Mailgun Inspect, 25 November 2026")
 
@@ -86,7 +86,7 @@ Two features set it apart:
 
 Extra previews cost $0.15 each on Basic and Premium. Each client or device in a test counts as one preview, so one test across 50 clients uses 50 previews. Link validation, accessibility tests and spam testing are not counted against the allowance.
 
-**Free trial:** the trial includes 1,000 previews. After that you are billed $0.15 per preview. Mailgun says it pauses usage if you go far over, but some overage may still be charged before the pause. Save a preview profile with only the clients you need before you start.
+**Free trial:** both Basic and Premium offer one; as of 10 December 2026 the pricing page does not state its length. When we first read it, the trial included 1,000 previews. After that you are billed $0.15 per preview. Mailgun says it pauses usage if you go far over, but some overage may still be charged before the pause. Save a preview profile with only the clients you need before you start.
 
 **Campaign Precheck** is a guided checklist before each send: subject line and preheader, accessibility, links, images, spelling, a domain blacklist check, a spam test and previews.
 
@@ -133,6 +133,10 @@ If you also design the emails, [design tokens in HTML email](/guides/design-toke
 ### Is Email on Acid still available?
 
 Email on Acid's site is still up, but its pricing page sells Mailgun Inspect. Its FAQ says current subscribers began moving to Inspect in June 2026, with annual plans moving at the end of their term. Previews and tests are not carried over.
+
+### How much does Email on Acid cost?
+
+Email on Acid is now Mailgun Inspect: $99 a month for 1,000 previews (Basic) or $199 a month for 2,000 previews (Premium), billed monthly, with extra previews at $0.15 each. Contract pricing is on request. All plans have unlimited users and API access.
 
 ### Is Litmus or Email on Acid cheaper?
 

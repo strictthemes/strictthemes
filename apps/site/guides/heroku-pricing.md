@@ -1,15 +1,15 @@
 ---
-title: "Heroku pricing in 2027: Eco, Basic and Standard dynos, Postgres and add-ons"
+title: "Heroku pricing in 2027: dynos, Postgres and add-ons"
 description: What Heroku costs in 2027. Eco dynos at $5 for 1,000 hours, Basic at $7, Standard and Performance dynos, Postgres and Key-Value Store plans, and how billing by the second works.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
-Heroku has no free dynos on its pricing page. The cheapest way to run an app is the Eco plan: $5 a month for a pool of 1,000 dyno hours, shared by all your Eco apps, which sleep when idle. A Basic dyno that never sleeps is $7 a month. A small app with a database starts at about $12 a month.
+Heroku has no free dynos on its pricing page, and its prices did not change in our 10 December re-read. The cheapest way to run an app is the Eco plan: $5 a month for a pool of 1,000 dyno hours, shared by all your Eco apps, which sleep when idle. A Basic dyno that never sleeps is $7 a month. A small app with a database starts at about $12 a month.
 
-This guide is for developers who deploy an app or an API to Heroku, including apps built with a coding agent. We read every number below on Heroku's pricing page and in its Dev Center docs on 19 November 2026.
+This guide is for developers who deploy an app or an API to Heroku, including apps built with a coding agent. We read every number below on Heroku's pricing page and in its Dev Center docs on 19 November 2026, and re-read them on 10 December 2026. No dyno, Postgres or Key-Value price changed.
 
 ![Heroku's dyno pricing table, from Eco at $5 a month to Performance and Private dynos.](/guides/heroku-pricing/heroku.jpg "Heroku dyno pricing, 19 November 2026")
 
@@ -38,7 +38,9 @@ These are Heroku's Cedar dynos, the ones most apps use. The price is the most yo
 | Performance-XL | $750 | 62 GB | No | Large apps |
 | Performance-2XL | $1,500 | 126 GB | No | Large apps |
 
-Private and Shield dynos, which run in an isolated Private Space, start at $125 a month. Heroku's newer Fir generation has its own sizes, from $25 a month.
+Private and Shield dynos, which run in an isolated Private Space, start at $125 a month for Private-S and $150 for Shield-S. Heroku's pricing page also describes a Kubernetes-based Fir generation; its sizes and prices are listed separately, and we did not re-read them on 10 December.
+
+**Is Heroku still being developed?** Yes, in a limited way. Heroku's post "An update on Heroku", dated 6 February 2026, says the platform moved to a sustaining engineering model. It says existing customers keep their pricing, billing and service levels, and that new customers can still sign up and pay by card. Heroku's December update to that post lists new items since February, including Heroku Postgres Advanced and support for static apps. For a new project, check that this fits how long you expect to run it.
 
 **What changes between tiers.** Basic adds always-on dynos and free SSL over Eco, and allows 10 process types. Standard adds horizontal scaling, app metrics with alerts, preboot for zero-downtime deploys and unlimited process types. Performance adds dedicated compute and autoscaling.
 

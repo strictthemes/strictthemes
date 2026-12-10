@@ -1,15 +1,15 @@
 ---
-title: "Firebase Hosting pricing in 2027: Spark, Blaze and what happens at the limit"
+title: "Firebase Hosting pricing in 2027: Spark, Blaze and limits"
 description: What Firebase Hosting costs in 2027. The no-cost Spark plan's storage and data transfer limits, Blaze's pay-as-you-go rates, why budget alerts do not cap a bill, and App Hosting's prices.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
 Firebase Hosting is free up to 10 GB of storage and about 10 GB of data transfer a month. That is the no-cost Spark plan, and it needs no payment method. Past those limits you need Blaze, the pay-as-you-go plan: storage is then $0.026 per GB and data transfer $0.15 per GB. Firebase App Hosting, for server-rendered apps, is priced separately and needs Blaze from the start.
 
-This guide is for developers who host a site or a web app on Firebase. We read every number below on Firebase's pricing page and in its Hosting docs on 19 November 2026.
+This guide is for developers who host a site or a web app on Firebase. We read every number below on Firebase's pricing page and in its Hosting docs on 19 November 2026, and re-read them on 10 December 2026. None of the Hosting or App Hosting prices changed.
 
 ![Firebase's pricing page, with the no-cost Spark plan and the pay-as-you-go Blaze plan.](/guides/firebase-hosting-pricing/firebase.jpg "Firebase's pricing page, 19 November 2026")
 
@@ -59,13 +59,15 @@ Firebase's docs recommend budget alerts in the Google Cloud console, and they ar
 
 ## Firebase App Hosting pricing
 
-App Hosting is Firebase's newer product for full-stack apps, such as Next.js or Angular with server rendering. Firebase's pricing page says it needs a billing account, so it runs on Blaze.
+App Hosting is Firebase's newer product for full-stack apps, such as Next.js or Angular with server rendering. Firebase's pricing page lists Spark as "not applicable" for App Hosting, and its App Hosting docs say the project must be on Blaze.
 
 | App Hosting | Price |
 | --- | --- |
 | Outgoing bandwidth | Free up to 10 GiB a month, then $0.15 per GiB cached and $0.20 per GiB uncached |
 | Storage | Free up to 5 GB, then $0.10 per GB |
 | Compute and builds | Billed through Google Cloud Run, Cloud Build and Artifact Registry at their own rates |
+
+The App Hosting cost docs list monthly no-cost amounts for those services, including 2 million Cloud Run requests, 180,000 vCPU-seconds, 360,000 GiB-seconds of memory and 2,500 Cloud Build minutes. Their own sample estimate is about $0.01 a month for 10,000 visits and about $69.58 for 1 million visits, with stated assumptions of a 400 KiB average response and a 50% cache hit rate. Google recommends budget alerts and spend caps on Cloud Run, since App Hosting runs on it.
 
 So an App Hosting bill has more lines than a Hosting bill. If your app does not need a server, classic Firebase Hosting is cheaper and simpler.
 
@@ -141,4 +143,4 @@ Firebase stores the files of past releases as well as the live one. Set a limit 
 
 ### Does Firebase App Hosting have a free tier?
 
-It needs a billing account, so it runs on Blaze. Outgoing bandwidth is free up to 10 GiB a month and storage up to 5 GB. Compute and builds are billed through Google Cloud Run, Cloud Build and Artifact Registry.
+No, Spark does not cover it: App Hosting needs a project on Blaze. Outgoing bandwidth is free up to 10 GiB a month and storage up to 5 GB. Compute and builds are billed through Google Cloud Run, Cloud Build and Artifact Registry.

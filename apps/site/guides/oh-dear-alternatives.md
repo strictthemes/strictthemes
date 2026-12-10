@@ -1,15 +1,15 @@
 ---
-title: "Oh Dear alternatives in 2027: uptime, SSL and cron monitoring compared"
+title: "Oh Dear alternatives in 2027: uptime, SSL and cron tools"
 description: Five Oh Dear alternatives in 2027, from a free uptime and cron monitor to dedicated cron tools. What each checks, what it costs, and what you lose if you leave Oh Dear.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
 [Oh Dear](https://ohdear.app/) monitors websites for developers. One plan covers uptime, SSL certificates, broken links, mixed content, Lighthouse performance, DNS, domain expiry and scheduled tasks, for every site you add. That breadth is its strength. The catch is the price: there is no free plan, and the smallest plan is €15 a month for 2 sites.
 
-This guide is for developers who want the same safety net for less, or who only use part of what Oh Dear does. It covers five alternatives and says plainly which Oh Dear checks each one does not have. We read every price and feature on each vendor's own pages on 25 November 2026. Some vendors showed us prices in euros, so we quote them as shown.
+This guide is for developers who want the same safety net for less, or who only use part of what Oh Dear does. It covers five alternatives and says plainly which Oh Dear checks each one does not have. We read every price and feature on each vendor's own pages on 25 November 2026, and re-read Oh Dear, UptimeRobot and Pulsetic on 10 December 2026. Nothing changed in the prices. For Oh Dear's own details, see our [Oh Dear overview](/guides/oh-dear-overview/). Some vendors showed us prices in euros, so we quote them as shown.
 
 ![Oh Dear's pricing page, with the Freelance plan at €49, Studio at €99 and Agency at €149 a month, billed monthly.](/guides/oh-dear-alternatives/oh-dear.jpg "Oh Dear's pricing page, 25 November 2026")
 
@@ -38,7 +38,7 @@ Every Oh Dear plan has every feature. Plans differ only in how many sites and se
 | Scale | 200 | €399 |
 | Enterprise | 200+ | Custom |
 
-Prices exclude VAT. Every plan starts with a 10-day free trial with no card, and has a 30-day money-back guarantee. Uptime checks run every minute from a primary location, and a second location confirms a failure before an alert goes out.
+Prices exclude VAT. Annual billing on Freelance, Studio and Agency gives 2 months free, according to the pricing page. Every plan starts with a 10-day free trial with no card, and has a 30-day money-back guarantee. Uptime checks run every minute from a primary location, and a second location confirms a failure before an alert goes out.
 
 ## Why people look for an alternative
 
@@ -59,7 +59,7 @@ Prices exclude VAT. Every plan starts with a 10-day free trial with no card, and
 
 ## 1. Pulsetic: best overall for uptime, SSL and cron
 
-[Pulsetic](https://pulsetic.com/) runs uptime, SSL, keyword, port and cron checks, with status pages on a domain you own. When a check fails, it confirms the failure from other regions before it alerts you. SSL monitoring reads the certificate every hour and reminds you 14, 7 and 1 days before it expires, so a renewal that deployed the wrong certificate is caught within the hour.
+[Pulsetic](https://pulsetic.com/) (see our [Pulsetic overview](/guides/pulsetic-overview/)) runs uptime, SSL, keyword, port and cron checks, with status pages on a domain you own. When a check fails, it confirms the failure from other regions before it alerts you. SSL monitoring reads the certificate every hour and reminds you 14, 7 and 1 days before it expires, so a renewal that deployed the wrong certificate is caught within the hour.
 
 ![The Pulsetic home page, headed Uptime monitoring and alerts, listing uptime, SSL, keyword, port and cron checks.](/guides/oh-dear-alternatives/pulsetic.jpg "Pulsetic, 25 November 2026")
 
@@ -80,7 +80,7 @@ Extra monitors cost $0.20 a month each on any paid plan. Yearly billing saves 2 
 
 ## 2. UptimeRobot: best free plan for many monitors
 
-[UptimeRobot](https://uptimerobot.com/) is a long-running uptime monitor with a generous free plan. Paid plans add heartbeat monitoring for cron jobs, DNS monitoring and checks from multiple locations.
+[UptimeRobot](https://uptimerobot.com/) (see our [UptimeRobot overview](/guides/uptimerobot-overview/)) is a long-running uptime monitor with a generous free plan. Paid plans add heartbeat monitoring for cron jobs, DNS monitoring and checks from multiple locations.
 
 ![UptimeRobot's pricing page, with Solo at €9, Team at €35 and Scale at €65 a month, billed yearly.](/guides/oh-dear-alternatives/uptimerobot.jpg "UptimeRobot's pricing page, billed yearly, 25 November 2026")
 

@@ -1,21 +1,21 @@
 ---
-title: "SendGrid pricing in 2027: the 60-day trial, Essentials, Pro and overages"
-description: What Twilio SendGrid costs in 2027. The free trial's 60-day limit, Email API prices from 50,000 to 2.5 million emails, what Pro adds, overages, and Marketing Campaigns.
+title: "SendGrid pricing in 2027: trial, Essentials and Pro"
+description: What Twilio SendGrid costs in 2027. The free plan is now a 60-day trial that stops sending, Email API prices from 50,000 to 2.5 million emails, what Pro adds, overages.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-11-19
+checked: 2026-12-10
 author: andrian
 ---
 
-SendGrid, now sold as Twilio SendGrid, describes its free tier as a 60-day trial with 100 emails a day. After that, the Email API starts at $19.95 a month for 50,000 emails on Essentials, and $89.95 a month for 100,000 on Pro. Marketing email is a separate product, Marketing Campaigns, from $15 a month.
+SendGrid has no permanent free plan for new accounts. Twilio SendGrid gives new accounts a 60-day trial with 100 emails a day, and when it ends, sending through the API or SMTP stops until you pay. Paid Email API plans start at $19.95 a month for 50,000 emails on Essentials, and $89.95 a month for 100,000 on Pro. Marketing email is a separate product, Marketing Campaigns, from $15 a month.
 
-This guide is for developers who send email from an app, including apps built with a coding agent. We read every number below on SendGrid's pricing pages, now on twilio.com, and in its support docs on 19 November 2026.
+This guide is for developers who send email from an app, including apps built with a coding agent. The screenshots below are dated 18 and 19 November 2026. We re-read SendGrid's Email API and Marketing Campaigns pricing pages on twilio.com, and its support articles and changelog, on 10 December 2026. The change in our text: we now say what happens after day 60, which we could not settle in November. Twilio's pages still do not show a price for each volume tier, so the volume prices in the table below are from our 19 November reading.
 
 ![Twilio SendGrid's Email API pricing, with the Free Trial at $0 a month for 60 days and Essentials starting at $19.95 a month.](/guides/sendgrid-pricing/sendgrid.jpg "SendGrid Email API pricing, 19 November 2026")
 
 ## TL;DR
 
-- **The free tier is described as a 60-day trial,** with 100 emails a day and no card. SendGrid's pages do not agree on what happens after day 60.
+- **The free tier is a 60-day trial,** with 100 emails a day and no card. After day 60, API and SMTP sending stops until you upgrade. Twilio retired the old free plans from 27 May 2025.
 - **Essentials is $19.95 a month for 50,000 emails,** or $34.95 for 100,000. One teammate, 3 days of searchable email activity.
 - **Pro starts at $89.95 a month for 100,000 emails** and goes to $1,099 for 2.5 million. It adds a dedicated IP, subusers, SSO and 1,000 teammates.
 - **Overages are billed the month after,** at a rate SendGrid's support page says varies. The pricing page does not list it.
@@ -58,7 +58,9 @@ The teammate limit is the one that pushes small teams up. Essentials allows one 
 
 SendGrid's trial is $0 for 60 days, sends 100 emails a day, and needs no card. Its pricing FAQ says the trial includes analytics, deliverability tools and the dynamic template editor.
 
-The 60 days are the part to check. SendGrid's FAQ and its overage article both describe the free tier as a 60-day trial. But on the same pricing page, when you move the volume slider, the free card changes to "$0/mo" and "100 emails/day for free" with no 60-day limit. And SendGrid's billing docs describe downgrading a paid account to a free plan. The pages we read do not say what happens on day 61. If a free side project matters to you, ask SendGrid before you build on it.
+**What happens on day 61?** Sending stops. SendGrid's Trial Account Plan support article says that for accounts created from 25 March 2025, after the 60 days any active send integration using your API keys stops sending, and you must upgrade to continue. For Marketing Campaigns the console is locked too, and the data is kept but needs at least a Basic plan to reach. You cannot restart the trial, and upgrading ends it at once.
+
+The history explains the mixed signals. Twilio's changelog says it retired its Free Email API and Free Marketing Campaigns plans starting 27 May 2025, with a 60-day transition for existing free accounts, after which sending paused on free plans. Older pages still mention 100 emails a day for free. Treat the 60-day trial as the only free tier for a new account.
 
 During the trial you cannot go over the limit. SendGrid's overage article says the trial covers 100 emails a day for 60 days and "you can't exceed these limitations".
 
@@ -77,9 +79,11 @@ Marketing Campaigns is SendGrid's newsletter product, with its own plans priced 
 | Plan | Price | Up to |
 | --- | --- | --- |
 | Free trial | $0 for 60 days | 100 contacts, 100 emails a day |
-| Basic | From $15 a month | 100,000 contacts, 300,000 emails a month |
-| Advanced | From $60 a month | 200,000 contacts, 1,000,000 emails a month |
+| Basic | From $15 a month | 5,000 contacts and 15,000 emails, up to 100,000 contacts and 300,000 emails |
+| Advanced | From $60 a month | 10,000 contacts and 50,000 emails, up to 200,000 contacts and 1,000,000 emails |
 | Custom | Custom | Custom |
+
+Advanced adds dedicated IPs and up to 1,000 teammates, against 1 on Basic. Marketing Campaigns overages are priced per extra email or contact: $0.0040 down to $0.0023 on Basic, and $0.0075 down to $0.0050 on Advanced, by tier.
 
 ## Is SendGrid expensive?
 
@@ -93,7 +97,7 @@ At 50,000 emails a month, compared with the other developer email services we ha
 | Postmark Basic | $55 | 100 a month |
 | Amazon SES | $5 to $8 | Sandbox only, 200 a day to verified addresses |
 
-So SendGrid is cheap at 50,000 and 100,000 emails, and Amazon SES is cheaper still if you can live with AWS's console. Where SendGrid costs more is the step from Essentials to Pro, and its free tier is described as a 60-day trial. See [Resend pricing in 2027](/guides/resend-pricing/), [Mailgun pricing in 2027](/guides/mailgun-pricing/), [Postmark pricing in 2027](/guides/postmark-pricing/) and [Amazon SES pricing in 2027](/guides/amazon-ses-pricing/).
+So SendGrid is cheap at 50,000 and 100,000 emails, and Amazon SES is cheaper still if you can live with AWS's console. Where SendGrid costs more is the step from Essentials to Pro, and its free tier is only a 60-day trial. See [Resend pricing in 2027](/guides/resend-pricing/), [Mailgun pricing in 2027](/guides/mailgun-pricing/), [Postmark pricing in 2027](/guides/postmark-pricing/) and [Amazon SES pricing in 2027](/guides/amazon-ses-pricing/).
 
 ## Before you send: check where your email lands
 
@@ -111,7 +115,7 @@ What it does not do: it is not a sandbox for development email, and it does not 
 
 ## Which SendGrid plan should you choose?
 
-- **Trying SendGrid out:** the free trial, described as 60 days.
+- **Trying SendGrid out:** the free trial, 60 days, then you pay or sending stops.
 - **One app, up to 100,000 emails a month, one person:** Essentials, at $19.95 or $34.95.
 - **A team, or more than 100,000 emails:** Pro. It is also the plan with a dedicated IP and SSO.
 - **A newsletter:** Marketing Campaigns, priced by contacts, on its own or with the Email API.
@@ -121,7 +125,7 @@ What it does not do: it is not a sandbox for development email, and it does not 
 
 ### Is SendGrid free?
 
-SendGrid's FAQ describes its free tier as a 60-day trial with 100 emails a day and no card, though other parts of its pricing page show a $0 plan with no time limit. Paid plans start at $19.95 a month for 50,000 emails.
+Only as a 60-day trial: 100 emails a day, no card. After 60 days, sending stops until you upgrade. Twilio retired SendGrid's permanent free plans from 27 May 2025. Paid plans start at $19.95 a month for 50,000 emails.
 
 ### How much does SendGrid cost?
 
@@ -141,4 +145,4 @@ Pro and Premier include one, and can buy more. Essentials and the free trial do 
 
 ### Does SendGrid have a free plan for marketing email?
 
-Marketing Campaigns has the same kind of 60-day trial, with 100 contacts and 100 emails a day. Paid plans start at $15 a month on Basic.
+Marketing Campaigns has the same kind of 60-day trial, with 100 contacts and 100 emails a day, and the console locks when it ends. Paid plans start at $15 a month on Basic.

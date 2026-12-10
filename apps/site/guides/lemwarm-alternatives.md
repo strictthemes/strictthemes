@@ -1,15 +1,15 @@
 ---
-title: "lemwarm alternatives in 2027: warm-up and deliverability testing without lemlist"
+title: "lemwarm alternatives: warm-up and testing without lemlist"
 description: lemwarm comes with lemlist's plans. If you are leaving lemlist, or want warm-up and placement tests without an outreach platform, here are five alternatives with prices from each vendor's own page.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
 lemwarm is lemlist's email warm-up. It exchanges real emails with real inboxes to build your sender reputation, and lemlist's pricing FAQ says it is included in all plans. We found no standalone lemwarm plan on lemlist's pricing page, so lemwarm costs what a lemlist plan costs.
 
-That matters if you are leaving lemlist, or if you only wanted warm-up and a way to check where your email lands. This guide splits the job in two: testing deliverability, and replacing the warm-up. We read every price on each vendor's own page on 25 November 2026, leaving out seasonal sales and first-month discounts.
+That matters if you are leaving lemlist, or if you only wanted warm-up and a way to check where your email lands. This guide splits the job in two: testing deliverability, and replacing the warm-up. We read every price on each vendor's own page on 25 November 2026, leaving out seasonal sales and first-month discounts. We re-read lemlist, Unspam, GlockApps and Warmup Inbox on 10 December 2026: nothing changed except that lemlist now shows the same amounts in dollars (we saw euros), Unspam's page no longer lists per-test rates, and we could not confirm MailReach's prices (see its entry). Image captions keep their 25 November dates.
 
 For a wider look at warm-up tools, see [email warm-up tools in 2027](/guides/email-warm-up-tools/). For per-mailbox warm-up prices, see [Warmy alternatives](/guides/warmy-alternatives/).
 
@@ -17,10 +17,10 @@ For a wider look at warm-up tools, see [email warm-up tools in 2027](/guides/ema
 
 ## TL;DR
 
-- **lemwarm is not sold on its own.** It comes with lemlist, from 55€ a month billed yearly or 69€ monthly.
-- **Best for placement testing without a platform:** Unspam. 3 inbox placements and 5 spam tests a month free, then $0.50 per placement from a $5 monthly minimum. It does not do warm-up.
-- **Best for tests on a subscription, with alerts:** MailReach Spam Tester, from €15 a month for 20 test credits.
-- **Best for warm-up and tests from one vendor:** MailReach All-In-One, €25 per mailbox a month with 20 test credits.
+- **lemwarm is not sold on its own.** It comes with lemlist, from 55 a month billed yearly or 69 monthly (euros or dollars by location).
+- **Best for placement testing without a platform:** Unspam. 3 inbox placements and 5 spam tests a month free, then pay per test from a $5 monthly minimum ($0.50 per placement on 25 November). It does not do warm-up.
+- **Best for tests on a subscription, with alerts:** MailReach Spam Tester, from €15 a month for 20 test credits on 25 November.
+- **Best for warm-up and tests from one vendor:** MailReach All-In-One, €25 per mailbox a month on 25 November, with 20 test credits.
 - **Cheapest warm-up on its own:** Warmup Inbox, from $15 per inbox a month.
 - **Best for testing with DMARC reports:** GlockApps, from $59 a month billed yearly.
 
@@ -28,10 +28,10 @@ For a wider look at warm-up tools, see [email warm-up tools in 2027](/guides/ema
 
 lemlist's pricing page lists three plans. lemwarm and the deliverability tools come with each.
 
-| Plan | Monthly | Billed yearly, per month | Includes |
+| Plan | Monthly (€ or $ by location) | Billed yearly, per month | Includes |
 | --- | --- | --- | --- |
-| Email | 69€ | 55€ | Unlimited users and senders, 50,000 emails a month, warm-up and the Deliverability Hub |
-| Multichannel | 109€ | 87€ | Everything in Email, plus LinkedIn, SMS and calls |
+| Email | 69 | 55 | Unlimited users and senders, 50,000 emails a month, warm-up and the Deliverability Hub |
+| Multichannel | 109 | 87 | Everything in Email, plus LinkedIn, SMS and calls |
 | Enterprise | Custom | Custom | Everything in Multichannel |
 
 The comparison table on the same page lists deliverability testing, deliverability alerts and the Deliverability Hub. lemlist also sells add-ons for lead data and intent signals.
@@ -46,7 +46,7 @@ The comparison table on the same page lists deliverability testing, deliverabili
 
 | Tool | Does | Free option | Paid from | Warm-up | Placement tests |
 | --- | --- | --- | --- | --- | --- |
-| lemlist (lemwarm) | Outreach, warm-up and tests | Free trial | 55€ a month, billed yearly | Yes | Yes |
+| lemlist (lemwarm) | Outreach, warm-up and tests | Free trial | 55 a month, billed yearly | Yes | Yes |
 | Unspam | Tests | Free plan | $5 a month minimum, pay per test | No | Yes |
 | MailReach Spam Tester | Tests | No | €15 a month for 20 credits | No | Yes |
 | MailReach All-In-One | Warm-up and tests | No | €25 per mailbox a month | Yes | 20 credits |
@@ -63,7 +63,7 @@ A placement test sends your real email to a seed list of mailboxes and reports w
 
 ![Unspam's pricing page, with the No account and Free plans, the Free plan including 21 tests a month.](/guides/lemwarm-alternatives/unspam.jpg "Unspam's pricing page, 25 November 2026")
 
-**Pricing:** the free plan includes 21 tests a month, among them 3 inbox placements and 5 spam tests. The Custom plan is pay per test from a $5 monthly minimum: $0.50 per inbox placement and $0.18 per spam test. Rates drop as volume grows. Every paid plan has a 14-day refund. Scheduled tests, the API and the MCP server need the Custom plan.
+**Pricing:** the free plan includes 21 tests a month, among them 3 inbox placements and 5 spam tests. The Custom plan is pay per test from a $5 monthly minimum: $0.50 per inbox placement and $0.18 per spam test. Rates drop as volume grows. The 10 December pricing page lists only the $5 minimum and no per-test rates, so check the $0.50 and $0.18 figures (read on 25 November) before you budget on them. Every paid plan had a 14-day refund on 25 November. Scheduled tests, the API and the MCP server need the Custom plan.
 
 **Limitations:** no warm-up, and no sending. You need another tool for both.
 
@@ -75,7 +75,7 @@ A placement test sends your real email to a seed list of mailboxes and reports w
 
 ![MailReach's pricing page with the Spam Tester tab open, showing 300 credits pay as you go at €175.50.](/guides/lemwarm-alternatives/mailreach.jpg "MailReach's Spam Tester pricing, pay as you go, 25 November 2026")
 
-**Pricing:** prices showed in euros for us, before tax.
+**Pricing:** prices showed in euros for us on 25 November, before tax. We could not reconfirm these on 10 December, and third-party sites list different Spam Tester prices.
 
 | Credits | Monthly subscription | Pay as you go |
 | --- | --- | --- |
@@ -105,13 +105,13 @@ The Spam Tester includes automatic tests with alerts to Slack or webhooks, a pla
 
 ### 4. MailReach All-In-One: warm-up and tests from one vendor
 
-The same MailReach account can warm up your mailboxes too. The All-In-One plan is €25 per mailbox a month, with 20 spam test credits for one mailbox, up to 100 warm-up emails a day, and checks for blacklists, SPF, DKIM and DMARC. Billed yearly, it is 20% less. MailReach works with any provider that supports SMTP.
+The same MailReach account can warm up your mailboxes too. The All-In-One plan is €25 per mailbox a month, with 20 spam test credits for one mailbox, up to 100 warm-up emails a day, and checks for blacklists, SPF, DKIM and DMARC. Billed yearly, it is 20% less. MailReach works with any provider that supports SMTP. On 10 December the page showed a mailbox slider with $19.50 a mailbox at a larger mailbox count, so we could not confirm the single-mailbox price and kept the 25 November figure.
 
 **Good for:** one or two mailboxes, where one bill for warm-up and tests is simplest. [MailReach alternatives](/guides/mailreach-alternatives/) compares it with the rest.
 
 ### 5. Warmup Inbox: cheapest warm-up on its own
 
-[Warmup Inbox](https://warmupinbox.com/pricing) is a warm-up tool and nothing else. Basic is $15 per inbox a month for 75 warm-up messages a day, Pro is $49 for 250 and Max is $79 for 1,000. A volume discount starts at 6 inboxes, and there is a 7-day trial with no card.
+[Warmup Inbox](https://warmupinbox.com/pricing) is a warm-up tool and nothing else. Basic is $15 per inbox a month billed yearly ($19 billed monthly) for 75 warm-up messages a day, Pro is $49 ($59 monthly) for 250 and Max is $79 ($99 monthly) for 1,000. A volume discount starts at 6 inboxes, and there is a 7-day trial with no card.
 
 **Good for:** teams with several mailboxes that want low-cost warm-up and will test placement with Unspam or GlockApps.
 
@@ -126,11 +126,11 @@ The same MailReach account can warm up your mailboxes too. The All-In-One plan i
 
 ### Can I buy lemwarm without lemlist?
 
-We found no standalone lemwarm plan on lemlist's pricing page. Its FAQ says lemwarm is included in all lemlist plans, which start at 55€ a month billed yearly.
+We found no standalone lemwarm plan on lemlist's pricing page. Its FAQ says lemwarm is included in all lemlist plans, which start at 55 a month billed yearly. lemlist's FAQ describes a 14-day free trial.
 
 ### How much does lemwarm cost?
 
-It costs what your lemlist plan costs: 69€ a month for Email, or 55€ a month billed yearly. Multichannel is 109€ a month, or 87€ billed yearly.
+It costs what your lemlist plan costs: 69 a month for Email, or 55 a month billed yearly. Multichannel is 109 a month, or 87 billed yearly. lemlist shows euros or dollars by location.
 
 ### What is the best way to test deliverability?
 

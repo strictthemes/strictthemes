@@ -1,15 +1,15 @@
 ---
-title: "Google Sites alternatives in 2027: pick by what your site has to do"
+title: "Google Sites alternatives in 2027: pick by what you need"
 description: Google Sites is quick to start and hard to grow. Eight alternatives in 2027, grouped by job, with prices checked on each vendor's page, and how to move your site off Google Sites.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
 Google Sites is the fastest way to put a page online if you already work in Google. You build it with your Google account, drop in Docs, Sheets and Forms, and publish. The trouble starts when the site needs to do more than show those files. Code only goes in through embed boxes. A custom domain needs a subdomain such as www. And there is no plan to upgrade to.
 
-This guide is for two kinds of readers. Teams leaving Google Sites for a better public site or a better internal wiki. And people who can produce plain HTML, by hand or with a coding agent, and want a place to host it. We group the alternatives by job, not in one long ranking. We read every price on each vendor's own page on 25 November 2026.
+This guide is for two kinds of readers. Teams leaving Google Sites for a better public site or a better internal wiki. And people who can produce plain HTML, by hand or with a coding agent, and want a place to host it. We group the alternatives by job, not in one long ranking. We read every price on each vendor's own page on 25 November 2026, and re-read them on 10 December 2026. Only Notion's custom domain price was added; the screenshot captions keep their 25 November dates.
 
 ![Google's help page "Use a custom domain for your site", with the steps to connect a domain to a site in Google Sites.](/guides/google-sites-alternatives/google-sites-domain.jpg "Google Sites help: use a custom domain, 25 November 2026")
 
@@ -42,7 +42,7 @@ What it doesn't list: a blog, a store, member logins, or any paid tier with more
 | GitHub Pages | Free personal and project sites | Free for public repos | Free | Yes | Your files are yours |
 | Carrd | One-page sites | 3 sites with Carrd branding | $19 a year with custom domain | Pro Standard and up | Not listed |
 | Siter | Designed multi-page sites | 7-day trial, card needed | $7 a month, billed yearly | Yes | HTML on Pro |
-| Notion Sites | Team wiki or docs | notion.site address | €9.50 per seat a month, billed yearly | Paid per domain | Notion's own exports |
+| Notion Sites | Team wiki or docs | notion.site address | €9.50 per seat a month, billed yearly | $8 a month per domain, billed yearly | Notion's own exports |
 | Squarespace | Polished site or small store | 14-day trial | €12 a month, billed yearly | Yes | Not listed |
 | Webflow | Sites that need a CMS | Starter, 2 pages | $15 a month per site, billed yearly | Basic and up | Not listed |
 | Framer | Animated marketing sites | Framer domain | €10 a month, billed yearly | Basic and up | See our Framer guide |
@@ -115,7 +115,7 @@ Google Sites only lets your code into embed boxes. If you can produce a whole pa
 
 ![Squarespace's pricing page with annual billing selected, showing the Basic plan at €12 a month.](/guides/google-sites-alternatives/squarespace.jpg "Squarespace's pricing page, paid annually, prices in euros, 25 November 2026")
 
-**Pricing:** in euros for our location: €12, €18, €32 and €69 a month, paid annually. Each plan lists a free custom domain, marked with a footnote. The Basic plan charges a 2% fee on online store sales. There is a 14-day free trial.
+**Pricing:** in euros for our location: €12, €18, €32 and €69 a month, paid annually. Each plan lists a free custom domain, marked with a footnote. The Basic plan charges a 2% fee on online store sales. There is a 14-day free trial, and the page says no card is needed.
 
 **Limitations:** no free plan. Prices showed only in euros for us. You work inside Squarespace's templates and sections.
 
@@ -129,7 +129,7 @@ Google Sites only lets your code into embed boxes. If you can produce a whole pa
 
 ![Notion's pricing page with yearly billing, showing Free at €0 and Plus at €9.50 per seat a month.](/guides/google-sites-alternatives/notion.jpg "Notion's pricing page, yearly billing, prices in euros, 25 November 2026")
 
-**Pricing:** the Free plan includes basic sites on notion.site domains. Plus is €9.50 per seat a month with yearly billing, and adds custom sites. Custom domains are paid per domain. The pricing page doesn't show the per-domain price, so check it in Notion before you plan on one.
+**Pricing:** the Free plan includes basic sites on notion.site domains. Plus is €9.50 per seat a month with yearly billing, and adds custom sites. Connecting a custom domain costs $8 a month per domain billed annually, or $10 billed monthly, listed in US dollars while the plan prices showed in euros.
 
 **Limitations:** it looks like Notion. Layout control is limited compared with a site builder. Prices showed only in euros for us.
 

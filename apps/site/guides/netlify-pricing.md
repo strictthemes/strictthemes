@@ -1,15 +1,15 @@
 ---
-title: "Netlify pricing in 2027: the free tier, credits and paused sites"
+title: "Netlify pricing in 2027: free tier, credits, pauses"
 description: Netlify's Free, Personal and Pro plans in 2027, what the free tier includes, what a credit buys, worked examples for a static site, and what happens when credits run out.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
-Netlify charges in credits. Every plan comes with a monthly allowance, and deploys, bandwidth, requests and compute all draw from it. On the free plan, when the credits run out, every site on the account goes offline until the next month.
+Netlify costs $0 on Free (300 credits a month), $9 a month on Personal (1,000 credits) and from $20 a month on Pro (3,000 credits, unlimited members). Deploys, bandwidth, requests and compute all draw from the monthly credits. On the free plan, when the credits run out, every site on the account goes offline until the next month.
 
-This guide is for anyone who deploys a site to Netlify, whether by hand, from Git or from a coding agent. It covers what each plan costs, what a credit buys, and three worked examples for a plain static site. We read every number below on Netlify's pricing page, in its docs and in its changelog on 9 December 2026.
+This guide is for anyone who deploys a site to Netlify, whether by hand, from Git or from a coding agent. It covers what each plan costs, what a credit buys, and three worked examples for a plain static site. We read every number below on Netlify's pricing page, in its docs and in its changelog on 9 December 2026, and read the plan prices and credit packs again on 10 December: nothing changed. For what Netlify is and what changed in 2026, see [Netlify in 2027](/guides/netlify-overview/).
 
 ![Netlify's pricing page, showing the Free plan at $0 forever, Personal at $9 a month, Pro at $20 a month with unlimited members, and Enterprise with custom pricing.](/guides/netlify-pricing/netlify.jpg "Netlify's pricing page, 18 November 2026")
 
@@ -33,7 +33,7 @@ This guide is for anyone who deploys a site to Netlify, whether by hand, from Gi
 
 All plans include custom domains with SSL, unlimited deploy previews, serverless functions, form submissions and up to 500 projects. Netlify's docs say new accounts have been on credit-based plans since 4 September 2025. Accounts created before then stay on a legacy plan unless they switch, and the docs say a switch to credits cannot be undone.
 
-## What the Netlify free tier includes
+## What does the Netlify free tier include?
 
 The free plan is $0 and Netlify calls it free forever. From its pricing page and its docs, it includes:
 
@@ -80,7 +80,9 @@ We worked these out from the published rates above. They are estimates, not Netl
 
 The point is not that Netlify is expensive. For many sites 300 credits are plenty. It is that the bill depends on traffic you do not control, and on Free there is no way to pay for more.
 
-## What happens when the credits run out
+## What happens when the credits run out?
+
+The sites on your team are paused until the next billing cycle, or until you upgrade or buy credits.
 
 Netlify's docs on paused projects are plain about it. When a team uses up its monthly allowance, **every project owned by that team is paused** until the next billing cycle. A paused project:
 
@@ -169,7 +171,22 @@ For a longer list, see the Netlify alternatives compared on [bootstrap.build](ht
 
 Whichever host you pick, check the page it serves, not only the page you built. [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/) shows how.
 
+## What users say about Netlify
+
+These are public opinions, not our own. We read 4 threads on Netlify's own community forum, answers.netlify.com, dated June to September 2026. All 4 are complaints, and all 4 are about free-plan sites paused or deploys blocked. People who post in a support forum have a problem to report, so complaints are over-represented: this section tells you the failure mode exists, not how often it happens.
+
+- **June 2026:** a free-plan user says the 300 credits did not renew on 5 June, leaving 0 of 300 and the site paused. We saw no reply on the page. [Thread](https://answers.netlify.com/t/free-plan-credits-not-renewed-on-june-5th-site-paused/163313).
+- **August 2026:** a free-plan user says deploys are blocked by a "credit usage exceeded" error while the API shows 0 of 300 credits used. Later posters report the same. [Thread](https://answers.netlify.com/t/free-plan-deploys-blocked-by-credit-usage-exceeded-but-0-of-300-credits-used/167392).
+- **September 2026:** a user says credits reset to 300 of 300 on 18 September but the sites stayed paused, with a "credit limit" banner still showing. [Thread](https://answers.netlify.com/t/sites-still-paused-after-credits-reset/170115).
+- **September 2026:** a free-plan user links their paused site to what they call a known July and August credit-flag bug. We found no Netlify statement confirming a bug, so treat that as the poster's claim. [Thread](https://answers.netlify.com/t/free-plan-paused-appears-to-be-the-known-july-august-2026-credit-flag-bug/168840).
+
+We found no pricing praise in the forum threads we read. The pause rules above are Netlify's documented behaviour; whether a pause was triggered wrongly in each case is the poster's account only.
+
 ## FAQ
+
+### Is Netlify free?
+
+Yes. Free is $0 forever with 300 credits a month and a hard limit. When the credits run out, every site on the account is paused until the next billing cycle.
 
 ### How much does Netlify Server cost?
 
