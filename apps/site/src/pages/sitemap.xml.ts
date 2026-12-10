@@ -1,6 +1,6 @@
 import type { APIRoute } from "astro"
 import { authors, authorUrl } from "@/lib/authors"
-import { guides, guidesBy, guideUrls } from "@/lib/guides"
+import { guides, guidesBy, guidePageCount, guidePageUrl, guideUrls } from "@/lib/guides"
 import { exampleFor, kitUrls, promptUrls, SITE_URL, themes } from "@/lib/themes"
 
 // The pages a search engine should know about, each at its canonical address:
@@ -14,6 +14,7 @@ export const GET: APIRoute = () => {
     "/spec/",
     "/kit/",
     "/guides/",
+    ...Array.from({ length: guidePageCount - 1 }, (_, i) => guidePageUrl(i + 2)),
     ...guides.map((guide) => guideUrls(guide.slug).page),
     ...authors.filter((author) => guidesBy(author.slug).length).map((author) => authorUrl(author.slug)),
     ...themes.map((theme) => kitUrls(theme.slug).page),
