@@ -55,6 +55,18 @@ export const guides: Guide[] = Object.entries(sources)
 
 export const guideUrls = (slug: string) => ({ page: `/guides/${slug}/`, markdown: `/guides/${slug}.md` })
 
+/** How many guides each page of the guides list shows. */
+export const GUIDES_PER_PAGE = 20
+
+/** How many pages the guides list has. */
+export const guidePageCount = Math.max(1, Math.ceil(guides.length / GUIDES_PER_PAGE))
+
+/** The address of one page of the guides list: the first is /guides/ itself. */
+export const guidePageUrl = (page: number): string => (page <= 1 ? "/guides/" : `/guides/page/${page}/`)
+
+/** The guides on one page of the list, the newest first. */
+export const guidesOnPage = (page: number): Guide[] => guides.slice((page - 1) * GUIDES_PER_PAGE, page * GUIDES_PER_PAGE)
+
 /** The guide as a Markdown file of its own: its title and description, then its text. */
 export const guideMarkdown = (guide: Guide): string => {
   const facts = [

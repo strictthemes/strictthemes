@@ -1,0 +1,93 @@
+---
+// One page of the guides list: the search field, twenty guides, the newest first, and links to the other pages.
+// The search covers every guide, not only the ones on this page.
+import { guides, guidesOnPage, guidePageCount, guidePageUrl, guideUrls, longDate, GUIDES_PER_PAGE } from "@/lib/guides"
+
+interface Props {
+  page: number
+}
+
+const { page } = Astro.props
+const shown = guidesOnPage(page)
+const first = (page - 1) * GUIDES_PER_PAGE + 1
+const last = first + shown.length - 1
+const pages = Array.from({ length: guidePageCount }, (_, i) => i + 1)
+const range = guidePageCount > 1 ? `Guides ${first} to ${last} of ${guides.length}` : `${guides.length} guides`
+---
+
+<div class="mx-auto flex max-w-page flex-col gap-8 px-4 py-16 md:px-8">
+  <form role="search" class="flex flex-col gap-2 md:w-1/2" data-guide-search data-total={guides.length} data-range={range}>
+    <label for="guide-search" class="label text-muted-foreground">Search all {guides.length} guides</label>
+    <input
+      id="guide-search"
+      name="q"
+      type="search"
+      autocomplete="off"
+      spellcheck="false"
+      placeholder="For example: dark mode, contrast, shadcn"
+      aria-describedby="guide-search-count"
+      class="w-full rounded-sm border border-muted-foreground bg-background px-4 py-2 text-foreground placeholder:text-muted-foreground"
+    />
+    <p id="guide-search-count" class="label text-muted-foreground" role="status">{range}</p>
+  </form>
+
+  <ul class="flex flex-col border-t border-border" data-guide-list>
+    {
+      shown.map((guide) => (
+        <li class="border-b border-border" data-slug={guide.slug} data-head={`${guide.title} ${guide.description} ${guide.kind}`} data-on-page>
+          <a href={guideUrls(guide.slug).page} class="group grid gap-2 py-8 md:grid-cols-12 md:gap-8">
+            <span class="label py-1 text-muted-foreground md:col-span-2" data-kind>{guide.kind}</span>
+            <span class="flex flex-col gap-2 md:col-span-7">
+              <span class="font-heading text-h2 wrap-break-word group-hover:text-link" data-title>{guide.title}</span>
+              <span class="text-muted-foreground" data-description>{guide.description}</span>
+              <span class="text-muted-foreground wrap-break-word" data-snippet hidden />
+            </span>
+            <span class="label py-1 text-muted-foreground md:col-span-3 md:text-right">
+              <time datetime={guide.date}>{longDate(guide.date)}</time>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  {
+    guidePageCount > 1 && (
+      <nav aria-label="Pages of guides" class="flex flex-wrap items-center gap-4" data-guide-pages>
+        {page > 1 ? (
+          <a href={guidePageUrl(page - 1)} rel="prev" class="label text-link underline underline-offset-4">
+            Newer guides
+          </a>
+        ) : null}
+        <ol class="flex flex-wrap gap-2">
+          {pages.map((n) => (
+            <li>
+              {n === page ? (
+                <span aria-current="page" class="label inline-block min-w-10 rounded-sm border border-foreground px-4 py-2 text-center text-foreground">
+                  <span class="sr-only">Page </span>
+                  {n}
+                </span>
+              ) : (
+                <a href={guidePageUrl(n)} class="label inline-block min-w-10 rounded-sm border border-border px-4 py-2 text-center text-muted-foreground hover:border-foreground hover:text-foreground">
+                  <span class="sr-only">Page </span>
+                  {n}
+                </a>
+              )}
+            </li>
+          ))}
+        </ol>
+        {page < guidePageCount ? (
+          <a href={guidePageUrl(page + 1)} rel="next" class="label text-link underline underline-offset-4">
+            Older guides
+          </a>
+        ) : null}
+      </nav>
+    )
+  }
+</div>
+
+<script>
+  import { guideSearch } from "@/lib/guide-search"
+
+  guideSearch()
+</script>

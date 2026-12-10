@@ -36,9 +36,12 @@ const PAGES: [slug: string, name: string, pages: string[]][] = [
 const THEMES = PAGES.map(([slug]) => slug)
 // The guides, by the name of each one's file in `guides/`.
 const guidesDir = join(import.meta.dirname, "..", "guides")
+// The list of guides shows twenty a page.
+const GUIDE_PAGES_PER = 20
 const GUIDES = readdirSync(guidesDir)
   .filter((name) => name.endsWith(".md"))
   .map((name) => name.replace(/\.md$/, ""))
+const GUIDE_PAGES = Math.max(1, Math.ceil(GUIDES.length / GUIDE_PAGES_PER))
 
 // The authors named by at least one guide, by their slug.
 const AUTHORS = [
@@ -178,8 +181,8 @@ test("the sitemap lists every page a search engine may show, and no other", () =
   assert.deepEqual([...listed].sort(), canonical)
   // The home page, the catalog, the spec, the agent kit, and for each theme its page, its
   // five previews and the kit in it.
-  // ... and the guides: their list and one page each, and a page for each of their authors.
-  assert.equal(listed.length, 4 + THEMES.length * 7 + 1 + GUIDES.length + AUTHORS.length)
+  // ... and the guides: each page of their list, one page each, and a page for each of their authors.
+  assert.equal(listed.length, 4 + THEMES.length * 7 + GUIDE_PAGES + GUIDES.length + AUTHORS.length)
   assert.equal(listed[0], "https://strictthemes.com/")
   assert.ok(!listed.some((url) => url.includes("/404") || url.endsWith("/build/")))
 
@@ -475,7 +478,8 @@ test("the header links to the code, and buttons that copy can be told apart", ()
 
 test("every guide has a page, a Markdown file, and a place in the list, the sitemap and llms.txt", () => {
   assert.ok(GUIDES.length > 0)
-  const list = read("guides/index.html")
+  // The list, across all its pages: /guides/, then /guides/page/2/ and on.
+  const list = Array.from({ length: GUIDE_PAGES }, (_, i) => read(i === 0 ? "guides/index.html" : `guides/page/${i + 1}/index.html`)).join("")
   for (const slug of GUIDES) {
     const page = read(`guides/${slug}/index.html`)
     const title = /<h1[^>]*>([^<]+)<\/h1>/.exec(page)?.[1] ?? ""
@@ -532,4 +536,27 @@ test("a guide says who wrote it, and each author has a page listing their guides
     }
   }
   for (const author of AUTHORS) assert.ok(existsSync(join(dist, "authors", author, "index.html")), author)
+})
+
+test("the list of guides is split into pages of twenty that link to each other", () => {
+  const files = Array.from({ length: GUIDE_PAGES }, (_, i) => (i === 0 ? "guides/index.html" : `guides/page/${i + 1}/index.html`))
+  const seen = new Set<string>()
+  files.forEach((file, i) => {
+    const html = read(file)
+    const list = html.slice(html.indexOf("data-guide-list"), html.indexOf("</ul>", html.indexOf("data-guide-list")))
+    const slugs = [...list.matchAll(/data-slug="([^"]+)"/g)].map((match) => match[1] ?? "")
+    assert.ok(slugs.length > 0 && slugs.length <= GUIDE_PAGES_PER, file)
+    for (const slug of slugs) {
+      assert.ok(!seen.has(slug), `${slug} is on more than one page`)
+      seen.add(slug)
+    }
+    if (GUIDE_PAGES > 1) {
+      assert.match(html, /aria-current="page"[^>]*>\s*<span class="sr-only">Page <\/span>\s*/, file)
+      if (i > 0) assert.ok(html.includes(`href="${i === 1 ? "/guides/" : `/guides/page/${i}/`}" rel="prev"`), file)
+      if (i < GUIDE_PAGES - 1) assert.ok(html.includes(`href="/guides/page/${i + 2}/" rel="next"`), file)
+    }
+  })
+  assert.equal(seen.size, GUIDES.length)
+  assert.ok(!existsSync(join(dist, "guides", "page", "1")), "the first page is /guides/ only")
+  assert.ok(!existsSync(join(dist, "guides", "page", String(GUIDE_PAGES + 1))))
 })

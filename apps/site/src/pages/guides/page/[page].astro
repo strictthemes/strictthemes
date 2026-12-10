@@ -1,0 +1,30 @@
+---
+// The guides list from its second page on: /guides/page/2/ and up. The first page is /guides/.
+import Layout from "@/layouts/Base.astro"
+import GuideList from "@/components/GuideList.astro"
+import { guidePageCount } from "@/lib/guides"
+
+export function getStaticPaths() {
+  return Array.from({ length: Math.max(0, guidePageCount - 1) }, (_, i) => ({ params: { page: String(i + 2) } }))
+}
+
+const page = Number(Astro.params.page)
+---
+
+<Layout
+  title={`Guides, page ${page} of ${guidePageCount}: design specs, themes and checks | Strict`}
+  description={`Page ${page} of ${guidePageCount} of the Strict guides on DESIGN.md files, design tokens, themes, website builders, pricing and checking the UI a coding agent builds.`}
+>
+  <section class="border-b border-border">
+    <div class="mx-auto grid max-w-page gap-8 px-4 py-16 md:grid-cols-12 md:px-8">
+      <p class="label text-muted-foreground md:col-span-12">Guides</p>
+      <h1 class="text-h1 md:col-span-9 md:text-display">Guides, page {page} of {guidePageCount}</h1>
+      <p class="md:col-span-6">
+        Older guides on design specs, tokens, themes and checks, the newest first. Every command in a
+        guide was run before it was written down, and each guide says when.
+      </p>
+    </div>
+  </section>
+
+  <GuideList page={page} />
+</Layout>
