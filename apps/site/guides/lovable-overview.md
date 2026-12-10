@@ -3,13 +3,13 @@ title: "Lovable in 2027: features, credits, pricing and limits"
 description: What Lovable is in 2027, what changed in 2026, how build credits are charged, what each plan costs, who owns the code, and its April 2026 security incident.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
-Lovable builds web apps from a chat: you describe what you want, it writes the code, and it hosts the result on a lovable.app address. In 2026 it raised a $400 million Series C, moved new projects to server rendering with TanStack Start, added a mobile app, a built-in security scanner and many payment providers, and had a security incident it disclosed in April.
+Lovable is an AI app builder for people who want a working web app without writing the code: you describe it in a chat, it builds the front end, database and logins, and hosts the result on a lovable.app address. It has a free plan (5 build credits a day, up to 30 a month), and paid plans from $25 a month. In 2026 it raised a $400 million Series C, moved new projects to server rendering with TanStack Start, added a mobile app, a built-in security scanner and many payment providers, and had a security incident it disclosed in April.
 
-This guide covers what Lovable does, what changed in 2026, how credits are charged, what the plans cost, who owns the code and its security record. Every fact about Lovable comes from Lovable's own pages (pricing, docs, changelog and blog), checked on 9 December 2026.
+This guide covers what Lovable does, what changed in 2026, how credits are charged, what the plans cost, who owns the code and its security record. Every fact about Lovable comes from Lovable's own pages (pricing, docs, changelog and blog), checked on 10 December 2026; the section on user opinions is the exception and is labelled.
 
 ## What Lovable is, and what changed in 2026
 
@@ -17,7 +17,7 @@ Lovable turns a chat into a full web app: front end, database, logins and hostin
 
 - **Server rendering by default.** New projects use TanStack Start with server-side rendering since 13 May.
 - **One credit balance.** Since June, building and running your apps draw on one balance.
-- **Security scanning.** Automatic security checks on every change and a Security view (June, redesigned 8 December),.
+- **Security scanning.** Automatic security checks on every change and a Security view (June, redesigned 8 December).
 - **Mobile app.** Lovable for iOS and Android since 27 April.
 - **Agent features.** Skills and subagents (May), app connectors (July), Lovable apps inside ChatGPT and other AI assistants (July), memory, drafts and automations (November).
 - **Backend and payments.** Drizzle migrations and Postgres extensions for Lovable Cloud, Lovable creating your Supabase project for you (October), and payment providers including PayPal, Mollie, Adyen and Razorpay (October to December).
@@ -29,7 +29,7 @@ Lovable charges Build mode by how complex the request is. Its docs give examples
 
 Every plan, the free one included, gets 5 build credits a day. On Free they are capped at 30 a month. Paid plans add a monthly pack (100 credits on the cheapest Pro tier). Unused monthly credits roll over, but they expire 2 months after they were issued; top-ups last 12 months.
 
-## Pricing
+## How much does Lovable cost?
 
 | Plan | A month | Credits a month | What it adds |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Every plan, the free one included, gets 5 build credits a day. On Free they are 
 | Business | From $50 ($42 billed yearly) | From 100, up to 10,000 | SSO, no model training on your content |
 | Enterprise | Contact sales | Volume based | SCIM, audit logs |
 
-Prices are from Lovable's docs, in USD. Yearly billing gives two months free. Hosting a published app is free on every plan, and workspaces can have unlimited members. Students and teachers get 50% off Pro for up to 12 months.
+Prices are from the plan table in Lovable's docs, in USD (the pricing page itself shows credit rules but not dollar prices when fetched). Pro and Business are sold in the same credit tiers from 100 to 10,000 credits a month, and Business costs twice as much for the same credits: 200 credits are $50 on Pro and $100 on Business, and 10,000 credits are $2,250 a month on Pro and $4,300 on Business. Yearly billing gives two months free. Credits cannot be refunded or redeemed for cash; after you cancel, you keep them until the billing period ends and then drop to Free, and unused paid credits return if you resubscribe before they expire. Hosting a published app is free on every plan, and workspaces can have unlimited members. Students and teachers get 50% off Pro for up to 12 months.
 
 ## Who owns the code
 
@@ -51,6 +51,8 @@ If you take a finished site out of Lovable, you can host it yourself. If your si
 Lovable lists SOC 2 Type II, ISO 27001:2022 and AIUC-1. On Business and Enterprise it does not train models on your content; on Free and Pro you opt out in Account Settings.
 
 In April 2026 Lovable disclosed that between 3 February and 20 April, the chat history and source code of **public** projects could be reached by any Lovable user who had the project's link. It says private projects and Lovable Cloud were not affected, and that it fixed the issue within two hours of the report. New projects have been private by default since November 2025. Read [Lovable's incident post](https://lovable.dev/blog/our-response-to-the-april-2026-incident) if you had public projects then.
+
+Independent reporting tells the story differently. [The Next Web](https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed) wrote on 21 April 2026 that a researcher had reported the flaw on 3 March, that Lovable fixed new projects but not older ones, and that projects created before November 2025 were affected. Weigh both accounts if you had public projects from that period.
 
 ## Lovable vs alternatives
 
@@ -69,6 +71,21 @@ Whatever builds it, the result should look like your design, not like every othe
 - **Skip it if** you need to deploy to your own cloud: that is an Enterprise preview only.
 - **Skip it if** you want a fixed monthly bill: Build mode costs vary with each request.
 
+## What users say about Lovable
+
+These are public opinions, not our own. We read the 23 reviews visible on the first page of Lovable's [Trustpilot page](https://www.trustpilot.com/review/lovable.dev), all dated October to December 2026. Trustpilot reviews are individual, unverified opinions and the counts below are of what we read, not a rating. People who write a review tend to have a problem to report, so complaints are likely over-represented.
+
+**What users praise**
+- Ease of use with no coding: 6 of the 23 reviews (November and December 2026).
+- Real projects built, such as businesses, portfolios and websites: 5 of 23 (October and December 2026).
+- Speed: 3 of 23 (October and December 2026).
+- Design output: 2 of 23 (December 2026).
+
+**What users complain about**
+- Credits running out quickly or prices feeling high: 5 of 23 (December 2026), including daily limits slowing progress.
+- Support and referrals: 2 of 23 (December 2026), one saying replies were only automated and one saying a referral was never credited.
+- Content wrongly flagged: 1 of 23 (December 2026), a reviewer who says this blocks building.
+
 ## FAQ
 
 ### Is Lovable free?
@@ -82,6 +99,14 @@ It depends on the request. Lovable's docs give examples from 0.50 credits for a 
 ### Do I own the code Lovable writes?
 
 Lovable says you own your code. You can sync it to GitHub, GitLab or Bitbucket on any plan, and download it on Pro and up.
+
+### How do I cancel Lovable?
+
+Open Manage on your plan card in Workspace settings, Plans & credit usage, and choose Downgrade to free. You keep your credits until the billing period ends, then drop to Free. Credits are non-refundable.
+
+### How much is Lovable Pro?
+
+Lovable Pro is $25 a month for 100 credits ($21 a month billed yearly), with more credits in tiers up to 10,000 a month. Business starts at $50 a month for the same 100 credits.
 
 ### Was Lovable hacked?
 

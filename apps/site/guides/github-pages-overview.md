@@ -3,13 +3,13 @@ title: "GitHub Pages in 2027: features, limits and pricing"
 description: What GitHub Pages is in 2027, how publishing from a branch or Actions works, custom domains and HTTPS, its limits and rules, and what it costs on each plan.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
-GitHub Pages turns a GitHub repository into a website. It serves static files, builds Jekyll sites by default, and can publish the output of any build through GitHub Actions. On GitHub Free it costs nothing for public repositories. We found no Pages entries in GitHub's 2026 changelog.
+GitHub Pages turns a GitHub repository into a free static website, meant for portfolios, project pages and documentation. It serves static files, builds Jekyll sites by default, and can publish the output of any build through GitHub Actions. It costs nothing on GitHub Free for public repositories, and publishing from a private repository needs a paid plan: Team is $4 per user a month.
 
-This guide covers what GitHub Pages is, how publishing works, custom domains and HTTPS, its limits and rules, what it costs on each GitHub plan, and the main alternatives. Every fact below comes from GitHub's own pages: its docs, pricing page and changelog, which we read on 9 December 2026.
+This guide covers what GitHub Pages is, how publishing works, custom domains and HTTPS, its limits and rules, what it costs on each GitHub plan, and the main alternatives. Every fact below comes from GitHub's own pages: its docs, pricing page and changelog, which we read on 10 December 2026.
 
 ## What GitHub Pages is
 
@@ -23,7 +23,7 @@ GitHub Pages supports your own domain, apex or subdomain. GitHub recommends alwa
 
 For the full setup, see [GitHub Pages custom domain](https://bootstrap.build/articles/github-pages-custom-domain/) on bootstrap.build.
 
-## Limits and rules
+## What are the GitHub Pages limits and rules?
 
 From GitHub's Pages limits page:
 
@@ -36,9 +36,11 @@ From GitHub's Pages limits page:
 | Deployment time | Times out after 10 minutes |
 | Too many requests | May get HTTP status 429 |
 
-The rule that matters most is about use. GitHub's docs say Pages is not intended for or allowed to be used as free hosting for an online business, an e-commerce site, or any site primarily directed at commercial transactions or commercial software as a service. A portfolio, a project page or documentation is fine. A shop is not.
+The limits are soft: GitHub says rate limits may apply, and a rate-limited request gets a 429 response with an HTML explanation. The rule that matters most is about use. GitHub's docs say Pages is not intended for or allowed to be used as free hosting for an online business, an e-commerce site, or any site primarily directed at commercial transactions or commercial software as a service. Handling sensitive transactions such as passwords or credit card numbers is also not allowed. A portfolio, a project page or documentation is fine. A shop is not.
 
-## Pricing
+## How much does GitHub Pages cost?
+
+Nothing on GitHub Free for public repositories, and nothing extra on paid plans.
 
 | | GitHub Free | Paid GitHub plans (Pro, Team, Enterprise) |
 | --- | --- | --- |

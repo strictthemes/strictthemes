@@ -3,13 +3,13 @@ title: "Render in 2027: what it is, features, pricing and limits"
 description: What Render is in 2027, what changed in 2026, the free tier's sleep and database limits, the workspace plans and compute prices, reliability and security.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
-Render runs web services, background workers, cron jobs, Postgres and Key Value, and serves static sites, all deployed from Git. You pay a workspace plan for team features, bandwidth and build minutes, and each service pays for its own compute.
+Render is a cloud host for web services, background workers, cron jobs, Postgres and Key Value, and static sites, all deployed from Git. It has a free tier for testing and hobby projects, and paid compute starts at $7 a month. On top of compute you pay a workspace plan: Hobby $0, Pro $25 a month or Scale $499 a month, flat rather than per member, which covers team features, bandwidth and build minutes.
 
-This guide covers what Render is, what changed in 2026, the free tier's limits, the plans and compute prices, reliability, security and the main alternatives. Every fact below comes from Render's own pages: its pricing page, docs, changelog, blog and status feed, which we read on 9 December 2026.
+This guide covers what Render is, what changed in 2026, the free tier's limits, the plans and compute prices, reliability, security and the main alternatives. Every fact below comes from Render's own pages: its pricing page, docs, changelog, blog and status feed, which we read on 10 December 2026.
 
 ## What Render is, and what changed in 2026
 
@@ -23,19 +23,19 @@ You connect a repository, pick a service type and a compute size, and Render bui
 - **Bigger compute** (26 August), up to 12 CPUs and memory-heavy sizes, with new plan names such as `4c-32g`.
 - **Sandboxes** (public beta 11 November), plus dedicated IPs, Postgres connection pooling, cheaper large Key Value plans and PostgreSQL 19.
 
-## The free tier
+## Is Render free?
 
-Render's docs say the free instances are for testing and hobby projects, not production. A free web service spins down after 15 minutes without inbound traffic and takes about a minute to wake. Each workspace gets 750 free instance hours a month. The filesystem is ephemeral, outbound email ports 25, 465 and 587 are blocked, and free Postgres is 1 GB, has no backups, and expires 30 days after you create it, with 14 days to upgrade before Render deletes it.
+Partly. Render's docs say free instances are for testing and hobby projects, not production. A free web service spins down after 15 minutes without inbound traffic and takes about a minute to wake. Each workspace gets 750 free instance hours a month, and free web services are suspended until the next month when they run out. A free service is a single instance with 512 MB of memory and no persistent disk, and rollbacks reach only the two most recent deploys. The filesystem is ephemeral, outbound email ports 25, 465 and 587 are blocked, and free Postgres is 1 GB, limited to one per workspace, has no backups, and expires 30 days after you create it, with 14 days to upgrade before Render deletes it.
 
-## Plans and prices
+## How much does Render cost?
 
-Hobby is $0 a month with 5 GB of bandwidth and 500 build minutes, Pro is $25 a month with 25 GB and 1,000 minutes, and Scale is $499 a month with 1 TB and 5,000 minutes, each plus compute. Compute starts at $7 a month for 512 MB and less than one CPU, and $25 for 1 CPU and 2 GB, billed by the second. Paid Postgres starts at $6 a month.
+Hobby is $0 a month with 5 GB of bandwidth and 500 build minutes, Pro is $25 a month with 25 GB and 1,000 minutes, and Scale is $499 a month with 1 TB and 5,000 minutes, each plus compute. Past the included amounts, bandwidth is $0.15 a GB and build minutes are $5 per 1,000. Hobby includes 2 custom domains, Pro 15 and Scale 25, then $0.25 a domain a month. Hobby has one team seat and 7 days of logs; Pro has unlimited seats and 14 days. Compute starts at $7 a month for 512 MB and less than one CPU, and $25 for 1 CPU and 2 GB, billed by the second. Paid Postgres starts at $6 a month.
 
-You can cap what you spend on build minutes each month. The docs do not describe a cap on the whole bill.
+You can cap what you spend on build minutes each month. The docs do not describe a cap on the whole bill. Since 18 November, each pull request in a stack can get its own preview, and each preview is billed at its compute plan, so automatic previews can raise a bill.
 
 For worked examples of what a small app costs, see [Render pricing in 2027](/guides/render-pricing/).
 
-## Reliability and security
+## Is Render reliable and secure?
 
 Render's status feed, which went back to mid-July when we read it, lists about twenty incidents between July and November 2026. Most were build and deploy problems or regional slowdowns, several caused by GitHub, Google Cloud or AWS. The longest Render explained itself was on 14 October: builds and deploys failed to start in every region for about 2 hours and 20 minutes in total, after a database migration during an upgrade of its job scheduler. Render's postmortem says running services were not affected.
 

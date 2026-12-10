@@ -3,13 +3,13 @@ title: "Better Stack in 2027: uptime, on-call, logs, pricing, limits"
 description: What Better Stack, formerly Better Uptime, does for uptime, on-call, status pages and logs, 2026 changes, a pricing summary, security, and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
-Better Stack, formerly Better Uptime, started as an uptime monitor and is now a full observability platform: uptime and browser checks, on-call scheduling, incident management, status pages, logs, metrics and error tracking. The free plan covers 10 monitors and heartbeats and a status page. Paid uptime is priced per responder, at $29 a month billed yearly, with unlimited phone and SMS alerts.
+Better Stack, formerly Better Uptime, is an uptime, on-call and incident platform for teams that want alerts and escalation as well as monitoring, with logs, metrics and error tracking in the same account. The free plan costs $0 and covers 10 monitors and heartbeats and a status page. Paid uptime is priced per responder, at $29 a month billed yearly or $34 monthly, with unlimited phone and SMS alerts.
 
-This guide covers the uptime and incident side: what Better Stack monitors, what changed in 2026, a summary of its pricing, its security claims and how it compares with a few alternatives. Every fact about Better Stack comes from its own pages (pricing, uptime, docs, changelog, security and status pages), checked on 9 December 2026. Prices for the alternatives come from their own pricing pages.
+This guide covers the uptime and incident side: what Better Stack monitors, what changed in 2026, a summary of its pricing, its security claims and how it compares with a few alternatives. Every fact about Better Stack comes from its own pages (pricing, uptime, docs, changelog, security and status pages), checked on 10 December 2026. Prices for the alternatives come from their own pricing pages.
 
 ## What Better Stack does, and what changed in 2026
 
@@ -30,9 +30,9 @@ The changes in 2026, from its changelog:
 
 Better Stack's own status page lists one false alarm in the period we could read: on 21 October 2026, it sent incorrect downtime notifications for single-region monitors for about 40 minutes.
 
-## Pricing
+## How much does Better Stack cost?
 
-The free plan covers 10 monitors and heartbeats, 1 status page, and Slack and email alerts. A responder license is $29 a month billed yearly, or $34 monthly, with unlimited phone and SMS alerts, 10 monitors and 10 heartbeats included. Extra monitors, heartbeats, status pages and status page features such as white-labelling ($208 a page a month billed yearly) are add-ons. For every plan, add-on and worked example, see [Better Uptime pricing in 2027](/guides/better-stack-uptime-pricing/).
+The uptime free plan costs $0 and covers 10 monitors and heartbeats, 1 status page, and Slack and email alerts. A responder license is $29 a month billed yearly, or $34 monthly, with unlimited phone and SMS alerts, 10 monitors and 10 heartbeats included. Extra monitors, heartbeats, status pages and status page features such as white-labelling ($208 a page a month billed yearly) are add-ons. Playwright browser checks are $1 per 100 minutes, and Better Stack says most products carry a 60-day risk-free guarantee. For every plan, add-on and worked example, see [Better Uptime pricing in 2027](/guides/better-stack-uptime-pricing/).
 
 ## Security
 
@@ -65,6 +65,10 @@ A responder license is $29 a month billed yearly or $34 monthly, with unlimited 
 ### Is Better Stack the same as Better Uptime?
 
 Yes. Better Uptime was renamed Better Stack, and its uptime monitoring is now part of a wider platform with logs, metrics and incident management.
+
+### Is Better Stack secure?
+
+It says it is SOC 2 Type 2 compliant, with EU data centres that are ISO 27001-certified by default, but it is not HIPAA compliant.
 
 ### Does Better Stack have AI features?
 

@@ -3,13 +3,13 @@ title: "Vercel in 2027: what it is, features, pricing and limits"
 description: What Vercel is in 2027, what changed in 2026, the Hobby plan's non-commercial rule and limits, what Pro costs past its usage credit, lock-in and security.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2026-12-10
 author: andrian
 ---
 
-Vercel hosts web apps, especially Next.js, from a Git repository. Every push gets a preview address, and merging to main goes live. The free Hobby plan is only for personal, non-commercial use. Pro is $20 a month for each seat that can deploy.
+Vercel is a hosting platform for web apps, especially Next.js, that deploys from a Git repository. It has a free Hobby plan, but only for personal, non-commercial use. Pro costs $20 a month for each seat that can deploy and includes $20 of usage credit, with usage billed on demand after that. Every push gets a preview address, and merging to main goes live.
 
-This guide covers what Vercel is, what changed in 2026, the Hobby plan and its limits, what Pro costs once you use it, lock-in, security and the main alternatives. Every fact below comes from Vercel's own pages: its pricing page, docs, terms and blog, which we read on 9 December 2026.
+This guide covers what Vercel is, what changed in 2026, the Hobby plan and its limits, what Pro costs once you use it, lock-in, security and the main alternatives. Every fact below comes from Vercel's own pages: its pricing page, docs, terms and blog, which we read on 10 December 2026.
 
 ## What Vercel is, and what changed in 2026
 
@@ -22,19 +22,23 @@ Vercel is a hosting platform for web apps. You connect a repository. Vercel buil
 - **New tools in beta.** Vercel CI (October), Schedules (November) and Security Review (November).
 - **Company.** Vercel bought Better Auth in July and completed ISO/IEC 42001 certification in November.
 
-## The Hobby plan: free, but not for client work
+## Is Vercel free? The Hobby plan, and why it is not for client work
 
-Vercel's terms say you may use Hobby only "for your personal or non-commercial use", and that Vercel may disable a Hobby deployment with or without notice. Hobby includes 100 GB of data transfer, 1 million CDN requests, 1 million function invocations and 4 hours of active CPU a month. You cannot buy more. In most cases, if you go over a limit, you wait 30 days.
+Yes, Vercel has a free Hobby plan, but it is not for commercial use. Vercel's terms say you may use Hobby only "for your personal or non-commercial use", and that Vercel may disable a Hobby deployment with or without notice. Hobby includes 100 GB of data transfer, 1 million CDN requests, 1 million function invocations and 4 hours of active CPU a month. You cannot buy more. In most cases, if you go over a limit, you wait 30 days.
 
-## What Pro costs
+## How much does Vercel Pro cost?
 
-Pro is $20 a month for one seat that can deploy, with $20 of usage credit that expires at the end of the month. Each extra deploying seat is $20 a month, and viewers are free. Past the credit, usage is billed on demand: active CPU from $0.128 an hour, function invocations at $0.60 per million, image transformations from $0.05 per thousand. Password protection is $20 a month per project.
+Pro is $20 a month for one seat that can deploy, with $20 of usage credit that expires at the end of the month, and Vercel notifies you at 75% of it. Each extra deploying seat is $20 a month, and viewers are free. Vercel's docs warn that with Auto Approval on, a commit author to a private repository can be added as a paid Developer seat without a confirmation step, so turn that setting off if you want to approve each seat. A paid Pro team also gets one free first-year domain on 16 eligible endings such as .app, .dev and .site; it renews at the standard rate. Past the credit, usage is billed on demand: active CPU from $0.128 an hour, function invocations at $0.60 per million, image transformations from $0.05 per thousand, and builds from $0.0035 per CPU minute. Password protection is $20 a month per project.
 
-For CDN traffic, Vercel's pricing page lists 10 million requests and 1 TB of transfer a month with Pro, then from $2 per million requests and $0.15 per GB. Its Flat Rate CDN docs list a lower tier included with Pro, 1 million requests and 1 TB, with paid tiers of $20, $100 and $300 a month. The two pages do not say how they fit together, so check the CDN section of your billing page.
+For CDN traffic, the pricing page lists 10 million requests and 1 TB of transfer a month with Pro, then from $2 per million requests and $0.15 per GB. Three docs pages, last updated on 14 and 15 September 2026, say Pro includes the lowest Flat Rate CDN tier: 1 million requests and 1 TB. Their paid tiers are $20 a month for 10 million requests, $100 for 50 million and $300 for 150 million. The pricing page's 10 million matches the size of the $20 tier, but no Vercel page says the two are the same thing, and we could not confirm which one applies to a new Pro team, so check the CDN section of your billing page. Flat Rate CDN is meant for web apps and APIs, not bulk file or media delivery, which Vercel may move to its Flex CDN tier.
 
 New Pro teams start with a $200 a month on-demand budget and alerts. You can lower it, and you can tell Vercel to pause every project when it is reached. The bill stops, but so do your sites.
 
 For every plan detail, see [Vercel pricing in 2027](/guides/vercel-pricing/).
+
+## How do I cancel or downgrade Vercel Pro?
+
+In the dashboard, open Settings, then Billing, then Downgrade Plan. Vercel removes every member except the owner who downgrades, and you must first move any connected stores and domains. An account can have only one Hobby team, so you may have to delete or merge teams.
 
 ## Lock-in
 
@@ -62,15 +66,15 @@ For a longer list, see the [Vercel alternatives](https://bootstrap.build/article
 
 ### Can I use Vercel's free plan for a business site?
 
-No. Vercel's terms limit the Hobby plan to personal or non-commercial use, and Vercel may disable Hobby deployments with or without notice. A client site or a company site needs Pro or another host.
+No, Hobby is limited to personal or non-commercial use. Vercel's terms limit the Hobby plan to personal or non-commercial use, and Vercel may disable Hobby deployments with or without notice. A client site or a company site needs Pro or another host.
 
 ### How much does Vercel Pro cost per month?
 
-$20 a month per seat that can deploy, with $20 of usage credit included. Usage beyond the credit is billed on demand, and new teams start with a $200 on-demand budget they can change.
+$20 a month for the first seat that can deploy, plus $20 for each extra deploying seat, with $20 of usage credit included. Usage beyond the credit is billed on demand, and new teams start with a $200 on-demand budget they can change.
 
 ### What is Vercel's Flat Rate CDN?
 
-A Pro option from September 2026 where you pay for a traffic tier instead of per request and per GB. Paid tiers are $20, $100 and $300 a month. If a month goes over your tier, Vercel moves you up from the next billing cycle.
+A Pro option, announced in September 2026, where you pay for a traffic tier instead of per request and per GB. Paid tiers are $20, $100 and $300 a month. If a month goes over your tier, Vercel moves you up from the next billing cycle.
 
 ### Can a Vercel bill get out of control?
 
