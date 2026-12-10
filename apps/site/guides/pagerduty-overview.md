@@ -85,6 +85,8 @@ PagerDuty had no Trustpilot reviews on 10 December 2026, so these come from publ
 - **Better Stack:** uptime monitoring, on-call and status pages in one account, priced per responder at $29 a month billed yearly, with unlimited phone and SMS alerts. See the [Better Stack overview](/guides/better-stack-overview/).
 - **Opsgenie users:** Atlassian stopped selling Opsgenie on 4 June 2025 and ends support on 5 April 2027, when unmigrated data is deleted. Atlassian's own path is Jira Service Management or Compass, and its migration tool lets you run Opsgenie in parallel for 120 days ([Atlassian](https://www.atlassian.com/software/opsgenie/migration)). If you are moving anyway, PagerDuty, Better Stack and other on-call tools are the alternatives to compare.
 
+For eight alternatives with prices for a 10-person team, see [PagerDuty alternatives in 2027](/guides/pagerduty-alternatives/).
+
 ## Who PagerDuty fits, and who should skip it
 
 - **Fits if** alerts have to reach the right person at 3 a.m. and escalate when they do not answer, across several teams.
