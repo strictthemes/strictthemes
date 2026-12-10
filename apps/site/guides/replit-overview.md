@@ -38,7 +38,7 @@ When the credits run out, you buy a credit pack or pay for the extra at pay-as-y
 
 Pro has larger credit tiers, up to $2,000 a month billed yearly. Prices are before tax. Replit's pricing page says yearly billing is up to 10% off, and also lists Pro tiers of $215, $425, $825 and $2,000 a month without saying how many credits each includes. Core's Free Mode allowance is up to 30 hours of chat and 60 projects.
 
-**Hosting a published app** is billed from the same credits. Static sites are free to host, with data transfer at $0.05 per GB. Autoscale apps pay $0.60 per million compute units and $0.40 per million requests, plus a small monthly base fee: Replit's deployment pricing page lists $2, while its August price-change page lists $1, so check the current figure before you publish. A Reserved VM, always on, starts at $15 a month for a shared 0.5 vCPU with 2 GB, and $35 for a dedicated vCPU with 4 GB; larger dedicated sizes are $50 (2 vCPU, 8 GB) and $130 (4 vCPU, 16 GB).
+**Hosting a published app** is billed from the same credits. Static sites are free to host, with data transfer at $0.05 per GB. Autoscale apps pay $0.60 per million compute units and $0.40 per million requests, and, on Replit's deployment pricing page read on 10 December 2026, no separate base fee: publishing costs come out of your monthly credits first, and usage fees apply once the credits are used up. Older Replit pages listed a base fee of $1 or $2 a month for Autoscale, so check your billing before you publish. A Reserved VM, always on, starts at $15 a month for a shared 0.5 vCPU with 2 GB, and $35 for a dedicated vCPU with 4 GB; larger dedicated sizes are $50 (2 vCPU, 8 GB) and $130 (4 vCPU, 16 GB).
 
 ## Who owns the code
 

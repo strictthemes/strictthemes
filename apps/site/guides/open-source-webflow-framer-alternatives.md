@@ -9,7 +9,7 @@ author: andrian
 
 Webflow and Framer are closed platforms. Your site lives on their servers, in their format, at their price. An open-source builder lets you read the code, run it yourself, and keep your site if the company changes course. The catch is that "open-source Webflow alternative" covers very different things: a finished builder you can use today, a framework you build an editor with, or a code editor for designers.
 
-This guide sorts five real projects by what they are. We read each project's GitHub page and license on 25 November 2026 and re-read them on 10 December 2026. Star counts in the table are from 10 December and licenses are unchanged. Webstudio's pricing page blocked our fetch on 10 December, so its prices are from 25 November. Screenshot captions keep their 25 November date.
+This guide sorts five real projects by what they are. We read each project's GitHub page and license on 25 November 2026 and re-read them on 10 December 2026. Star counts in the table are from 10 December and licenses are unchanged. We read Webstudio's pricing page again in a browser on 10 December: Pro is $15 and Team $35 a month billed yearly, with 100,000 page views on Pro and extra views at $20 per 100,000. Screenshot captions keep their 25 November date.
 
 ![The Webstudio pricing page, with a choice between Cloud, where Webstudio hosts, and Self-host, where you host.](/guides/open-source-webflow-framer-alternatives/webstudio.jpg "Webstudio's pricing page, with cloud and self-host options, 25 November 2026")
 

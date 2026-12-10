@@ -9,7 +9,7 @@ author: andrian
 
 Mailchimp prices its plans by the number of contacts you have. Up to 500 contacts, Essentials is $13 a month, Standard is $20 and Premium is $350. The price climbs with every contact band: at 5,000 contacts, Essentials is $75 and Standard is $100. A free plan covers up to 250 contacts and 500 emails a month.
 
-This guide is for anyone who sends newsletters or marketing email with Mailchimp. We read every number below on Mailchimp's pricing page on 19 November 2026, in US dollars. On 10 December 2026 we re-read the page: the entry prices ($13, $20 and $350 up to 500 contacts), the free plan limits, seats, send multiples and trials were the same, but the page did not show the contact bands in the table below, so those figures are from 19 November. Mailchimp showed us its Spanish page in euros at first, based on where we were, so check the currency and language when you compare.
+This guide is for anyone who sends newsletters or marketing email with Mailchimp. We read every number below on Mailchimp's pricing page on 19 November 2026, in US dollars. On 10 December 2026 we re-read the page in a browser and stepped through every contact band for Standard: all its prices match the table below, and the entry prices ($13, $20 and $350 up to 500 contacts), the free plan limits, seats, send multiples and trials were the same too. The Essentials and Premium bands are from 19 November. Mailchimp showed us its Spanish page in euros at first, based on where we were, so check the currency and language when you compare.
 
 ![Mailchimp's pricing page in US dollars, with Premium at $297.50 a month for 12 months, and Standard and Essentials free for 14 days.](/guides/mailchimp-pricing/mailchimp.jpg "Mailchimp's pricing page, 19 November 2026")
 
@@ -18,7 +18,7 @@ This guide is for anyone who sends newsletters or marketing email with Mailchimp
 - **Free covers 250 contacts and 500 emails a month,** at most 250 a day, with 1 seat and 1 audience. Sending pauses if you go over.
 - **Essentials starts at $13 a month and Standard at $20,** for up to 500 contacts. Both have a 14-day free trial.
 - **The price rises with contacts.** At 5,000 contacts, Essentials is $75 and Standard $100. At 50,000, they are $385 and $450.
-- **Premium starts at $350 a month,** with a first-year offer of $297.50 a month for 12 months, seen on 19 November and not confirmed on 10 December.
+- **Premium starts at $350 a month,** with a first-year offer of $297.50 a month for 12 months, seen on 19 November and again on 10 December.
 - **Each plan's monthly email limit is a multiple of your contacts:** 10 times on Essentials, 12 on Standard, 15 on Premium.
 - **Paid plans bill overages automatically** if you go over your contacts or sends.
 
@@ -121,4 +121,4 @@ Standard and Essentials have a 14-day free trial. Mailchimp says a 1-month Premi
 
 ### Is there a Mailchimp discount?
 
-The pricing page offered 15% off for lists of 10,000 contacts or more for 12 months, and on 19 November also Premium at $297.50 a month for the first 12 months (not confirmed on 10 December). Nonprofits can ask billing for 15% off. Annual plans for large lists are available through sales.
+The pricing page offered 15% off for lists of 10,000 contacts or more for 12 months, and on 19 November also Premium at $297.50 a month for the first 12 months (seen again on 10 December). Nonprofits can ask billing for 15% off. Annual plans for large lists are available through sales.
