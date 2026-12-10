@@ -3,10 +3,12 @@ title: Use a DESIGN.md with Bootstrap
 description: Map the tokens of a DESIGN.md onto Bootstrap 5's Sass variables by hand, see which Bootstrap defaults a strict spec rejects, and get a Bootstrap page to pass Strict Check.
 kind: How to
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
+
+**Quick answer:** `@strictthemes/spec` has no Bootstrap export, so you map a `DESIGN.md` onto Bootstrap 5 by hand: set the Sass variables before the Bootstrap import, write a little plain CSS for what variables cannot reach (dark-mode fills, per-size type styles), then run Strict Check on the built page. In our run on Bootstrap 5.3.9 the stock page scored 64.9%, the variables alone 93%, and the finished stylesheet 100%. Bootstrap 5.3.9 is still the current release on getbootstrap.com as of 10 December 2026.
 
 A coding agent writes Bootstrap fluently and generically. Ask for a pricing page and you get the blue of `btn-primary`, 6px corners and `mb-3` under everything. The page works, and it looks like every other Bootstrap page.
 
@@ -16,9 +18,9 @@ A `DESIGN.md` is one file that lists a project's colors, text sizes, spacing ste
 
 We did it for real: Bootstrap 5.3.9 and Sass 1.108.2 from npm, the [Kiln theme](/themes/kiln/) as the spec, and one page with a navbar, buttons, three cards, badges, a table and a form. Every variable below was found in `node_modules/bootstrap/scss/_variables.scss`.
 
-## 1. Set Bootstrap's variables from the tokens
+## 1. Which Bootstrap variables do I set from the tokens?
 
-Bootstrap's variables are all declared `!default`, so a value you set before the import wins. The file has three parts:
+Bootstrap's variables are all declared `!default`, so a value you set before the import wins (the [Sass customization docs](https://getbootstrap.com/docs/5.3/customize/sass/) describe the same order: overrides go after Bootstrap's functions and before the rest of its imports, which the single `@import` above also satisfies). The file has three parts:
 
 ```scss
 // scss/custom.scss
@@ -33,6 +35,8 @@ $primary: #963614;
 ```bash
 npx sass --load-path=node_modules --quiet-deps --silence-deprecation=import,global-builtin scss/custom.scss dist/app.css
 ```
+
+The `--silence-deprecation` flags hide Dart Sass warnings about `@import` and global functions. Bootstrap's docs say these warnings do not prevent compiling and can be ignored for now, while the project works on a long-term fix.
 
 ### Colors
 
@@ -89,11 +93,11 @@ Components carry their own paddings, in rem: a button is 6px by 12px, a badge is
 
 Corners are four lines: `$border-radius` (4px), `$border-radius-sm` (2px), `$border-radius-lg` (10px), and `$card-border-radius: $border-radius-lg`. `$enable-shadows` and `$enable-gradients` are already `false`, but `.shadow-sm` still casts a shadow. Setting `$box-shadow`, `$box-shadow-sm` and `$box-shadow-lg` to `none` makes those classes do nothing.
 
-Our file sets 131 variables. Changing that many blind is slow, and a theme builder helps here. [bootstrap.build](https://bootstrap.build/) is one: its home page describes a free, open-source tool where you edit Bootstrap's Sass variables in the browser with a live preview, then export Sass or compiled CSS, with no account. Its builder lists the variables in the groups of `_variables.scss`, including the dark mode colors. Any tool of this kind has to do two things: recompile a page of components when a variable changes, and hand back the variables as a file. Running `sass --watch` beside a page of your own does the same.
+Our file sets 131 variables. Changing that many blind is slow, and a theme builder helps here. [bootstrap.build](https://bootstrap.build/) is one: its home page describes a free, open-source tool where you edit a Bootstrap 5 theme in the browser with a live preview, then export Sass or compiled CSS, with no account. Its builder lists the variables in the groups of `_variables.scss`, including the dark mode colors. Any tool of this kind has to do two things: recompile a page of components when a variable changes, and hand back the variables as a file. Running `sass --watch` beside a page of your own does the same.
 
-## 2. Make the dark mode follow the browser
+## 2. How do I make Bootstrap's dark mode follow the browser?
 
-Bootstrap 5.3 switches color modes with `data-bs-theme="dark"` on `<html>`. Strict Check switches them by setting the browser's color scheme and the class `dark`. The two do not meet. Compiled that way, our page got this:
+Bootstrap 5.3 switches color modes with `data-bs-theme="dark"` on `<html>`, as its [color modes documentation](https://getbootstrap.com/docs/5.3/customize/color-modes/) describes. Strict Check switches them by setting the browser's color scheme and the class `dark`. The two do not meet. Compiled that way, our page got this:
 
 ```
 Warnings on the rendered pages (1)
@@ -101,7 +105,7 @@ Warnings on the rendered pages (1)
     The page looks the same in dark mode: its background is still #F4ECE1. The check sets a `dark` class on <html> and the browser's color scheme. If the page has no dark mode, pass --mode light.
 ```
 
-One variable fixes it. `$color-mode-type: media-query` compiles the dark rules into `@media (prefers-color-scheme: dark)`, and the check then measured both modes. If your site needs the attribute for a toggle, keep it and set it from the browser's scheme with a script in the `<head>`. We tested that as well, and both modes were measured:
+One variable fixes it. `$color-mode-type: media-query` (documented in the same page, which warns that it removes per-component theming) compiles the dark rules into `@media (prefers-color-scheme: dark)`, and the check then measured both modes. If your site needs the attribute for a toggle, keep it and set it from the browser's scheme with a script in the `<head>`. We tried that as well, and both modes were measured:
 
 ```html
 <script>
@@ -118,7 +122,7 @@ That covers the page, its text and its borders. It does not cover the fills. Boo
 
 Set a component color to one of Bootstrap's CSS variables, not to a hex value. Our first try had `$card-bg: #FBF6EE`, and the cards stayed pale on the dark page, with text at 1.14:1. `$card-bg: var(--bs-tertiary-bg)` follows the mode.
 
-## 3. Run Strict Check
+## 3. How do I run Strict Check on a Bootstrap page?
 
 First the stock page, against the spec:
 
@@ -226,7 +230,7 @@ Failed: 39.3% of 66 measured values follow the theme. 3 errors, 21 warnings.
 
 In this project `mb-3` is 16px and `pb-5` is 40px. The 21 warnings are the token values in `custom.scss`, reported as colors written by hand. In a test file with planted mistakes it did report a font named in a `style` attribute and a gradient. It did not report `bg-info`, `btn-warning`, `fs-3`, or a hex color and a 13px padding in a `style` attribute. For a Bootstrap project the rendered check is the one to trust.
 
-## 4. Tell the agent
+## 4. What do I tell the coding agent?
 
 Variables remove most wrong values. They do not remove classes that are right in Bootstrap and wrong for the spec. Put the rest in your agent's instruction file (such as `AGENTS.md`):
 
@@ -245,7 +249,7 @@ Variables remove most wrong values. They do not remove classes that are right in
 - After a change: build, then run `npx @strictthemes/check --dist dist --no-source` and fix what it reports.
 ```
 
-## What does not map
+## What does not map from a DESIGN.md to Bootstrap?
 
 - **One `on-` color for each fill.** Bootstrap picks text from two colors by contrast. Exact pairs need the mixin above.
 - **Fills in dark mode.** There are dark variables for the page, text, borders and links, and none for `$primary` and the other theme colors.
@@ -256,8 +260,32 @@ Variables remove most wrong values. They do not remove classes that are right in
 - **States a script opens.** The open navbar menu on a phone, a checked checkbox and a pressed button were not measured. The check forces hover and focus only.
 - **Prose rules.** Kiln's notes ask for a terracotta fill once per screen. Our page has three terracotta buttons and passes: only the `strict` block is checked.
 
+## FAQ
+
+### Does Bootstrap work with a DESIGN.md?
+
+Yes, by hand. `@strictthemes/spec` exports `tailwind`, `shadcn`, `shadcn-css`, `nuxt-ui` and `dtcg`, not Bootstrap, so the tokens are mapped onto Sass variables as in step 1.
+
+### Which Bootstrap version does this guide use?
+
+Bootstrap 5.3.9 with Sass 1.108.2. Bootstrap 5.3.9 is the version the Bootstrap site's download page shows as current.
+
+### Why does Strict Check fail a stock Bootstrap page?
+
+Bootstrap's defaults are off a strict spec: 14, 15, 20, 28 and 32px text, 6px corners, a system font, a bright blue primary. The table in step 3 lists what was measured.
+
+### How do I make Bootstrap dark mode work with Strict Check?
+
+Set `$color-mode-type: media-query`, or set `data-bs-theme` from the browser's scheme with a script in the `<head>`. Then give the fills their dark values in CSS, since Bootstrap has no `$primary-dark`.
+
+### Should I run the source check on a Bootstrap project?
+
+No, keep `--no-source`. The source check knows Tailwind's class names, not Bootstrap's.
+
 ## Next
 
 - [What is a DESIGN.md, and what goes in one](/guides/what-is-design-md/): the file this guide maps from.
 - [Keep an agent on your design: Strict Check in CI](/guides/strict-check-in-ci/): run the same command on every pull request.
+- [Dark mode with tokens in Tailwind 4](/guides/dark-mode-with-tokens-tailwind-4/): the same two-mode idea in Tailwind.
+- [Give your coding agent a design skill](/guides/design-skill-for-your-agent/): the procedure that goes with the spec.
 - [The themes](/themes/): 23 specs to map the same way.

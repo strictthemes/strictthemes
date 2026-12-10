@@ -3,19 +3,28 @@ title: "How to leave Framer: export options compared"
 description: What Framer lets you take with you, the plugins that copy a published site, and how to move pages, CMS content, redirects and your domain without losing search traffic.
 kind: How to
 date: 2026-11-25
-checked: 2026-11-25
+checked: 2026-12-10
 author: andrian
 ---
 
-Framer is a hosted builder. It designs, hosts and serves your site in one place. Leaving it is possible, but there is no single "export" button that hands you a finished site. This guide sets out what Framer officially lets you take, what the export plugins do, and the steps to move without breaking links or losing search traffic.
+You cannot export a finished site from Framer with a built-in button. Framer's help center says it "does not offer HTML export for self-hosting." What you can take officially is your CMS content (CSV, through a plugin) and your redirects. To get the pages, you use a third-party plugin such as Framer to Code, or you rebuild. This guide sets out what Framer lets you take, what the export plugins do, and the steps to move without breaking links or losing search traffic.
 
-We read Framer's help center, its pricing page, the plugin listings and each host's own pages on 25 November 2026.
+We read Framer's help center, its pricing page, the plugin listings and each host's own pages on 25 November 2026, and re-read them on 10 December 2026. Changed since then: the Full Site Export listing now says the plugin is unavailable, and Netlify's limits for Drop are added below. Framer's plan prices are unchanged.
+
+## Quick answer: the steps to leave Framer
+
+1. Save your URL list from `/sitemap.xml`.
+2. Export each CMS collection to CSV with the CMS Export plugin.
+3. Export redirects with Redirect Sync, and copy page titles and descriptions by hand.
+4. Make the new site: a plugin copy (Framer to Code), or a rebuild.
+5. Add a 301 redirect for every URL that changes.
+6. Point your domain's DNS at the new host, check every URL, then cancel the Framer plan.
 
 ## TL;DR
 
 - **Framer has no built-in HTML export.** Its help article "Can I export my website to HTML and self-host it?" says no. A second help article, "Porting your data from Framer", says you can download your published files. The two disagree, so don't plan on an official export.
 - **CMS content and redirects do come out officially,** as CSV files through plugins: CMS Export for collections and Redirect Sync for redirects.
-- **A full static copy needs a third-party plugin,** such as Full Site Export ($10 a month or $99 a year after 3 free exports). The copy can include Framer's own scripts, and forms need a new backend.
+- **A full static copy needs a third-party plugin,** such as Framer to Code (no price listed) or Full Site Export ($10 a month or $99 a year after 3 free exports, but its Marketplace page showed "unavailable" on 10 December 2026). The copy can include Framer's own scripts, and forms need a new backend.
 - **The cleanest route is often a rebuild,** in another builder or as plain HTML, using your exported content.
 - **To host static files,** Static.app is $60 a year for 2 sites. Cloudflare Pages and Netlify have free plans.
 - **Keep every URL, or redirect it with a 301,** before you point your domain away from Framer.
@@ -46,7 +55,7 @@ Your rights matter too. Framer's terms say the customer "retains ownership of th
 
 | Route | Cost | What survives | Effort | Main risk |
 | --- | --- | --- | --- | --- |
-| Static copy with Full Site Export | 3 free exports of 3 pages, then $10 a month for 50 pages a month, or $99 a year | Pages, assets, CMS data the site loads, animations, as static files or a Next.js project | Low | Forms need a new backend. The copy can carry Framer's own scripts |
+| Static copy with Full Site Export | 3 free exports of 3 pages, then $10 a month for 50 pages a month, or $99 a year (listing as read on 25 November) | Pages, assets, CMS data the site loads, animations, as static files or a Next.js project | Low | Marketplace page showed "unavailable" on 10 December. Forms need a new backend. The copy can carry Framer's own scripts |
 | Static copy with Framer to Code | Price not listed on its Marketplace page | Pages, assets, CSS, JavaScript, fonts, in a ZIP | Low | Same as above |
 | Rebuild in another builder | The new builder's plan | Content, from your CSV exports and pages | Medium | Design changes, and you rebuild every page by hand |
 | Rebuild as a hand-coded or generated static site | A static host, from free | Content you move yourself | High | The most work, but nothing ties you to a platform |
@@ -105,6 +114,8 @@ Plugins in the Framer Marketplace read your published site, the way a visitor's 
 
 ### Full Site Export
 
+On 10 December 2026 the plugin's Marketplace page said "This plugin isn't available on Framer Marketplace right now." Check the page before you plan around it. What follows is the listing as we read it on 25 November.
+
 [Full Site Export](https://www.framer.com/marketplace/plugins/full-site-export/) offers three outputs: a static copy of every page and asset, the same copy inside a Next.js project, and a "Readable" rebuild as React components with their own stylesheet.
 
 ![The Full Site Export plugin page in the Framer Marketplace, titled Take your Framer site with you.](/guides/leave-framer/full-site-export.jpg "Full Site Export in the Framer Marketplace, 25 November 2026")
@@ -143,13 +154,13 @@ The most work, and the most freedom. Rebuild the pages as plain HTML and CSS, wi
 
 ![Static.app's pricing page with yearly billing, showing a 7-day free trial and the Starter plan at $5 a month, $60 billed annually.](/guides/leave-framer/static-app.jpg "Static.app's pricing page, billed yearly, 25 November 2026")
 
-**Pricing:** Starter is $60 a year for 2 sites and 500 MB, with unlimited traffic, custom domains, forms and analytics. Medium is $120 a year for 7 sites. There is a 7-day free trial with no card.
+**Pricing:** Starter is $60 a year for 2 sites and 500 MB, with unlimited traffic, custom domains, forms and analytics. Medium is $120 a year for 7 sites and 3 GB. Large is $180 a year for 30 sites and 10 GB. There is a 7-day free trial with no card, 1 site and 50 MB.
 
 **Good for:** a static copy from a plugin, uploaded as it is, with forms handled by the host.
 
 ### 2. Cloudflare Pages
 
-Free for most small sites, and it reads a `_redirects` file. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) has the limits.
+Free for most small sites, and it reads a `_redirects` file. Drag and drop takes up to 1,000 files of 25 MiB each, and a project made that way can't switch to Git later. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) has the limits.
 
 ### 3. Netlify
 
@@ -161,7 +172,7 @@ Framer's pricing page lists Basic at $10 a month per site billed yearly, or $15 
 
 ## Which route should you choose?
 
-- **You want out quickly and the site rarely changes:** a static copy with Full Site Export, hosted on Static.app or Cloudflare Pages. Replace the forms first.
+- **You want out quickly and the site rarely changes:** a static copy with Framer to Code (or Full Site Export, if it is listed again), hosted on Static.app or Cloudflare Pages. Replace the forms first.
 - **Non-developers will keep editing the site:** rebuild in another visual builder, using your CMS export.
 - **You want to own every line and never migrate again:** rebuild as a static site.
 - **Your site leans on Framer's CMS:** export each collection to CSV first, whatever route you take.

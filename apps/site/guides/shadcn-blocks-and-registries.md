@@ -3,16 +3,18 @@ title: shadcn blocks and registries explained
 description: A registry is JSON files that the shadcn command turns into files in your project. What themes, blocks, components and fonts are, counted and installed from a live registry.
 kind: Explained
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
 
+A shadcn registry is a set of JSON files, each describing one item such as a theme, a font, a block or a component. `npx shadcn@latest add <address>` fetches an item and writes its files into your project. Nothing is installed as a package for the item itself, and nothing updates it later: the code is copied, and then it is yours.
+
 `npx shadcn@latest add` followed by a web address is now a common way to hand someone a button, a whole page or a color theme. It looks like installing a package. It is not: nothing is added to `node_modules` for the component itself, and there is no version to update later. The command copies source code into your project and leaves.
 
-Knowing what it copies, and from where, tells you what to expect from any "shadcn block" you find, and what a coding agent can do with one. This guide takes one live registry apart: the one on this site, read on 13 November 2026 with shadcn 4.23.0.
+Knowing what it copies, and from where, tells you what to expect from any "shadcn block" you find, and what a coding agent can do with one. This guide takes one live registry apart: the one on this site, read on 13 November 2026 with shadcn 4.23.0. On 10 December 2026 the latest release on npm was 4.24.1; the runs below were not repeated, and the format facts were re-read against the [shadcn registry documentation](https://ui.shadcn.com/docs/registry/registry-item-json) that day.
 
-## What a registry is
+## What is a shadcn registry?
 
 A registry is a set of JSON files served over HTTP. Each file is one item: a name, a type, and what to put into a project. The shadcn command line tool (the CLI) fetches an item, fetches whatever it depends on, and writes the result into your files.
 
@@ -20,9 +22,9 @@ A registry is a set of JSON files served over HTTP. Each file is one item: a nam
 
 There is no server logic behind it. This site's registry is static files: `https://strictthemes.com/r/registry.json` is the index, and `https://strictthemes.com/r/<name>.json` is one item. You can open either in a browser.
 
-## The kinds of item
+## What kinds of item can a registry hold?
 
-Every item has a `type`. The schema that ships inside the `shadcn` package (`node_modules/shadcn/dist/schema`) allows fourteen: `registry:lib`, `block`, `component`, `ui`, `hook`, `page`, `file`, `theme`, `style`, `item`, `base`, `font`, `example` and `internal`. A registry uses the few it needs. This one uses four at the top level:
+Every item has a `type`. The [published schema](https://ui.shadcn.com/schema/registry-item.json) lists twelve: `registry:lib`, `block`, `component`, `ui`, `hook`, `page`, `file`, `theme`, `style`, `item`, `base` and `font`. The copy inside the 4.23.0 package (`node_modules/shadcn/dist/schema`) also allowed `registry:example` and `registry:internal`, fourteen in all. A registry uses the few it needs. This one uses four at the top level:
 
 | Type | Items here | What one is | What installing it changes |
 |---|---|---|---|
@@ -35,7 +37,7 @@ That is 322 items. We counted them with a short script that reads `registry.json
 
 Three more types appear one level down, on the files inside items: `registry:ui` (330 files), `registry:component` (303) and `registry:lib` (114). A file's type tells the CLI which of your folders it belongs in.
 
-### Component, block, theme
+### What is the difference between a component, a block and a theme?
 
 The three words get mixed up, so here is the difference in what you receive:
 
@@ -43,7 +45,7 @@ The three words get mixed up, so here is the difference in what you receive:
 - A **block** is a composition that already made the layout decisions: a pricing page, a shop home. It comes with the stock components it uses, sometimes adjusted. You render it and replace its sample content.
 - A **theme** has no components at all. It is values: what `primary` is, how big `text-h1` is. Components and blocks ask for those values by name, which is why one block can look right in one theme and wrong in another.
 
-## Anatomy of one block
+## What is inside a registry block?
 
 `https://strictthemes.com/r/kiln-shop.json` is the storefront page of the Kiln theme. Its fields:
 
@@ -58,7 +60,7 @@ The three words get mixed up, so here is the difference in what you receive:
 }
 ```
 
-`dependencies` are npm packages. The CLI installs them. `docs` is plain text that the CLI prints after the install: read it, because it is the only place an author can tell you what to do next.
+`dependencies` are npm packages. The CLI installs them. (The [item reference](https://ui.shadcn.com/docs/registry/registry-item-json) also documents `devDependencies`, `cssVars`, `css`, `envVars` and `categories`.) `docs` is plain text that the CLI prints after the install: read it, because it is the only place an author can tell you what to do next.
 
 `files` is the code itself. Each entry has a `path`, a `type`, a `target` and the whole file as a string in `content`. This block has five:
 
@@ -72,7 +74,7 @@ The three words get mixed up, so here is the difference in what you receive:
 
 The right-hand column is what happened in a new Vite project, where `components.json` maps `@/components` to `src/components`. That file is how the CLI knows your folders: it holds the aliases, the path of your global CSS and the style of stock component you chose.
 
-Across the 115 page blocks in this registry, the number of files runs from 1 to 10, with a median of 5. `button.tsx` comes with 109 of them, `badge.tsx` with 59, `input.tsx` with 39 and `select.tsx` with 26. So expect a block to replace stock components you already have. The CLI asks first ("The file button.tsx already exists. Would you like to overwrite?"), and `--overwrite` says yes in advance. Pass it when an agent runs the command: with nobody to answer, our run stopped at that question after writing two of the five files.
+Across the 115 page blocks in this registry, the number of files runs from 1 to 10, with a median of 5. `button.tsx` comes with 109 of them, `badge.tsx` with 59, `input.tsx` with 39 and `select.tsx` with 26. So expect a block to replace stock components you already have. The CLI asks first ("The file button.tsx already exists. Would you like to overwrite?"), and `--overwrite` says yes in advance. Pass it when an agent runs the command: with nobody to answer, our run stopped at that question after writing two of the five files. The [CLI documentation](https://ui.shadcn.com/docs/cli) lists `-y` (`--yes`) to skip the confirmation, `-o` (`--overwrite`) to overwrite files, and `--dry-run` and `--diff` to preview an install before it writes anything.
 
 ### registryDependencies
 
@@ -90,7 +92,7 @@ Each is a small `registry:font` item: the font family, the npm package that carr
 
 That last fact is deliberate, and it is the main thing to know before installing a block from here. We made a local test item that lists `kiln.json` as a registry dependency and installed it. The CLI added the theme's fonts, type scale and new variables to `src/index.css`, 54 lines in, none out, and left every existing color as it was. `--primary` was still the stock black. A theme that arrives as a dependency fills gaps and overwrites nothing; a theme you name in the command replaces the colors. So the command names both.
 
-## A real install
+## What does installing a block change in my project?
 
 In a new shadcn project:
 
@@ -161,7 +163,7 @@ Passed: 100% of 4432 measured values follow the theme. 0 errors, 0 warnings.
 
 That is the block untouched, with its made-up sample content. It says nothing about the page after you put your own content in: run it again then.
 
-## Reading a registry without the CLI
+## How can an AI coding agent read a registry?
 
 A coding agent does not need the CLI to find out what exists. Three read-only routes, from lightest to fullest:
 
@@ -192,7 +194,7 @@ All four only read. To connect a client that takes an address:
 
 The registry index is useful to an agent too. `registry.json` lists every item with its file paths and `docs` but without the code, so it can pick an item first and fetch only that one.
 
-## Making an item of your own
+## How do I make my own registry item?
 
 An item can live in a local file. This one is valid against the package's schema, and `npx shadcn@latest add ./registry/price-tag.json` created `src/components/price-tag.tsx` from it:
 
@@ -214,14 +216,36 @@ An item can live in a local file. This one is valid against the package's schema
 }
 ```
 
-The `content` above is shortened; in the real file it is the whole component as one string. Put the file on any static host and the same command works with its address.
+The `content` above is shortened; in the real file it is the whole component as one string. Put the file on any static host and the same command works with its address. For a whole registry, the documentation describes a `registry.json` index and a `shadcn build` command that writes the static item files to `public/r` by default. A registry can also be given a short name in the `registries` field of `components.json`, after which `npx shadcn@latest add @acme/button` resolves through a URL template such as `https://acme.com/r/{name}.json`.
 
-## What a registry does not do
+## What does a shadcn registry not do?
 
 - **No updates.** The code is yours after the command. If the registry improves a block, nothing tells you, and running `add` again overwrites your edits.
 - **No isolation.** A block that brings `button.tsx` changes every button in your project. Look at `git diff` before you commit.
 - **No guarantee of fit.** A block is written for one set of tokens. In a project with other colors or another type scale it renders, but wrong.
 - **Trust is on you.** An item is code from a web address, plus npm packages to install. Read `files` and `dependencies` of anything from a registry you do not know.
+
+## FAQ
+
+### What is a shadcn block?
+
+A block is a composition that has already made the layout decisions, such as a pricing page or a shop home, shipped with the stock components it uses. It is one of the item types a registry can hold. You install it with the same `add` command and replace its sample content.
+
+### Is shadcn an npm package I install?
+
+Not for the components. You run the CLI, and it copies source files into your project and installs only the npm packages an item lists under `dependencies`. After that the files are yours, with no version to update.
+
+### How do I install a shadcn block from a URL?
+
+Run `npx shadcn@latest add` followed by the item's JSON address, and add `--overwrite` if an agent runs it, since the block may replace stock components such as `button.tsx`. If the block needs a theme, name the theme first in the same command.
+
+### Does a shadcn registry item update automatically?
+
+No. If the registry improves a block, nothing tells you, and running `add` again overwrites your edits. Check `git diff` before you commit.
+
+### Can I host my own shadcn registry?
+
+Yes. A registry is static JSON files on any host, with an index at `/r/registry.json` and one file per item. The documentation describes `shadcn build` for generating them.
 
 ## Next
 

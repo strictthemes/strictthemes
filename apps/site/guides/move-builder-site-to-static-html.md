@@ -1,19 +1,30 @@
 ---
-title: Move a Wix, Squarespace or Webflow site to static HTML and keep it on brand
+title: Move a Wix, Squarespace or Webflow site to static HTML
 description: Copy a builder site with the Static.app Chrome Extension, turn its look into a DESIGN.md, edit it with a coding agent that sticks to your colors and type, and publish it on a static host.
 kind: How to
 date: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-10
 author: andrian
 ---
 
-A site built in Wix, Squarespace or Webflow often stops changing after launch, but the monthly bill doesn't. You can move it to plain HTML, CSS and images and host those files for much less. The catch comes later: when you edit the copy, you have no builder to keep new pages on brand.
+To move a Wix, Squarespace or Webflow site to static HTML, open the live site in Chrome, run the free Static.app Chrome Extension on **All pages** (default limit 100 pages), and download the ZIP. Host the files on any static host. Stores, bookings, member areas and form handling stay behind and need replacements.
+
+A site built in a builder often stops changing after launch, but the monthly bill doesn't. Plain HTML, CSS and images cost much less to host. The catch comes later: when you edit the copy, you have no builder to keep new pages on brand.
 
 This guide does both parts. It copies the site with a free Chrome extension. Then it measures the copy into a `DESIGN.md`, so a coding agent can change pages without drifting from your colors, type and spacing. Last, it publishes the result.
 
 ![A diagram in four steps. Copy: your builder site, copied as HTML, CSS, images and fonts. Measure: a DESIGN.md with colors, type and spacing as rules. Edit: a coding agent changes pages, then runs the check. Publish: a static host on your domain, with forms reconnected.](/guides/move-builder-site-to-static-html/flow.svg "What this guide sets up")
 
-We read the extension's Chrome Web Store listing, Static.app's extension and pricing pages, and each builder's own help or pricing page on 3 December 2026.
+We read the extension's Chrome Web Store listing, Static.app's extension and pricing pages, and each builder's own help or pricing page on 3 December 2026. We re-read Static.app's extension and pricing pages on 10 December 2026: the page limit, steps and plan prices are unchanged. We could not re-open the Chrome Web Store listing then, so the version and user count come from 3 December.
+
+## Quick answer: the steps
+
+1. Install the extension, open your live site and choose **All pages**, then **Copy**.
+2. Download the ZIP (no account needed).
+3. Serve the folder locally and click through it.
+4. Measure it into a `DESIGN.md` and edit with a coding agent.
+5. Replace forms, stores and bookings.
+6. Publish, redirect changed URLs, then move the domain and cancel the builder plan.
 
 ## TL;DR
 
@@ -179,7 +190,7 @@ You can publish from the extension: pick a new site or an existing one, and clic
 **Pricing:**
 - The free trial lasts 7 days, needs no card, and covers 1 site and 50 MB.
 - Starter is $60 a year for 2 sites and 500 MB, with custom domains, forms, analytics and unlimited traffic.
-- Medium is $120 a year for 7 sites and 3 GB.
+- Medium is $120 a year for 7 sites and 3 GB. Large is $180 a year for 30 sites and 10 GB.
 - Monthly billing starts at $6 a month, according to the extension page.
 
 **Limits:** paid plans cap the number of sites and the storage. The extension is new.

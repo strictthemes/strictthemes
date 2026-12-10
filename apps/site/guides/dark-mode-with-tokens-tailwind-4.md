@@ -3,10 +3,12 @@ title: Dark mode with tokens in Tailwind 4
 description: Components name roles, the roles change under one class, and nothing says dark. How to set it up in Tailwind 4, what really changes between modes in 23 themes, and how to catch the usual mistakes.
 kind: How to
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
+
+**Quick answer:** In Tailwind 4, write each color role once under `:root` and again under `.dark`, map the roles with `@theme inline`, and add one `@custom-variant dark` line so `dark:` follows the class. Components then use role names such as `text-ink` and never need a second class. Put a short script in the `<head>` to set the class from the visitor's choice or system setting, then check both modes. The steps are below. Figures from the Tailwind documentation were re-read on 10 December 2026 (it shows v4.3); nothing in this guide changed.
 
 The slow way to build dark mode is to visit every element and add a second class: `text-gray-600 dark:text-gray-300`, a few hundred times. A coding agent does this readily, and misses some. The ones it misses are invisible until someone opens the page at night.
 
@@ -14,7 +16,7 @@ The other way has no second class. A component says what role a color plays, suc
 
 This guide sets that up in Tailwind 4 and checks it. Every snippet was compiled with Tailwind 4.3.5 in a new Vite project, and the results were read back from the browser.
 
-## 1. Define the tokens as CSS variables
+## 1. How do I define the tokens as CSS variables?
 
 Write each role once under `:root` for light, and again under `.dark`:
 
@@ -36,7 +38,7 @@ This is plain CSS and needs no framework. Any element inside something with the 
 
 Name tokens for what they do, not for how they look. `--ink` can be dark brown in one mode and cream in the other. `--dark-brown` cannot.
 
-## 2. Map them into Tailwind with `@theme inline`
+## 2. How do I map them into Tailwind with `@theme inline`?
 
 Tailwind 4 has no JavaScript config for colors. A variable named `--color-<name>` inside an `@theme` block creates the classes `bg-<name>`, `text-<name>`, `border-<name>` and the rest:
 
@@ -50,7 +52,7 @@ Tailwind 4 has no JavaScript config for colors. A variable named `--color-<name>
 }
 ```
 
-The word `inline` matters. We compiled both forms and read the output:
+The word `inline` matters, and the Tailwind documentation says the same: when theme variables reference other variables, use [the `inline` option](https://tailwindcss.com/docs/theme), otherwise utilities can resolve to unexpected values. We compiled both forms and read the output:
 
 | | Compiled `bg-page` | A `.dark` wrapper around part of the page |
 |---|---|---|
@@ -59,7 +61,7 @@ The word `inline` matters. We compiled both forms and read the output:
 
 Without `inline`, Tailwind writes `--color-page: var(--page)` once on `:root`, where `--page` is the light value, and everything below inherits that result. With the class on `<html>` both forms work. With it on a preview pane, a card or one section, only `inline` does.
 
-## 3. Add the `dark` variant
+## 3. How do I make the `dark` variant follow a class?
 
 You still need `dark:` now and then, for something that is not a color swap: a different image, a shadow that should go away. Out of the box, Tailwind 4 compiles `dark:underline` inside `@media (prefers-color-scheme: dark)`, so it follows the system setting and ignores your class. One line ties it to the class instead:
 
@@ -67,11 +69,17 @@ You still need `dark:` now and then, for something that is not a color swap: a d
 @custom-variant dark (&:is(.dark *));
 ```
 
-This is the line a new shadcn project has in `src/index.css`. With it, the compiled selector is `.dark\:underline:is(.dark *)`.
+This is the line a new shadcn project has in `src/index.css`. With it, the compiled selector is `.dark\:underline:is(.dark *)`. The [Tailwind dark mode documentation](https://tailwindcss.com/docs/dark-mode) gives a slightly different line for the same job, which also matches the element that carries the class:
+
+```css
+@custom-variant dark (&:where(.dark, .dark *));
+```
+
+Either works for a class on `<html>` or on a wrapper. The documentation shows the same pattern for a data attribute, `@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));`, if you prefer `data-theme="dark"` to a class.
 
 Keep `dark:` rare. The stock shadcn button has nine `dark:` classes for small adjustments, such as `dark:bg-input/30`. The 572-line shop page in this site's registry has none. A page that needs many is a sign that a token is missing.
 
-## 4. Switch the class, and honor the system setting
+## 4. How do I switch the class and honor the system setting?
 
 Tokens under `.dark` follow the class, not the system. We set the browser to prefer dark and loaded the page from step 2: it stayed light. Something has to put the class there. A script in the `<head>`, before the page paints, does it:
 
@@ -87,11 +95,11 @@ With this, a browser set to dark got `class="dark"` on `<html>` and the dark col
 
 A new shadcn project on Vite ships a `ThemeProvider` component that does the same from React: it defaults to the system setting, listens for changes to it, and remembers a choice.
 
-## 5. Check both modes
+## 5. How do I check both modes?
 
 A dark mode is half of your site, and it is the half nobody looks at during the day. The rest of this guide is about checking it: first what to expect, then three mistakes and a command that finds them.
 
-## What actually changes between modes
+## What actually changes between light and dark mode?
 
 It is tempting to think dark mode swaps the page and the text and leaves the rest. We counted, across the 23 themes in this project. Each theme's `DESIGN.md` lists its light colors and then the ones that differ in dark. A script read all of them with `lintSpec` from `@strictthemes/spec` and compared the two modes:
 
@@ -120,7 +128,7 @@ Two things stand out.
 
 So the rule of thumb: a color that touches the page must change with the page. A color that only touches its own partner may stay.
 
-## Why dark needs its own colors
+## Why does dark mode need its own colors?
 
 Contrast is how far apart two colors are in brightness, as a ratio from 1:1 to 21:1. WCAG, the accessibility standard, asks for 4.5:1 for normal text at level AA and 3:1 for large text. Here is Kiln, computed with the `contrastRatio` function from the spec package:
 
@@ -269,8 +277,32 @@ The first shape puts real values in `@theme` and overrides them under `.dark`, s
 - **A flash of the wrong mode.** We did not measure whether a page shows light for a moment before the class is set. That risk is why the script in step 4 sits in the `<head>`, ahead of the content.
 - **Two modes means two checks, always.** Any screenshot, review or test that covers one mode covers half the site.
 
+## FAQ
+
+### How do I set up dark mode in Tailwind CSS 4?
+
+Define your color roles as CSS variables under `:root` and `.dark`, map them with `@theme inline`, and add `@custom-variant dark` so `dark:` follows the `dark` class. Steps 1 to 4 show each piece with compiled output.
+
+### What does `@theme inline` do in Tailwind 4?
+
+It makes a utility such as `bg-page` compile to `var(--page)` instead of `var(--color-page)`. Without it, the value is fixed where the theme variable is declared, so a `.dark` wrapper around part of the page stays light. See the table in step 2.
+
+### Does Tailwind 4 dark mode follow the system setting by default?
+
+Yes. Out of the box the `dark` variant uses the `prefers-color-scheme` media feature, as the Tailwind documentation states. A class-based switch needs the `@custom-variant` line from step 3.
+
+### Do I still need `dark:` classes with design tokens?
+
+Rarely. Colors that touch the page change through the tokens. Keep `dark:` for things that are not a color swap, such as a different image or a shadow.
+
+### Why does my dark mode pass in light but fail in dark?
+
+A hard-coded value such as `text-gray-600` has one color in both modes. In the report above, every contrast error was marked `[dark]` alone. See "Three mistakes" above.
+
 ## Next
 
+- [What is a DESIGN.md](/guides/what-is-design-md/): the file whose light and dark colors are exported above.
+- [Strict Check in CI](/guides/strict-check-in-ci/): run the two-mode check on every pull request.
 - [Contrast for non-designers](/guides/contrast-for-non-designers/): what 4.5:1 means and how to read the numbers above.
 - [Design tokens for coding agents](/guides/design-tokens-for-coding-agents/): why role names beat palette names when an agent writes the code.
 - [Install a shadcn theme](/guides/install-a-shadcn-theme/): the `:root` and `.dark` blocks arriving in a real project, as a diff.

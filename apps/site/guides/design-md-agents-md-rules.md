@@ -3,40 +3,42 @@ title: "DESIGN.md, AGENTS.md and Cursor rules: what goes where"
 description: Four kinds of instruction file for coding agents, when each is read, how long each should be, and where design rules belong. With real files for one project.
 kind: Explained
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
+
+Put the design in `DESIGN.md`, point to it in one or two lines of `AGENTS.md`, keep procedures in a skill, and use a path-scoped editor rule only as a short reminder. `DESIGN.md` is the one of the four that a program can check; the others are requests the agent may or may not follow.
 
 A project that is built with a coding agent collects instruction files. There is one the agent always reads, a folder of editor rules, a folder of skills, and now a `DESIGN.md`. They overlap, so design rules get pasted wherever the developer happened to be: eight hex values in the instruction file, a spacing scale in an editor rule, a paragraph about buttons in a skill.
 
 Three copies of a color list means three chances for one to be out of date, and no way to tell which is right. This guide sorts the files by one question: when is each one read, and by what.
 
-## Four kinds of file
+## What are the four kinds of instruction file for coding agents?
 
-**An instruction file the agent always loads.** `AGENTS.md` is the common name: plain Markdown in the repository's root, with no required fields. Its own site describes it as "a README for agents" and lists Codex, Cursor and GitHub Copilot's coding agent among the tools that read it. Where a project has several, in subfolders, the one nearest the file being edited takes precedence. Some tools read a file with a name of their own in place of it. It is the same kind of file: your agent's instruction file (such as `AGENTS.md`).
+**An instruction file the agent always loads.** [`AGENTS.md`](https://agents.md/) is the common name: plain Markdown in the repository's root, with no required fields. Its own site describes it as "a README for agents" and lists Codex, Cursor and GitHub Copilot's coding agent among the tools that read it. Where a project has several, in subfolders, the one nearest the file being edited takes precedence, and an explicit instruction in the chat overrides every file. Some tools read a file with a name of their own in place of it. It is the same kind of file: your agent's instruction file (such as `AGENTS.md`).
 
-**Editor rules scoped by path.** Cursor keeps project rules in `.cursor/rules`, as `.mdc` files. Each has front matter with three fields, `description`, `globs` and `alwaysApply`, which decide when it applies: in every session, when the agent judges the description relevant, when a file matching the pattern is in play, or only when you mention the rule by name. Cursor's documentation says an applied rule is put at the start of the model's context. A plain `.md` file in that folder is ignored.
+**Editor rules scoped by path.** Cursor keeps project rules in `.cursor/rules`, as `.mdc` files. (Cursor's [rules documentation](https://docs.grok.com/build/agents-window/rules) is now served from docs.grok.com, since Cursor became Grok Build on 30 November 2026.) Each has front matter with three fields, `description`, `globs` and `alwaysApply`, which decide when it applies: in every session, when the agent judges the description relevant, when a file matching the pattern is in play, or only when you mention the rule by name. Cursor's documentation says an applied rule is put at the start of the model's context. A plain `.md` file in that folder is ignored.
 
-**Skills that load on demand.** A skill is a folder holding a `SKILL.md`, which starts with a `name` and a `description`. The Agent Skills specification describes the loading in three steps: the name and description of every skill are loaded at startup, the body of one skill is loaded when a task matches its description, and any further files in the folder are read only when needed. So a skill costs a sentence until it is used.
+**Skills that load on demand.** A skill is a folder holding a `SKILL.md`, which starts with a `name` (up to 64 characters, lowercase letters, digits and hyphens, matching the folder name) and a `description` (up to 1,024 characters). The Agent Skills specification describes the loading in three steps: the name and description of every skill are loaded at startup, the body of one skill is loaded when a task matches its description, and any further files in the folder are read only when needed. So a skill costs a sentence until it is used.
 
 **DESIGN.md.** A design spec: tokens (named colors, text styles, spacing steps, corners) in YAML front matter, rules in a `strict` block, and prose on what each is for. Treat it as a file an agent reads when one of the other three tells it to. It is the only one of the four that a program reads too. [What is a DESIGN.md](/guides/what-is-design-md/) takes the file apart.
 
 ![A diagram of five boxes. Three are loaded by the agent: the instruction file in every session, a scoped rule when a file matches its pattern, a skill when the task matches its description. The fourth, DESIGN.md, is read when one of those three says so. An arrow leads from DESIGN.md to the fifth box, the check, which reads it after a build and in CI.](/guides/design-md-agents-md-rules/which-file-when.svg "When each file is read. DESIGN.md is the only one with a second reader.")
 
-## What belongs in each
+## What belongs in AGENTS.md, a Cursor rule, a skill and DESIGN.md?
 
 | | Instruction file | Scoped rule | Skill | DESIGN.md |
 |---|---|---|---|---|
 | Example path | `AGENTS.md` | `.cursor/rules/design.mdc` | `.claude/skills/<name>/SKILL.md` | `DESIGN.md` |
 | Read when | Every session | Depends on its type: always, by description, by file pattern, or by name | Name and description at startup, body when the task matches | When another file says so, and by the check |
 | Belongs in it | Build and test commands, conventions, pointers to other files | A short reminder tied to a part of the codebase | A procedure: steps, in order, with the commands | The design: values, rules, and what each is for |
-| Length | As short as you can make it: every line is read in every task | Cursor's advice is under 500 lines | The specification's advice is under 500 lines, and a body under 5,000 tokens | The 23 themes in this repo run from 177 to 191 lines |
+| Length | As short as you can make it: every line is read in every task | [Cursor's advice](https://docs.grok.com/build/agents-window/rules) is under 500 lines | The [Agent Skills specification](https://agentskills.io/specification) advises under 500 lines, and a body under 5,000 tokens | The 23 themes in this repo run from 177 to 191 lines |
 | Can anything verify it | No | No | Its front matter can be validated. Its instructions cannot | Yes: a linter checks the file, and a check measures the pages against it |
 
 The last row is the reason design values go in `DESIGN.md` and nowhere else. A sentence in an instruction file is a request. You find out whether it was followed by looking. A token in `DESIGN.md` is data: a program can compare `#1F3BFF` with the color the browser drew.
 
-## The layout to use
+## How should I lay out the files?
 
 - **`DESIGN.md` holds the design.** Every color, size, step and corner, the rules, and the prose. Once.
 - **The instruction file gets one or two lines.** They point to `DESIGN.md` and name the check command. Nothing about hex values.
@@ -53,7 +55,7 @@ your-project/
 
 ![Three boxes on the left, AGENTS.md with two lines on design, a Cursor rule with three lines and a SKILL.md of 68 lines, each with an arrow to one box on the right: a DESIGN.md of 137 lines that holds the colors, text styles, spacing steps, corner sizes, rules and what each is for.](/guides/design-md-agents-md-rules/pointers.svg "The layout for the project below. Three files point, one file holds the values.")
 
-## One project, four real files
+## What do the four files look like in a real project?
 
 To have real files to show, we generated two of the four from this site's home page, in an empty folder:
 
@@ -159,7 +161,7 @@ And it ends with the check, and with a rule about honesty:
 
 [Give your coding agent a design skill](/guides/design-skill-for-your-agent/) covers writing and installing one.
 
-## What "can be verified" looks like
+## How can I verify that the agent followed the design?
 
 The same `DESIGN.md` that the agent read is the input of the check. In the generated folder:
 
@@ -187,7 +189,7 @@ Passed: 100% of 6513 measured values follow the theme. 0 errors, 0 warnings.
 
 No instruction file can produce that line. A rule written as prose can be read and agreed with and still not followed. This is also the argument for the one-line pointer: the instruction file does not need to repeat the spacing scale, because the check will catch a 12px gap whether or not the agent remembered.
 
-## How long each file is here
+## How long should each of these files be?
 
 We counted the lines and words of the real files, with `wc` and a short script over the repo:
 
@@ -202,13 +204,36 @@ We counted the lines and words of the real files, with `wc` and a short script o
 
 Read the fifth row as a warning as much as a guide. The theme skills are long because each carries the layout notes for five pages: where the header goes, how a price is set, which button variant does what. At 6,436 words in the middle one, they are long for a skill. That cost is paid only in a session that builds UI in that theme. The same text in an instruction file would be paid in every session.
 
-## Where this goes wrong
+## Where does this setup go wrong?
 
 - **A pointer is not a guarantee.** "Read `DESIGN.md`" is still prose. An agent can skip it. The check is the part that does not depend on being obeyed, so run it in CI too: see [Strict Check in CI](/guides/strict-check-in-ci/).
 - **The skill has a copy of the tokens.** The generated skill lists the colors and sizes "in short". Change `DESIGN.md` and that list is stale. The skill says the spec wins, and generating it again with `--force` replaces it.
-- **Skill folders differ by tool.** The command writes to `.claude/skills/`. For a tool that looks elsewhere, `--skill-out <file>` writes the same text where you say. We have not tested which folder each tool reads.
-- **Not every tool has every kind.** Path-scoped rules are described here as Cursor documents them. If your tool has only an instruction file, the two-line section above still works, and the skill's text can be pasted under it at the cost of loading it every time.
+- **Skill folders differ by tool.** The command writes to `.claude/skills/`. For a tool that looks elsewhere, `--skill-out <file>` writes the same text where you say. We have not checked which folder each tool reads.
+- **Not every tool has every kind.** Path-scoped rules are described here as Cursor documents them. If your tool has only an instruction file, the two-line section above still works, and the skill's text can be pasted under it at the cost of loading it every time. Even the instruction file can need a setting: [agents.md](https://agents.md/) says Aider reads it through a `read:` entry in `.aider.conf.yml` and Gemini CLI through `context.fileName` in `.gemini/settings.json`.
+- **Rule folders differ by product.** Cursor's documentation says its Terminal UI reads `*.md` files from `.grok/rules/`, and that the `.mdc` rules do not carry over to it. Check where your tool looks before you copy a path from here.
 - **The check covers numbers, not sentences.** The repo's own check skill says it: `bg-primary` on a whole panel "passes the check and can still break the theme". What a color is for stays in the prose of `DESIGN.md`, and a person still reviews it.
+
+## FAQ
+
+### Should design rules go in AGENTS.md or DESIGN.md?
+
+In `DESIGN.md`. Put the colors, sizes, spacing, corners and the rules there once, and give `AGENTS.md` two lines: where the file is and which command checks the result. An instruction file is read in every session, and a copy of the values in it can go out of date without anyone noticing.
+
+### Does Cursor read AGENTS.md?
+
+Yes. Cursor's rules documentation says it supports `AGENTS.md` in the project root and in subdirectories, with the more specific file taking precedence. Its own scoped rules in `.cursor/rules` are a separate mechanism and can sit beside it.
+
+### What happens when two AGENTS.md files disagree?
+
+The one closest to the file being edited wins, according to agents.md, and an explicit instruction typed in the chat overrides every file. That is why a monorepo can give each package its own file.
+
+### What is the difference between a skill and a Cursor rule?
+
+A rule is a short reminder tied to a file pattern, a description or a name. A skill is a folder with a procedure: only its name and description are loaded at startup, the body when the task matches, and further files when needed. Use a rule for "follow DESIGN.md in these folders" and a skill for the steps.
+
+### How long should an AGENTS.md or a skill be?
+
+AGENTS.md has no required length or fields, but every line is read in every task, so keep it short. The Agent Skills specification advises a `SKILL.md` under 500 lines and under 5,000 tokens, and Cursor advises rules under 500 lines.
 
 ## Next
 

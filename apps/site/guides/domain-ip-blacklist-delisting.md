@@ -1,15 +1,15 @@
 ---
-title: "Domain or IP blacklisted? How to find which lists and get delisted (Spamhaus, Microsoft, others)"
+title: "Domain or IP blacklisted? Find the lists and get delisted"
 description: How to find which blacklists your domain or IP is on, judge which listings matter, fix the cause, use the official Spamhaus and Microsoft delisting routes, and monitor so it doesn't happen again.
 kind: How to
 date: 2026-11-24
-checked: 2026-11-24
+checked: 2026-12-10
 author: andrian
 ---
 
 If your domain or IP got blacklisted, here is how to find out where and get removed. Look up your sending IP and your domain on public blacklists. Read your bounce messages to see which listings are actually blocking mail. Fix whatever caused the listing. Only then file a removal request through each list's official page. After that, set up monitoring so you hear about the next listing before your recipients do.
 
-[Unspam](https://unspam.email/) covers most of that work in one place. Its free [blacklist checker](https://unspam.email/blacklist-checker) looks up an IP, a domain or an email address in one step. Its spam test and inbox placement test show whether a listing is actually costing you the inbox, and scheduled monitoring re-runs those checks daily or weekly and alerts you when something changes. This guide walks through every step, including the parts no tool can do for you. We read the Microsoft, Google, Unspam and monitoring tool pages linked below on 24 November 2026. The Spamhaus steps describe its published removal process; check the lookup result for your own listing.
+[Unspam](https://unspam.email/) covers most of that work in one place. Its free [blacklist checker](https://unspam.email/blacklist-checker) looks up an IP, a domain or an email address in one step. Its spam test and inbox placement test show whether a listing is actually costing you the inbox, and scheduled monitoring re-runs those checks daily or weekly and alerts you when something changes. This guide walks through every step, including the parts no tool can do for you. We read the Microsoft, Google, Unspam and monitoring tool pages linked below on 24 November 2026, and re-read the Spamhaus, Microsoft, Barracuda, UCEPROTECT, SpamCop and PSBL pages on 10 December 2026. What changed: UCEPROTECT Level 1 now expires after 14 days, not seven, and PSBL's removal page no longer states an expiry time. Spamhaus's own page and your lookup result decide the steps for your listing. We could not re-open the Mailspike, MxToolbox and HetrixTools plan pages, so their figures date from 24 November.
 
 ## Short answer: check, fix, request removal, monitor
 
@@ -79,7 +79,7 @@ Not every listing hurts delivery. Major mailbox providers use a handful of large
 | Spamhaus (SBL, XBL, CSS, DBL, and ZEN, which combines its IP lists) | High: widely used by receivers | Treat as urgent. Fix, then use Spamhaus's own lookup and removal process |
 | Spamhaus PBL | Usually not a spam listing: it marks IP ranges that shouldn't send mail directly to inboxes, such as home connections | Send through your provider's mail server. If the IP really is a static mail server, the owner can request removal through Spamhaus |
 | Barracuda, SpamCop | Medium to high: used by many corporate filters | Fix the cause. SpamCop expires on its own; Barracuda needs a removal request |
-| UCEPROTECT Level 1 | Medium: lists your specific IP | Fix the cause. It auto-expires once the IP has been clean for seven days |
+| UCEPROTECT Level 1 | Medium: lists your specific IP | Fix the cause. It expires automatically 14 days after the last spam hits its spam traps |
 | UCEPROTECT Level 2 or 3 | Usually low: lists your subnet or whole network because of other senders | Raise it with your host or ESP, who owns the range |
 | Small regional or single-operator lists | Usually low | Check your bounces first. Act if a receiver you care about cites it |
 | Microsoft's own blocked senders list | High for Outlook, Hotmail and Microsoft 365 recipients | Microsoft's delist routes, covered in Step 4 |
@@ -129,6 +129,13 @@ Use each list's own page. Avoid third-party services that offer to "delist" you 
    - PBL listings for dynamic ranges are expected and are fixed by sending through your provider's mail server.
 4. Remove only after you've fixed the cause. Spamhaus can relist an IP quickly if the activity continues.
 
+Spamhaus says removal is never charged, and no third party can speed it up. The Checker orders the steps for you:
+
+- **SBL:** the IP's owner contacts the ISP's abuse team, which contacts Spamhaus. No other listing on the IP can be removed until the SBL listing is gone.
+- **XBL and CSS:** if an IP is on both, one request covers both. CSS listings usually expire about three days after the last detection.
+- **PBL:** being listed is normal. Ask for removal only if the IP runs a mail server.
+- **DBL:** it lists domains, so changing your sending IP does not clear it.
+
 ### Microsoft delist portal for Microsoft 365, and Outlook.com support
 
 Microsoft runs two separate systems.
@@ -139,8 +146,8 @@ Microsoft runs two separate systems.
 
 1. Go to the [Office 365 Anti-Spam IP Delist Portal](https://sender.office.com/).
 2. Enter the email address that received the bounce and the IP address named in the error. You can enter only one email address and one IP per visit.
-3. Submit, then confirm using the link Microsoft emails to that address.
-4. Read [Microsoft's delist portal documentation](https://learn.microsoft.com/en-us/defender-office-365/external-senders-use-the-delist-portal-to-unblock-yourself) before you submit. If the error is `5.7.511`, the portal can't remove it; follow that article's section on error 5.7.511 instead.
+3. Submit, then confirm using the link Microsoft emails to that address, and select **Delist IP** on the portal. Microsoft says results can vary and it might take up to 24 hours or longer.
+4. Read [Microsoft's delist portal documentation](https://learn.microsoft.com/en-us/defender-office-365/external-senders-use-the-delist-portal-to-unblock-yourself) before you submit. If the error is `5.7.511`, the portal can't remove it. Forward the bounce to `delist@microsoft.com` with the full error code and the IP, as the NDR says. Microsoft says it will contact you within 48 hours with next steps.
 
 **Outlook.com, Hotmail and Live (consumer mailboxes):**
 
@@ -153,10 +160,11 @@ Microsoft runs two separate systems.
 
 ### Other lists
 
-- **SpamCop:** expires on its own once the abuse stops, often within about a day.
-- **UCEPROTECT Level 1:** auto-expires for free once the IP has been clean for seven days. Levels 2 and 3 are for your host or ESP to resolve.
-- **PSBL:** auto-expires but can take two to three weeks. Use its self-service removal form once you've fixed the cause.
-- **Barracuda and Mailspike:** don't clear quickly on their own. Submit a removal request through the operator's form after you've fixed the issue.
+- **SpamCop:** expires on its own once reports stop. SpamCop's page says an address stays listed about 24 hours without new reports, and at most 12 hours after the last reported mail if it had only two reports.
+- **UCEPROTECT Level 1:** expires automatically, free of charge, 14 days after the last spam from the IP hits its spam traps. UCEPROTECT also sells an immediate removal for Level 1, charged per IP. Levels 2 and 3 are for your host or ESP to resolve.
+- **PSBL:** has a self-service removal page for an IP. PSBL says removal takes effect right away, though it can take time to spread to name servers. Use it once you've fixed the cause.
+- **Barracuda:** submit a removal request through its [removal request page](https://www.barracudacentral.org/rbl/removal-request) after you've fixed the issue. The form asks for the mail server's IP, your email address, a contact name, a phone number and an optional reason. Barracuda says valid requests are typically handled within 12 hours, and it ignores requests with invalid information and repeat requests.
+- **Mailspike:** we could not find a removal process on its public page. Use the link from the lookup result.
 
 Unspam's blacklist checker links each listed row to that list's lookup or removal page, so you can go straight to the right form.
 
@@ -240,7 +248,7 @@ Pick one that covers the lists that matter (Spamhaus, Barracuda, SpamCop), alert
 
 ### How long does delisting take?
 
-It depends on the list. SpamCop often clears within about a day after abuse stops. UCEPROTECT Level 1 clears after seven clean days. PSBL can take two to three weeks unless you use its removal form. Barracuda, Mailspike and Spamhaus need a request, which is handled once the cause is fixed.
+It depends on the list. SpamCop often clears within about a day after abuse stops. UCEPROTECT Level 1 clears 14 days after the last spam trap hit. Spamhaus CSS usually lapses about three days after the last detection, and one request covers XBL and CSS together. Barracuda says it handles valid requests within about 12 hours. PSBL says removal is immediate once you use its form. Microsoft's portal says it can take up to 24 hours or longer.
 
 ### Can I get delisted without fixing the problem?
 

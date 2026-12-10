@@ -3,24 +3,26 @@ title: "Contrast for non-designers: 4.5:1, 3:1 and AAA"
 description: What a contrast ratio is, which number applies to which text, where pages fail it, and how to fix a failing pair. With the measured contrast of 23 themes in light and dark.
 kind: Explained
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 author: andrian
 ---
 
+Normal text needs a contrast ratio of at least 4.5:1 against its background to meet WCAG level AA, and 7:1 for AAA. Large text, which is 24px and up or 18.66px and up in bold, needs 3:1 for AA and 4.5:1 for AAA.
+
 A caption in pale grey looks tidy on your screen, in your room, with your eyes. On a phone in daylight, or to a reader past fifty, it is a smudge. Contrast is the one design rule with a number attached, which makes it the easiest one to hand to a coding agent and the easiest to check. This guide explains the number, shows where pages fail it, and reports what the 23 themes in this repo score.
 
-## What the ratio measures
+## What is a contrast ratio?
 
 A contrast ratio compares how much light two colors give off: the text and what is behind it. It runs from 1:1, the same color twice, to 21:1, black on white. It says nothing about hue. A red and a green of the same brightness score near 1:1, however different they look.
 
 The standard behind the number is WCAG, the Web Content Accessibility Guidelines. It works in two steps.
 
 1. Each color gets a **relative luminance**, a brightness from 0 (black) to 1 (white). The red, green and blue parts are first converted from the stored values to actual light, then weighted: `L = 0.2126 R + 0.7152 G + 0.0722 B`. Green counts for 72% and blue for 7%, because that is roughly how the eye responds. It is why a pure yellow is bright and a pure blue is dark.
-2. The ratio is `(lighter + 0.05) / (darker + 0.05)`.
+2. The ratio is `(lighter + 0.05) / (darker + 0.05)`. W3C's [explanation of the criterion](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) gives both formulas. It also records that the point where the conversion changes formula is 0.04045, corrected in 2021 from 0.03928 with no practical effect on results.
 
 You never do this by hand. The point of knowing it is the weights: you cannot judge contrast from how "strong" a color feels. A saturated blue and a dark grey can have the same luminance.
 
-## The thresholds
+## What contrast ratio do I need?
 
 WCAG has two levels that matter in practice, AA and AAA, and two sizes of text.
 
@@ -29,15 +31,17 @@ WCAG has two levels that matter in practice, AA and AAA, and two sizes of text.
 | **AA** | 4.5:1 | 3:1 |
 | **AAA** | 7:1 | 4.5:1 |
 
-**Large text** is 24px and up, or 18.66px and up when it is bold (weight 700). Those are WCAG's 18pt and 14pt. Everything else is normal text, and that includes almost all of a page: body copy, captions, button labels, table cells, placeholders.
+**Large text** is 24px and up, or 18.66px and up when it is bold (weight 700). Those are WCAG's 18pt and 14pt, at 1pt = 1.333px. (W3C's own page rounds 14pt to about 18.5px; Strict Check uses 18.66px.) Everything else is normal text, and that includes almost all of a page: body copy, captions, button labels, table cells, placeholders.
 
 AA is the usual target, and the default in a `strict` block. AAA is the stricter one: choose it for text that is read for hours or by readers who need it.
+
+In WCAG 2.2, AA is success criterion [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG22/#contrast-minimum) and AAA is [1.4.6 Contrast (Enhanced)](https://www.w3.org/TR/WCAG22/#contrast-enhanced). Both exempt text in a logo and text in an inactive control. The computed ratio is not rounded: W3C states that 4.499:1 does not meet 4.5:1. Non-text parts have their own rule, [1.4.11 Non-text Contrast](https://www.w3.org/TR/WCAG22/#non-text-contrast), which asks for 3:1 against adjacent colors for the visual information that identifies a control and its states, and for graphics needed to understand the content. The label on a button still follows the text ratios above.
 
 ![One sentence set five times on white in greys from light to dark, each labeled with its contrast ratio: 2.01, 3.03, 4.54, 7.00 and 15.13 to 1.](/guides/contrast-for-non-designers/grey-ladder.svg "The same words at about 2:1, 3:1, 4.5:1, 7:1 and 15:1 on white. Each grey is the lightest one that reaches its ratio, found by a script.")
 
 Two things to take from the picture. The 3:1 line is readable to you right now, which is exactly why it ships. And the step from fail to pass is small: `#777777` on white is 4.48:1 and fails AA; `#767676` is 4.54:1 and passes.
 
-## Where pages fail
+## Where do pages fail contrast?
 
 Body text almost never fails. Dark ink on a light page clears 7:1 without anyone trying. The failures are in four places.
 
@@ -71,7 +75,7 @@ A hover state is a new color pair, and nobody looks at it for long. The stock sh
 
 Dark mode is not the light colors on a dark page. If a dark mode kept the light theme's quiet grey, it would fail in all 23 themes (1.89:1 to 3.69:1 against the dark background). If it kept the light primary as the link color, it would fail in 22. That is why every theme here changes `neutral` for dark mode and 22 of 23 change `primary`: both get lighter. A dark mode added late, by swapping only the background and the main text color, fails on exactly these.
 
-## What the 23 themes score
+## What do the 23 themes score?
 
 We computed three pairs for every theme in `packages/themes/themes`, in both modes, with the `parseColor` and `contrastRatio` functions that `@strictthemes/spec` exports: main text on the page (`foreground` on `background`), quiet text on the page (`neutral` on `background`), and the label on the main button (`on-primary` on `primary`).
 
@@ -119,7 +123,7 @@ What the numbers say:
 - **Dark mode scores higher on quiet text**, a median of 7.99 against 5.84. Light grey on near-black has more room than mid grey on white.
 - **The tightest pair in any theme** is not among these three. Of the 276 component pairs the linter checks across all themes and modes, the lowest is a secondary button in Voltage's dark mode: white on `#5B5BFF`, 4.79:1.
 
-## How a spec's contrast level is checked
+## How is a contrast level checked in a spec?
 
 A `DESIGN.md` states its level in one line of its `strict` block:
 
@@ -150,7 +154,7 @@ The limit of this check: it only sees pairs the spec declares as components. A s
 
 **Strict Check** (`@strictthemes/check`) checks the built page. It opens it in a headless browser and, for every element that holds text, compares the text color with the color actually behind it, in each color mode, at two widths, and again on hover and on focus. Half-transparent text is flattened onto its background first. Text of 24px, or of 18.66px at weight 700, gets the large-text ratio: 3:1 at AA, 4.5:1 at AAA. It skips disabled controls and text that sits on a gradient or a background image, where there is no single color to compare with. Those you check by eye.
 
-## How to fix a failing pair
+## How do I fix a failing contrast pair?
 
 **Change the color, not the weight.** Bold text has the same ratio as regular text. Weight only matters where it moves text into the large class, at 18.66px and above.
 
@@ -166,7 +170,7 @@ The limit of this check: it only sees pairs the spec declares as components. A s
 
 In the example above, changing `neutral` to `#6B6B6B` (5.33:1) and `on-primary` to `#111111` (5.73:1 on the orange) brings the linter to `0 errors, 0 warnings`. Setting `contrast: AAA` on that fixed spec fails both again, each "below WCAG AAA (7:1)". Declare AAA at the start of a project, not at the end.
 
-## A rule of thumb without a tool
+## Can I judge contrast without a tool?
 
 - **On white, grey text is `#767676` or darker.** For AAA, `#595959` or darker.
 - **Ink at an opacity:** 60% or more on white. Never 50%.
@@ -175,6 +179,28 @@ In the example above, changing `neutral` to `#6B6B6B` (5.33:1) and `on-primary` 
 - **Then look at three places again:** the hover state, the dark mode, and the placeholder in a form field.
 
 A rule of thumb finds the bad cases. The number settles the close ones, and it costs one command.
+
+## FAQ
+
+### What contrast ratio does WCAG AA require?
+
+At least 4.5:1 for normal text and 3:1 for large text, under success criterion 1.4.3 of WCAG 2.2. AAA (criterion 1.4.6) raises those to 7:1 and 4.5:1. Both are in the table above, with the sources at w3.org.
+
+### What counts as large text in WCAG?
+
+Text of 18pt or more, or 14pt or more in bold. At 1pt = 1.333px that is 24px, or about 18.66px in bold. Bold below that size is still normal text, so it needs 4.5:1.
+
+### Is 4.49:1 close enough to pass 4.5:1?
+
+No. W3C says the computed ratio is not rounded, so 4.499:1 fails 4.5:1. That is why `#777777` on white (4.48:1) fails AA and `#767676` (4.54:1) passes.
+
+### Do buttons, borders and icons need contrast as well?
+
+Yes, but at 3:1. Criterion 1.4.11 asks for 3:1 against adjacent colors for the parts that identify a control and its state, and for graphics needed to understand the content. The text on a button follows the text ratios, 4.5:1 at AA.
+
+### Does white text always pass on a brand-colored button?
+
+No. White passes on dark, saturated fills and fails on orange, yellow and light blue, as the six-color picture above shows. The fill's luminance decides, so use the theme's `on-primary` token and never write `text-white`. [Design tokens for coding agents](/guides/design-tokens-for-coding-agents/) explains the `on-` pairs.
 
 ## Next
 

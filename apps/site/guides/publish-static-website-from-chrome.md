@@ -1,15 +1,17 @@
 ---
-title: "How to publish a static website from Chrome in 2027 (no command line)"
+title: "Publish a static website from Chrome, no command line"
 description: Five ways to put a folder of HTML, CSS and images online from your browser, with no terminal. The Static.app Chrome Extension, Static.app's upload page, Netlify Drop, Cloudflare Pages and GitHub Pages, with their limits and costs.
 kind: How to
 date: 2026-12-03
-checked: 2026-12-03
+checked: 2026-12-10
 author: andrian
 ---
 
-A static website is a folder of files: HTML, CSS, JavaScript, images and fonts. To publish one, you only need a host that takes the folder and gives you a link. You don't need a terminal, Git or a build tool. Everything in this guide happens in a Chrome tab.
+You can publish a static website from Chrome with no command line in four steps: put your files in a folder, open a host's upload page (Netlify Drop, Cloudflare Pages or Static.app), drag the folder in, and share the link. Netlify Drop needs no account for a first drop. Cloudflare takes up to 1,000 files of 25 MiB each. GitHub's browser upload takes 100 files at a time.
 
-We read each host's own pages and docs on 3 December 2026. We did not sign in or create accounts, so the screenshots show public pages, not dashboards.
+A static website is a folder of files: HTML, CSS, JavaScript, images and fonts. You don't need a terminal, Git or a build tool. Everything in this guide happens in a Chrome tab.
+
+We read each host's own pages and docs on 3 December 2026, and re-read them on 10 December 2026. What changed: Netlify's docs now give size guidance for Drop (under 50 MB works best, files over 10 MB can stall) and say a drop without signing in is protected by a temporary password until you claim it. The limits for Cloudflare and GitHub are unchanged. We did not sign in or create accounts, so the screenshots show public pages, not dashboards.
 
 ## TL;DR
 
@@ -25,7 +27,7 @@ We read each host's own pages and docs on 3 December 2026. We did not sign in or
 | --- | --- | --- | --- | --- | --- |
 | Static.app Chrome Extension | Yes, to publish. The ZIP download works without one | 7-day trial: 1 site, 50 MB | Yes, on paid plans | Your plan's storage, 500 MB on Starter | Yes. Pick the site. Replacing it removes its current files, and the panel asks first |
 | Static.app upload page | To keep the site, yes: a trial or a plan | 7-day trial: 1 site, 50 MB | Yes, on paid plans | Your plan's storage. Server scripts are stored but not run | Not covered in the help pages we read |
-| Netlify Drop | No, to publish a first copy | Yes | Yes | Not stated on the Drop page. The free plan runs on credits | Yes. Drag the new folder onto the site's Deploys page |
+| Netlify Drop | No, to publish a first copy | Yes | Yes | Under 50 MB works best, files over 10 MB can stall. The free plan runs on credits | Yes. Drag the new folder onto the site's Deploys page |
 | Cloudflare Pages, drag and drop | Yes | Yes | Yes, up to 100 per project on Free | 1,000 files, 25 MiB per file | Yes. Create a new deployment |
 | GitHub Pages, browser upload | Yes. The repository must be public on GitHub Free | Yes | Yes | 25 MiB per file, 100 files per upload, 1 GB per site | Yes. Upload the changed files and commit |
 
@@ -93,14 +95,14 @@ Every site gets SSL. During the trial, the site lives on a subdomain such as `cu
 ![Netlify Drop, with the headline Drag and drop to publish instantly, and a drop area for a file, a folder or an example.](/guides/publish-static-website-from-chrome/netlify-drop.jpg "Netlify Drop, 3 December 2026")
 
 1. Open [app.netlify.com/drop](https://app.netlify.com/drop).
-2. Drag a folder, a ZIP file or a single HTML file onto the page.
+2. Drag a folder or a ZIP file onto the page. If a ZIP fails, unzip it and drop the folder: Netlify's deploy docs tell you to unzip first.
 3. You get a public link.
 
-Netlify's docs say a drop without signing in is published "as-is". If you sign in first, Netlify can also find your framework and run a build step for a project that still needs one. The Drop page says you can keep dropped projects on the free plan "for as long as you like". It also says you can add password protection, rename the project, or connect a custom domain.
+Netlify's docs say a drop without signing in is published "as-is", and its URL is protected with a temporary password until you claim it by logging in or signing up. If you sign in first, Netlify can also find your framework and run a build step for a project that still needs one. The Drop page says you can keep dropped projects on the free plan "for as long as you like". It also says you can add password protection, rename the project, or connect a custom domain.
 
 **To update the site,** drag the new folder onto the drop area at the bottom of the site's Deploys page, as the docs describe.
 
-**Limits:** the Drop page doesn't state a size or file limit. The free plan runs on monthly credits. [Netlify pricing in 2027](/guides/netlify-pricing/) explains what happens when they run out.
+**Limits:** Netlify's docs say deploys under 50 MB work best, and individual files over 10 MB can make a deploy stall. For larger projects they point to the Netlify CLI. The free plan runs on monthly credits. [Netlify pricing in 2027](/guides/netlify-pricing/) explains what happens when they run out.
 
 ## Route 4: Cloudflare Pages, drag and drop
 
@@ -116,7 +118,7 @@ Cloudflare's docs give these steps:
 **To update it,** select **Create a new deployment** and drop the new files. You can send it to production or to a preview.
 
 **Limits:**
-- Drag and drop takes 1,000 files of up to 25 MiB each.
+- Drag and drop takes 1,000 files of up to 25 MiB each. Wrangler, Cloudflare's command-line tool, takes 20,000 files, but it is not a browser route.
 - A drag-and-drop project can't switch to Git later. You would need a new project.
 - A `functions` folder isn't compiled from a drag-and-drop upload.
 - On the Free plan, a project can have 100 custom domains. An account can have 100 Pages projects.

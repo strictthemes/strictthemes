@@ -3,14 +3,16 @@ title: Install a shadcn theme, and what the command changes
 description: One command puts a theme into a shadcn project. This guide runs it on a fresh project, reads the diff line by line, checks the page, and shows how to undo it.
 kind: How to
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
 
+To install a shadcn theme, run `npx shadcn@latest add` followed by the theme's address in a shadcn project, answer yes to the overwrite question (or pass `--yes`), and commit first. For the Kiln theme the command changed three files, `package.json`, the lockfile and `src/index.css`, and wrote no new file.
+
 A theme for shadcn/ui installs with one line, and that line edits your project. Most people run it, see the colors change, and never find out what else moved. Then a later install does something odd, and there is no way to tell which command did it.
 
-This guide runs the command on a fresh project under git and reads everything it changed. The theme is Kiln, one of the [themes](/themes/) on this site. The project is a new shadcn project on Vite with Tailwind 4 and shadcn 4.23.0. The same steps work for any theme that is served as a shadcn registry item, which is a JSON file the shadcn command line tool turns into changes in your project.
+This guide runs the command on a fresh project under git and reads everything it changed. The theme is Kiln, one of the [themes](/themes/) on this site. The project is a new shadcn project on Vite with Tailwind 4 and shadcn 4.23.0. (On 10 December 2026 the latest release on npm was 4.24.1; the run was not repeated.) The same steps work for any theme that is served as a shadcn registry item, which is a JSON file the shadcn command line tool turns into changes in your project.
 
 ## 1. Start from a clean commit
 
@@ -20,7 +22,7 @@ The command writes into files you already have, so make sure git can show you th
 git add -A && git commit -m "Before the theme"
 ```
 
-To see the theme on something, we put stock components on the page first: three buttons, two cards, an input and three badges. `button` came with the project; the rest came from shadcn's own registry:
+To see the theme on something, we put stock components on the page first: three buttons, two cards, an input and three badges. `button` came with the project; the rest came from shadcn's own registry (shadcn's [theming documentation](https://ui.shadcn.com/docs/theming) lists the variables):
 
 ```bash
 npx shadcn@latest add card input badge
@@ -45,7 +47,7 @@ The tool stops and asks first:
 Existing CSS variables and components will be overwritten. Continue? › (y/N)
 ```
 
-Answer yes, or pass `--yes` when a coding agent runs it, because an agent cannot answer the question. This is what it printed after that:
+Answer yes, or pass `--yes` when a coding agent runs it, because an agent cannot answer the question. The [CLI documentation](https://ui.shadcn.com/docs/cli) lists `-y` (`--yes`) to skip confirmation, and `--dry-run` and `--diff` to preview an install without writing files, which is worth running first in a project you care about. This is what it printed after that:
 
 ```
 ✔ Checking registry.
@@ -63,7 +65,7 @@ the font elsewhere.
 
 Read the notes at the end. They are the theme's own instructions, and step 4 comes back to them.
 
-## 3. See what changed
+## 3. What did the command change?
 
 ```bash
 git status --short
@@ -141,7 +143,7 @@ It also added two base rules at the end of the file: headings use the heading fo
 
 ### Where those lines come from
 
-Open the address from the command in a browser. The whole theme is one JSON file of about 5 KB. Its parts map onto the diff:
+Open the address from the command in a browser. The whole theme is one JSON file of about 5 KB. Its parts map onto the diff, and the field names are the ones in shadcn's [registry item reference](https://ui.shadcn.com/docs/registry/registry-item-json):
 
 | Field in `kiln.json` | What it holds | Where it went |
 |---|---|---|
@@ -229,9 +231,9 @@ Passed: 100% of 1058 measured values follow the theme. 0 errors, 0 warnings.
 
 The stock buttons took a `className="text-body"` each. It took one round of fixes to get from the first report to the second.
 
-## Where this goes wrong
+## What can go wrong when I install a shadcn theme?
 
-### A block without its theme
+### What happens if I install a block without its theme?
 
 A block is a ready-made page or section from the same registry. It is tempting to install just the block:
 
@@ -243,7 +245,7 @@ We did, on a fresh copy. The command created three files and updated two, all un
 
 ![The Kiln shop page installed without its theme: white page, black button, and the main heading shrunk to the size of body text](/guides/install-a-shadcn-theme/block-without-theme.png "The block alone. The heading is small because the class text-h1 does not exist yet.")
 
-There is a reason the block does not simply depend on the theme. We tested that with a local registry item that lists `kiln.json` under `registryDependencies`. The diff of `src/index.css` was 54 insertions and no deletions: the tool added the fonts, the type scale and the new color variables, and left every existing variable alone. `--primary` was still shadcn's stock black. A theme pulled in as a dependency only fills in what is missing.
+There is a reason the block does not simply depend on the theme. We tried that with a local registry item that lists `kiln.json` under `registryDependencies`. The diff of `src/index.css` was 54 insertions and no deletions: the tool added the fonts, the type scale and the new color variables, and left every existing variable alone. `--primary` was still shadcn's stock black. A theme pulled in as a dependency only fills in what is missing.
 
 So name the theme yourself, first, and the block second, in one command:
 
@@ -259,7 +261,7 @@ In our run with shadcn 4.23.0 the reverse order gave the same `index.css`, and s
 - **Geist is still imported.** Remove the `@import "@fontsource-variable/geist"` line and the package if nothing else uses it.
 - **`--yes` is needed without a keyboard.** Run by a script, the command waited at the question and changed nothing.
 
-## Undo it
+## How do I undo a shadcn theme install?
 
 Nothing the command did is outside git and `node_modules`:
 
@@ -270,6 +272,28 @@ npm install
 ```
 
 `git restore` puts back the three changed files, `git clean -fd` removes new files a block added, and `npm install` removes the font packages again. We ran this after a theme and block install: `git status` came back empty and only Geist was left in the font folders.
+
+## FAQ
+
+### How do I install a shadcn theme?
+
+Commit your work, then run `npx shadcn@latest add <theme address>` in the project. Answer yes to the question about overwriting CSS variables, or pass `--yes`. For Kiln the address is `https://strictthemes.com/r/kiln.json`, and the command updates `package.json`, the lockfile and `src/index.css`.
+
+### Will a shadcn theme overwrite my colors?
+
+Yes. The command rewrites every standard color variable under `:root` and `.dark`, so your own edits to them are replaced. Commit first, and use `git restore .` to undo.
+
+### Does a shadcn theme change my components?
+
+No. In our run no component file was touched and no new file was written. Components keep asking for roles such as `bg-primary`, and the command changes what the roles mean. Sizes and gaps in the page itself stay as they were.
+
+### Can I preview a shadcn install before it writes files?
+
+Yes. The CLI documents `--dry-run` to preview changes without writing files and `--diff` to show a diff for a file.
+
+### Should I install a block or the theme first?
+
+The theme, and name it in the same command as the block. A theme that arrives only as a dependency fills in what is missing and replaces no existing color, so the block would keep the stock colors. [shadcn blocks and registries explained](/guides/shadcn-blocks-and-registries/) covers how items depend on each other.
 
 ## Next
 

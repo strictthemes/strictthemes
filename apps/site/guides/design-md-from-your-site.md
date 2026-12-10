@@ -3,10 +3,12 @@ title: Make a DESIGN.md from a site you already have
 description: Measure the colors, type, spacing and corners your site uses, write them into a DESIGN.md with rules, and give a coding agent a skill that holds it to them.
 kind: How to
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
+
+**Quick answer:** Run `npx @strictthemes/check generate https://your-site.example --path / --path /pricing --skill` in your project folder. It measures the live pages and writes a `DESIGN.md` plus a skill file in about a minute, then reports how much of those pages the spec covers. Check the color roles, rewrite the notes in your own words, run the check on the live site, and hand the skill to your agent. You need Node 20 or later and a Chromium-based browser.
 
 A coding agent that has never seen your site will build its next page in its own taste: a grey it likes, a 14px it likes, corners a little rounder than yours. Telling it "match the site" does not help much, because it cannot see what the site is made of.
 
@@ -16,7 +18,7 @@ A `DESIGN.md` fixes that. It is one file in the project's root that lists your c
 
 You need Node 20 or later and Google Chrome (or Edge, or Chromium) on your machine. Nothing is sent anywhere: the pages are opened by the browser you already have.
 
-## 1. Measure the site
+## 1. How do I measure my site?
 
 Run this in your project's folder. Name two or three pages that differ from each other, such as the home page and a pricing or product page:
 
@@ -44,7 +46,7 @@ The last line matters most. After writing the spec, the command checks the same 
 - **Near 100%:** your site is consistent, and the spec describes it.
 - **Around 90%:** the site has one-off values. The command lists them under "To settle by hand": colors used once or twice, text sizes outside the main scale, odd paddings. That list is a to-do list for the site as much as for the spec.
 
-## 2. Read what it wrote
+## 2. What did it write, and is it right?
 
 Open `DESIGN.md`. The top half is the tokens:
 
@@ -85,7 +87,7 @@ Check the roles before you trust them. The command counts; it does not know what
 
 Type, spacing and corners follow the same idea: the body size, up to two smaller sizes for labels and small text, and up to four larger ones; the paddings and gaps used most, up to eight steps; up to three corner sizes.
 
-## 3. Rewrite the notes
+## 3. What should I rewrite by hand?
 
 Below the tokens the file has eight sections of prose: Overview, Colors, Typography, Layout and so on. The command fills them with what it measured and with a request for your words, such as:
 
@@ -93,7 +95,7 @@ Below the tokens the file has eight sections of prose: Overview, Colors, Typogra
 
 Do that. The numbers tell an agent what it may use. The prose tells it when: that the primary color is for one action a view, that cards never sit inside cards, how wide the content column is. Ten minutes here is worth more than any other step in this guide.
 
-## 4. Look at the rules
+## 4. What do the rules in the strict block do?
 
 The file ends its front matter with a `strict` block:
 
@@ -116,7 +118,7 @@ strict:
 
 This is what turns a description into something that can be checked. It says: only the listed colors, only the listed spacing steps, only the listed sizes and fonts, and text at 4.5:1 against what is behind it. The [spec page](/spec/) explains each line.
 
-## 5. Check the site against it
+## 5. How do I check the site against the spec?
 
 Now run the check on the live site:
 
@@ -126,9 +128,9 @@ npx @strictthemes/check --spec DESIGN.md --url https://your-site.example --no-so
 
 It opens the page in every color mode the spec has, at 1280px and 375px, and also on hover and on focus, which the first measurement did not cover. For this site it reported 100% of 6,513 values. Expect it to find a few things the generator could not see: a hover color that is used nowhere else, a size that only appears on a phone. For each one, decide: add it to the spec, or fix it on the site.
 
-## 6. Hand it to your agent
+## 6. How do I hand the spec to my coding agent?
 
-The `--skill` option wrote a second file, `.claude/skills/<name>-design/SKILL.md`. A skill is a short instruction file that coding agents load when a task matches it. This one tells the agent to:
+The `--skill` option wrote a second file, `.claude/skills/<name>-design/SKILL.md`. A skill is a short instruction file that coding agents load when a task matches it. It follows the open [Agent Skills format](https://agentskills.io/specification): a `SKILL.md` with a `name` and a `description` in its front matter. This one tells the agent to:
 
 1. read `DESIGN.md` before it writes any UI;
 2. put the tokens into the code if they are not there yet, and how;
@@ -143,7 +145,7 @@ If your project uses Tailwind 4 and the tokens are not in its CSS yet, this prin
 npx @strictthemes/spec export DESIGN.md --format tailwind
 ```
 
-## What it cannot do
+## What can it not do?
 
 - **It measures one width.** What changes on a phone is not in the first draft. The check in step 5 will show you.
 - **It finds a dark mode two ways:** the browser's own dark setting, and the class `dark` on the page. A site that switches another way gets a light spec.
@@ -152,8 +154,33 @@ npx @strictthemes/spec export DESIGN.md --format tailwind
 
 Measure your own site, or one whose design you may take.
 
+## FAQ
+
+### How do I make a DESIGN.md from an existing website?
+
+Run `npx @strictthemes/check generate <url> --path / --path /pricing --skill`. It opens the pages, measures colors, text sizes, spacing and corners, writes `DESIGN.md`, and reports what share of the measured values the spec covers.
+
+### Does generating a DESIGN.md send my site anywhere?
+
+No. The pages are opened by the Chrome, Edge or Chromium already on your machine.
+
+### What does it mean if the coverage is around 90%?
+
+The site has one-off values. The command lists them under "To settle by hand": colors used once or twice, sizes outside the main scale, odd paddings. Each is either a value to add to the spec or something to fix on the site.
+
+### Can it read pages behind a login?
+
+No. Pick public pages, or a preview that needs no sign-in.
+
+### What do I do with the generated skill?
+
+Give it to your coding agent, as in step 6. [Give your coding agent a design skill](/guides/design-skill-for-your-agent/) covers what a skill holds and how to test one.
+
 ## Next
 
 - [The spec format](/spec/): every field of a `DESIGN.md` and of the `strict` block.
 - [Strict Check](https://github.com/strictthemes/strictthemes/tree/master/packages/check#readme): every rule and option, and how to run it in CI.
+- [What is a DESIGN.md, and what goes in one](/guides/what-is-design-md/): the file in more detail.
+- [Dark mode with tokens in Tailwind 4](/guides/dark-mode-with-tokens-tailwind-4/): what to do with the light and dark colors it writes.
+- [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/): the same check on a deployed page.
 - No site yet? Start from one of the [themes](/themes/) instead.

@@ -3,22 +3,24 @@ title: "Email design trends for 2027: what inboxes actually support"
 description: Ten email design trends for 2027, each checked against caniemail.com data and the mail providers' own pages. Dark mode, the new Outlook, inbox summaries, BIMI, one-click unsubscribe and what to skip.
 kind: Explained
 date: 2026-11-26
-checked: 2026-11-26
+checked: 2026-12-10
 author: andrian
 ---
 
-Most lists of email design trends show pretty mockups. This one asks a duller question: will the trend survive the inbox? For each of the ten trends below we checked what mail clients support today, using [caniemail.com](https://www.caniemail.com/) and the providers' own help pages, all read on 26 November 2026.
+The email design trends worth adopting in 2027 are dark-mode-safe design, summary-first copy, live text with accessible markup, a fluid single column and a visible one-click unsubscribe. Flexbox and grid need a table fallback, and AMP and CSS-only interactivity are not worth it for most senders. This guide checks each of ten trends against [caniemail.com](https://www.caniemail.com/) and the providers' own help pages.
 
-A note on the data. caniemail tests each feature client by client and publishes the results. Its data file was last updated on 16 September 2026, but each feature has its own test date, and some tests are several years old. We give the date when it matters. Its "estimated support" figure is caniemail's own score across the clients it tests. It is not a share of your readers.
+We first read these sources on 26 November 2026 and read them again on 10 December 2026. caniemail's data file still carried its 16 September 2026 date. What changed in the text: Microsoft's new Outlook timeline (opt-out is now recommended from March 2027, and the 12 months' notice applies to the cutover stage), the Gmail AI features of 2026, the BIMI and Outlook.com sender requirements, and the client count on Unspam's pages. Image captions keep their 26 November date, because a caption is true as of its date.
+
+A note on the data. caniemail tests each feature client by client and publishes the results. Each feature has its own test date, and some tests are several years old. We give the date when it matters. Its "estimated support" figure is caniemail's own score across the clients it tests. It is not a share of your readers.
 
 ## TL;DR
 
 - **Design for dark mode, but don't rely on dark mode CSS.** `prefers-color-scheme` works in Apple Mail and most Outlook apps, but not in Gmail or Yahoo Mail.
-- **Classic Outlook for Windows is not going away in 2027.** Microsoft says existing installs are supported until at least 2029. Keep table layouts and fallbacks.
-- **Inbox summaries are now a design input.** Apple Mail can show a summary in place of your preview text, and the Gmail app shows Gemini summary cards on longer threads. Put the point of the email in the first lines of live text.
+- **Classic Outlook for Windows is not going away in 2027.** Microsoft's page, updated on 4 December 2026, says existing installs are supported until at least 2029. It recommends the opt-out stage from March 2027. Keep table layouts and fallbacks.
+- **Inbox summaries are now a design input.** Apple Mail can show a summary in place of your preview text, and Gmail has shown AI summaries of long threads since January 2026. Put the point of the email in the first lines of live text.
 - **Live text beats image-only emails,** for summaries, for screen readers and, if you sell online in the EU, for the European Accessibility Act.
 - **BIMI puts your logo next to the From name,** but it needs a strict DMARC policy and a VMC or CMC certificate.
-- **One-click unsubscribe is a requirement at volume,** not a design choice. Gmail requires it above 5,000 messages a day.
+- **One-click unsubscribe is a requirement at volume,** not a design choice. Gmail requires it above 5,000 messages a day, and Outlook.com asks the same volume of senders for SPF, DKIM and DMARC.
 - **Skip AMP and CSS-only interactivity** for most campaigns. Support is narrow. A GIF still plays almost everywhere.
 
 ## The trends at a glance
@@ -26,15 +28,31 @@ A note on the data. caniemail tests each feature client by client and publishes 
 | Trend | Client support today | Effort | Adopt in 2027? |
 | --- | --- | --- | --- |
 | Dark-mode-safe design | `prefers-color-scheme` about 42% on caniemail. No Gmail, Yahoo Mail or classic Outlook for Windows | Medium | Yes |
-| Planning for classic and new Outlook | Classic Outlook supported until at least 2029 | Low, if you keep tables | Yes |
-| Summary-first copy | Apple Intelligence in Mail, Gemini summary cards in the Gmail app | Low | Yes |
+| Planning for classic and new Outlook | Classic Outlook supported until at least 2029. Opt-out recommended from March 2027 | Low, if you keep tables | Yes |
+| Summary-first copy | Apple Intelligence in Mail, Gemini summaries in Gmail | Low | Yes |
 | Live text and accessible markup | `lang` and `role` widely supported. EAA applies since 28 June 2025 | Medium | Yes |
 | Mobile-first single column | `@media` about 80%, partial in most clients, none in classic Outlook | Low | Yes |
 | Flexbox and grid layouts | About 83%. None in classic Outlook for Windows | Medium | Only with a table fallback |
 | BIMI logo and checkmark | Gmail, Apple, Yahoo and others show logos. Checkmark in Gmail needs a VMC | High | If you already have DMARC at enforcement |
-| Visible one-click unsubscribe | Required by Gmail above 5,000 messages a day | Low | Yes |
+| Visible one-click unsubscribe | Required by Gmail above 5,000 messages a day. Outlook.com sets authentication rules at the same volume | Low | Yes |
 | Custom web fonts | `@font-face` about 24%. Not Gmail | Low | Only with a good fallback stack |
 | Interactive email (AMP, CSS) | AMP about 16%. `:checked` about 41%, not Gmail | High | Mostly no |
+
+### Which clients support what
+
+The same caniemail data, for the five clients most senders ask about. "Partial" means caniemail lists a condition, such as Gmail apps working only with Google accounts. Outlook for Windows is the classic desktop client.
+
+| Feature (caniemail test date) | Apple Mail | Gmail | Outlook for Windows | Outlook.com | Yahoo Mail |
+| --- | --- | --- | --- | --- | --- |
+| `prefers-color-scheme` (2023) | Yes | No | No | Yes | No |
+| `@font-face` (2023) | Yes | No | Partial | No | No |
+| `display:flex` (2021) | Yes | Yes on web, partial in apps | No | Yes | Yes |
+| `display:grid` (2019) | Yes | Yes on web, partial in apps | No | Yes | Yes |
+| CSS variables (2020) | Yes | No | No | No | No |
+| `:checked` (2020) | Yes | No | No | Partial | Yes |
+| CSS `animation` (April 2026) | Yes | No | No | No | No |
+| AMP for Email (2020) | No | Yes on web and apps | No | No | Yes |
+| `border-radius` (2021) | Yes | Yes | No | Yes | Partial |
 
 ## 1. Dark-mode-safe design
 
@@ -42,9 +60,9 @@ Readers open email in dark mode, and clients handle it in three ways. Some leave
 
 ![caniemail's page for the prefers-color-scheme media query, with an estimated support of 41.86%.](/guides/email-design-trends-2027/caniemail-dark-mode.jpg "caniemail, @media (prefers-color-scheme), 26 November 2026")
 
-**Support today.** caniemail lists `@media (prefers-color-scheme)` as supported in Apple Mail on macOS and iOS, Outlook for Mac, Outlook.com, the Outlook iOS and Android apps, and Samsung Email. It is not supported in Gmail (web and apps), Yahoo Mail or classic Outlook for Windows. Estimated support is 41.86%. Those tests date from 2022 and 2023.
+**Support today.** caniemail lists `@media (prefers-color-scheme)` as supported in Apple Mail on macOS and iOS, Outlook for Mac, Outlook.com, the Outlook iOS and Android apps, and Samsung Email. It is not supported in Gmail (web and apps), Yahoo Mail or classic Outlook for Windows. Estimated support is 41.86%. The feature's last test date is 8 March 2023. Fastmail also supports it.
 
-The newer tools are weaker. The `color-scheme` property scores 16.28%, and caniemail lists the `light-dark()` function as working only in Apple Mail, with partial support in Samsung Email (tested in August 2024).
+The newer tools are weaker. The `color-scheme` property scores 16.28%, and caniemail lists the `light-dark()` function as working in Apple Mail, Thunderbird and Proton Mail on iOS, with partial support in Samsung Email (its test date is August 2024). It does not work in Gmail, Outlook or Yahoo Mail.
 
 **What to do.** Write dark styles for the clients that read them, then design so the email still works when a client inverts it:
 
@@ -61,11 +79,11 @@ Microsoft is moving Windows users from classic Outlook to the new Outlook for Wi
 
 ![Microsoft Learn's product availability guide for the new Outlook for Windows, showing the general availability milestone and Stage 2, opt-out.](/guides/email-design-trends-2027/new-outlook-timeline.jpg "Microsoft Learn, new Outlook for Windows product availability, 26 November 2026")
 
-**The timeline.** Microsoft's [product availability guide](https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/guide-product-availability) sets out three stages:
+**The timeline.** Microsoft's [stages of migration guide](https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/guide-product-availability), which carries an update stamp of 4 December 2026, sets out three stages:
 
-- **Opt-in,** the current stage on that page. New Outlook is off by default, and users can try it with a toggle.
-- **Opt-out.** New Outlook is on by default, but users can still switch back. Admins get at least 12 months' notice.
-- **Cutover.** Users can no longer switch back. Again with at least 12 months' notice.
+- **Opt-in,** the current stage on that page. New Outlook is off by default, and users can try it with a toggle. Microsoft's page set general availability for 1 August 2024.
+- **Opt-out.** From March 2027, Microsoft recommends that administrators use its admin-controlled migration policy to make new Outlook the default, with users able to opt out. Microsoft says it will not migrate anyone automatically in this phase, and users can still switch back.
+- **Cutover.** Users can no longer switch back. Administrators get at least 12 months' notice before cutover reaches production rings.
 
 The same page says existing installs of classic Outlook "will continue to be supported until at least 2029."
 
@@ -73,17 +91,19 @@ The same page says existing installs of classic Outlook "will continue to be sup
 
 **What to do.** Keep the table-based skeleton and the Outlook-only fallbacks for 2027. Classic Outlook will still be on many work desktops. Use modern CSS as an extra layer for clients that read it, not as the base.
 
-**Verdict:** adopt the plan, not a rewrite. Nothing in Microsoft's timeline lets you drop classic Outlook in 2027.
+**Verdict:** adopt the plan, not a rewrite. Nothing in Microsoft's timeline lets you drop classic Outlook in 2027. Expect more of your Outlook readers to move to new Outlook after March 2027, and preview your email in both.
 
 ## 3. Summary-first copy for AI inbox summaries
 
-Both Apple and Google now summarize email for the reader. This changes which part of your email gets seen first.
+Both Apple and Google now summarize email for the reader. This changes which part of your email gets seen first. Write the first two lines of live text so that they stand as the summary.
 
 ![Apple's iPhone User Guide page Use Apple Intelligence in Mail on iPhone, describing Priority Messages and email summaries.](/guides/email-design-trends-2027/apple-mail-summaries.jpg "Apple iPhone User Guide, Use Apple Intelligence in Mail, iOS 26, 26 November 2026")
 
 **Apple Mail.** Apple's [iPhone User Guide](https://support.apple.com/guide/iphone/use-apple-intelligence-in-mail-iph9ae667055/26/ios/26) says that with Apple Intelligence, "a short summary automatically appears under each email in your inbox." On the Mac, the guide says this happens under each unread email. Readers can turn the summary previews off and see the first lines of the message instead. Apple Intelligence isn't available on every device, language or region.
 
-**Gmail.** Google's [Workspace Updates post of 29 May 2025](https://workspaceupdates.googleblog.com/2025/05/gemini-summary-cards-gmail-app.html) introduced Gemini summary cards in the Gmail app on Android and iOS. The cards appear at the top of emails "where a summary is helpful, such as longer email threads." The post says the feature is available for emails in English only, and that it needs smart features turned on.
+**Gmail, 2026.** Google's [post of 8 January 2026](https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/) said AI Overviews that summarize long conversations were rolling out to everyone at no cost, starting in the US and in English. A report from [Android Authority of 16 June 2026](https://www.androidauthority.com/google-gmail-ai-summaries-global-turn-off-3677798/) says the summaries reached free and paid accounts worldwide on Android, iOS and the web, in English, French, German, Italian, Japanese, Korean, Portuguese and Spanish. A reader can turn them off with the smart features setting. Google's [Workspace Updates post of 15 October 2026](https://workspaceupdates.googleblog.com/2026/10/gmails-ai-inbox-is-rolling-out-to-paid-Workspace-users.html) says AI Inbox, which lists suggested to-dos and topics to catch up on, was rolling out to paid Workspace editions, for US users with English (US) as their language.
+
+**Gmail, 2025.** Google's [Workspace Updates post of 29 May 2025](https://workspaceupdates.googleblog.com/2025/05/gemini-summary-cards-gmail-app.html) introduced Gemini summary cards in the Gmail app on Android and iOS. The cards appear at the top of emails "where a summary is helpful, such as longer email threads." The post says the feature is available for emails in English only, and that it needs smart features turned on.
 
 ![Google Workspace Updates post New Gemini summary cards now available, dated 29 May 2025.](/guides/email-design-trends-2027/gmail-summary-cards.jpg "Google Workspace Updates, Gemini summary cards in the Gmail app, 26 November 2026")
 
@@ -91,6 +111,7 @@ Both Apple and Google now summarize email for the reader. This changes which par
 
 - Say the one thing that matters in the first two lines of live text. A summary can only work with the text it can read.
 - Don't hide the offer, the date or the action inside an image.
+- State dates, amounts and deadlines in plain text, such as "Order ships 14 December". These are the facts a to-do list or summary pulls out.
 - Keep writing preview text, but don't count on it being shown. In Apple Mail, a summary can take its place.
 - Use one clear call to action. A summary of three competing asks helps no one.
 
@@ -131,7 +152,7 @@ A single column that reads well on a phone is still the safest layout. The trend
 
 Web designers want to use the layout tools they use on websites. In email, caniemail now shows them working in most clients, with one big exception.
 
-**Support today.** caniemail rates both `display:flex` and `display:grid` at 82.93%. Grid works in Apple Mail, Gmail on the web, Outlook for Mac, Outlook.com, the Outlook apps, Yahoo Mail and Samsung Email. In the Gmail apps it works only with Google accounts (tested March 2026). Classic Outlook for Windows and Windows Mail don't support either.
+**Support today.** caniemail rates both `display:flex` and `display:grid` at 82.93%. Grid works in Apple Mail, Gmail on the web, Outlook for Mac, Outlook.com, the Outlook apps, Yahoo Mail and Samsung Email. In the Gmail apps it works only with Google accounts (caniemail's entry for the apps is dated March 2026). Classic Outlook for Windows and Windows Mail don't support either.
 
 **What to do.** Use flex or grid only where a stacked fallback is fine, for example a row of product cards that can collapse into a column. Keep the main structure in tables.
 
@@ -143,15 +164,17 @@ BIMI, Brand Indicators for Message Identification, lets mail clients show your l
 
 ![Google Workspace Admin Help page Set up BIMI, saying Gmail shows a checkmark next to senders verified with a VMC.](/guides/email-design-trends-2027/gmail-bimi.jpg "Google Workspace Admin Help, Set up BIMI, 26 November 2026")
 
-**What Gmail requires.** Google's [Set up BIMI](https://support.google.com/a/answer/10911320) page says:
+**What Gmail requires.** Google's [Set up BIMI](https://knowledge.workspace.google.com/admin/security/set-up-bimi) page, last updated on 3 December 2026, says:
 
 - You need a Verified Mark Certificate (VMC) or a Common Mark Certificate (CMC) from a certificate authority.
 - A VMC needs a trademarked logo. Google says the trademark process can take 6 to 12 months.
 - DMARC must be set to `p=quarantine` or `p=reject`, with `pct=100`. A policy of `p=none` doesn't work.
 - In Gmail, a checkmark appears next to senders verified with a VMC.
-- The logo must be an SVG file.
+- The logo must be an SVG file of at least 96 by 96 pixels. Google recommends a square, a solid background and a file of 32 KB or less.
+- Gmail supports BIMI only with PEM files, which combine the SVG with the VMC or CMC.
+- After you add the BIMI DNS record, the logo can take up to 48 hours to appear.
 
-**Where logos show.** The [BIMI Group's page](https://bimigroup.org/where-is-my-bimi-logo-displayed/), last revised in 2022, lists Apple, Gmail, Yahoo, Fastmail, La Poste and others as showing BIMI logos in an open message. Each provider decides where, and can refuse to show a logo.
+**Where logos show.** The [BIMI Group's page](https://bimigroup.org/where-is-my-bimi-logo-displayed/), last revised in 2022, lists Apple, Gmail, Yahoo, Fastmail, La Poste and others as showing BIMI logos in an open message. Each provider decides where, and can refuse to show a logo. Apple's [BIMI page](https://developer.apple.com/support/bimi) says Apple Mail supports BIMI from iOS 16, iPadOS 16 and macOS Ventura 13, and that the logo shows only when the mail provider has verified the evidence document and added the required headers.
 
 **Verdict:** worth it if your DMARC policy is already at quarantine or reject. If not, start with DMARC. It protects your domain whether or not you ever add a logo.
 
@@ -162,6 +185,13 @@ Unsubscribing used to be a footer link and nothing more. For bulk senders it is 
 ![Google's Email sender guidelines, section Make it easy to unsubscribe, requiring one-click unsubscribe for senders of more than 5,000 messages a day.](/guides/email-design-trends-2027/gmail-one-click-unsubscribe.jpg "Gmail Help, Email sender guidelines, 26 November 2026")
 
 **What Gmail requires.** Google's [Email sender guidelines](https://support.google.com/a/answer/81126) say that if you send more than 5,000 messages a day, your marketing and subscribed messages must support one-click unsubscribe. That means two headers, `List-Unsubscribe-Post: List-Unsubscribe=One-Click` and `List-Unsubscribe`, as defined in RFC 8058. The same page asks senders to keep their spam rate in Postmaster Tools below 0.10% and never reach 0.30%.
+
+**Outlook.com.** Microsoft's [post on high-volume senders](https://techcommunity.microsoft.com/blog/outlook/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730) applies to domains that send more than 5,000 emails a day to Outlook.com, Hotmail.com and Live.com. SPF and DKIM must pass, and DMARC must be published at p=none or stricter and align with SPF or DKIM. Effective 5 May 2025, non-compliant mail goes to the Junk folder, with rejection to follow on a date Microsoft had not announced when the post was last updated (30 April 2025). Microsoft's rules do not mention one-click unsubscribe.
+
+| Provider | Volume it applies to | Authentication | Unsubscribe | Source |
+| --- | --- | --- | --- | --- |
+| Gmail | More than 5,000 messages a day, from 1 February 2024 | SPF or DKIM for all senders. DMARC for bulk senders (p=none is allowed) | One-click for marketing and subscribed mail | [Google](https://support.google.com/a/answer/81126) |
+| Outlook.com | More than 5,000 emails a day | SPF and DKIM must pass. DMARC at p=none or stricter, aligned | Not part of the rules | [Microsoft](https://techcommunity.microsoft.com/blog/outlook/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730) |
 
 **The design side.** Google's page says letting people opt out can improve open rates, click-through rates and sending efficiency, and it suggests letting recipients choose which lists they leave. So put a plain, readable unsubscribe link in the footer, with a "manage preferences" link next to it. Don't shrink it or hide it in pale grey text.
 
@@ -187,12 +217,12 @@ Interactive email (carousels, tabs, forms inside the message) has been "next yea
 
 **Support today.**
 
-- **AMP for Email** scores 16.28% on caniemail. Gmail and Yahoo Mail support it. Apple Mail, Outlook and Samsung Email don't.
-- **`:checked` tricks** (CSS tabs and toggles) score 41.47%. They work in Apple Mail, Yahoo Mail and Samsung Email, but not in Gmail or classic Outlook.
-- **CSS `animation`** works only in Apple Mail and Samsung Email, in tests updated in April 2026.
+- **AMP for Email** scores 16.28% on caniemail, from a test dated 31 March 2020. Gmail (web and apps), Yahoo Mail and Mail.ru support it. Apple Mail, Outlook and Samsung Email don't.
+- **`:checked` tricks** (CSS tabs and toggles) score 41.47%. They work in Apple Mail, Yahoo Mail, AOL, Fastmail and Samsung Email, but not in Gmail or classic Outlook.
+- **CSS `animation`** works only in Apple Mail and Samsung Email, in a test dated 7 April 2026.
 - **Animated GIF** plays almost everywhere. The exception is classic Outlook for Windows: caniemail notes that versions 2007 to 2016 don't play the animation, and that Outlook 2019 with an Office 365 account plays it three times, then stops.
 
-A newer image detail: caniemail's September 2026 tests show that Gmail now displays linked SVG images, but converts them to PNG.
+A newer image detail: caniemail's 16 September 2026 test of the SVG image format lists Gmail as partial. Linked SVG images show, but Gmail converts them to PNG, and Outlook, Apple Mail and Yahoo Mail support the format.
 
 **Verdict:** mostly skip. If you want motion, use a short GIF whose first frame works on its own. Keep AMP for cases where Gmail and Yahoo Mail make up most of your list and the interaction is worth the extra build.
 
@@ -216,7 +246,7 @@ A newer image detail: caniemail's September 2026 tests show that Gmail now displ
 
 Support tables tell you what should happen. A real render tells you what does. Send the email to a preview tool and look at it in the clients your readers use, in light and dark mode.
 
-[Unspam](https://unspam.email/) shows previews in more than 60 clients and devices, dark mode included, and also runs spam tests. Device previews cost $0.10 each, with a $5 monthly minimum. For bigger teams, [Litmus vs Email on Acid](/guides/litmus-vs-email-on-acid/) compares the two larger tools, which cover more clients.
+[Unspam](https://unspam.email/) shows previews in 55+ clients and devices, dark mode included, and also runs spam tests. Its pricing page, read on 10 December 2026, lists a free plan with 3 device previews and 5 spam tests a month and 14 days of data retention. One preview is one render on one device, so a test on 15 devices uses 15 previews, and the free allowance runs out fast. It lists no per-preview price for paid use: rates drop as volume grows. For bigger teams, [Litmus vs Email on Acid](/guides/litmus-vs-email-on-acid/) compares the two larger tools, which cover more clients.
 
 ## FAQ
 
@@ -230,15 +260,15 @@ No. caniemail lists `@media (prefers-color-scheme)` and the `color-scheme` prope
 
 ### Can I stop designing for classic Outlook in 2027?
 
-Not yet. Microsoft says existing installs of classic Outlook for Windows are supported until at least 2029, and it will give at least 12 months' notice before each migration stage. Keep table-based layouts.
+Not yet. Microsoft says existing installs of classic Outlook for Windows are supported until at least 2029, and it will give administrators at least 12 months' notice before the cutover stage. It recommends starting the opt-out stage in March 2027. Keep table-based layouts.
 
 ### Do AI summaries replace preview text?
 
-In Apple Mail, they can. Apple's guide says a short summary appears under each email in the inbox when Apple Intelligence is on, unless the reader turns summary previews off. The Gmail app shows Gemini summary cards at the top of longer threads. Write preview text anyway, and put the main point in the first lines of the email.
+In Apple Mail, they can. Apple's guide says a short summary appears under each email in the inbox when Apple Intelligence is on, unless the reader turns summary previews off. Gmail shows AI summaries of long conversations, which Google rolled out from January 2026. Write preview text anyway, and put the main point in the first lines of the email.
 
 ### Is AMP for Email worth it in 2027?
 
-For most senders, no. caniemail lists AMP as supported only in Gmail and Yahoo Mail, with an estimated support of 16.28%. Every other reader sees the HTML fallback, so you build the email twice.
+For most senders, no. caniemail lists AMP as supported only in Gmail, Yahoo Mail and Mail.ru, with an estimated support of 16.28%. Every other reader sees the HTML fallback, so you build the email twice.
 
 ### Do I need BIMI?
 

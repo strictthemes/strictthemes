@@ -3,16 +3,18 @@ title: A pricing page from one prompt, in three themes
 description: The same request, "a pricing page", in three Strict themes. What the prompt says, what it produces, what was measured, and how to run it in your own project.
 kind: Worked example
 date: 2026-11-13
-checked: 2026-11-13
+checked: 2026-12-10
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
+
+**Quick answer:** To get a pricing page that follows a design, install a theme with `npx shadcn@latest add https://strictthemes.com/r/strict-one.json`, give your coding agent the theme's pricing prompt, then run `npx @strictthemes/check --dist dist`. In the three themes below, the pages measured 6,687, 5,093 and 4,399 values with 100% on the theme and 0 errors. The shadcn CLI's `add` command takes a name, a URL or a local path, per its documentation.
 
 Ask a coding agent for "a pricing page" and you get the pricing page: three cards, the middle one lifted and glowing, a purple button, check marks in green circles. It is not wrong. It is the average of every pricing page the model has seen, and yours now looks like everyone's.
 
 Two things change that. A theme decides the values: which colors, which text sizes, which spacing steps. A page prompt decides the rest: what the sections are, how they are laid out, and which token goes where. This guide shows both at work on one page type in three themes, with the measurements, so you can judge whether the approach is worth using and run it yourself.
 
-## The three pages
+## What do the three pricing pages look like?
 
 Each of the 23 Strict themes has five page prompts. We take three themes whose prompts include a page about what something costs:
 
@@ -32,7 +34,7 @@ The word counts are of the prompt as the site serves it, counted with `curl -s <
 
 The third page is the one to look at. Solace has no "recommended plan", because its prompt was written for someone who charges by the session. The same request, "what does it cost", gets a different page because the theme knows who it is for.
 
-## What a page prompt contains
+## What does a page prompt contain?
 
 Open one: [the Strict One pricing prompt](/themes/strict-one/prompts/pricing.md). It has five parts.
 
@@ -52,7 +54,7 @@ Three things in it do most of the work.
 
 **It knows where the stock components break the theme.** For example: "The stock `Accordion` is off the type scale. Pass `items-center gap-4 rounded-none py-4 font-sans text-body font-medium` in the trigger's `className`." Lines like this come from measuring test builds: the stock accordion sets a text size of its own, and Strict One has no such size. A prompt written from memory would not have them.
 
-## What was measured
+## What was measured on the three pages?
 
 Every example page on the site was checked with Strict Check, and the result is kept beside it. For these three:
 
@@ -80,7 +82,7 @@ Now read across. Not one page has a sixth text size or a stray padding. That is 
 
 For comparison, when we measured the home pages of three public sites while testing the [generator](/guides/design-md-from-your-site/), one of them used 12 text sizes and 23 spacing values on a single page.
 
-## Light, dark and a phone
+## Does it work in light mode, dark mode and on a phone?
 
 No page has a `dark:` color class in its code. The prompt forbids them: "Because every color comes from a semantic class, this needs no extra code." The theme's colors change under the `dark` class and the page follows.
 
@@ -88,7 +90,7 @@ No page has a `dark:` color class in its code. The prompt forbids them: "Because
 
 ![The Primer plans page at phone width: the three plans stacked in one column, each with its price, features and a full-width button.](/guides/pricing-page-three-themes/primer-phone.png "Primer at 375px: the plans stack, nothing scrolls sideways")
 
-## Run it in your project
+## How do I run it in my project?
 
 You need a project with shadcn set up. A new one from the shadcn CLI works.
 
@@ -128,15 +130,39 @@ The last line of the report starts with `Passed` or `Failed`. If it failed, give
 
 The check measures values. It does not know whether the page is good. Open it at phone width, tab through it with the keyboard, switch the billing period, read the copy. The prompt's own list under "Check before you finish" is a fair review list for you as well.
 
-## What this does not give you
+## What does this not give you?
 
 - **Your page.** The samples are a made-up spreadsheet product, a made-up course site and a made-up therapist. The layout is the theme's; the content has to be yours.
 - **A guarantee on a different model or tool.** A prompt is text, and tools read text differently. The prompts are kept to what has been run and measured; they have not been run in every coding tool.
 - **A page type that is not there.** Each theme has five prompts. For a sixth kind of page, the theme's skill and its `DESIGN.md` still hold the values, but the layout is yours to describe.
 - **Taste.** A page can follow every rule and still be dull. The rules remove the common ways of looking generated. They do not add an idea.
 
+## FAQ
+
+### How do I get a coding agent to build a pricing page that matches my design?
+
+Give it two things: a theme or `DESIGN.md` that fixes the values, and a page prompt that says what the sections are and which class goes where. Then run Strict Check on the build so the result is measured, not eyeballed.
+
+### What is in a page prompt?
+
+Five parts: before you start, the theme in short, the page section by section, rules, and a check before you finish. The table above shows an example line from each.
+
+### Which themes have a pricing page prompt?
+
+Strict One (Pricing, 6,440 words), Primer (Plans, 8,012 words) and Solace (Fees, 8,907 words). Each of the 23 themes has five page prompts.
+
+### Does a page prompt work in any coding tool?
+
+It is plain text, so any tool can read it, but it has not been run in every tool. An agent connected to the themes' MCP server at `https://mcp.strictthemes.com/mcp` can fetch it itself.
+
+### Will the page pass Strict Check on the first run?
+
+All three example pages did: 100% of their measured values on the theme, with 0 errors and 0 warnings. Your page will carry your own copy and content, so run the check on it.
+
 ## Next
 
 - [All 23 themes](/themes/), each with its five page prompts and what each produces.
 - [AI slop in UI: the tells, and how to check for them](/guides/ai-slop-ui-tells/): what the prompts are steering away from.
+- [Install a shadcn theme](/guides/install-a-shadcn-theme/): what step 1 changes in your files.
+- [Dark mode with tokens in Tailwind 4](/guides/dark-mode-with-tokens-tailwind-4/): why the pages needed no `dark:` classes.
 - [Keep an agent on your design: Strict Check in CI](/guides/strict-check-in-ci/): run the same check on every pull request.
