@@ -4,6 +4,15 @@ import { CHECK_DOCS_URL, MCP_URL, NPM_URL, REPO_URL } from "@/lib/brand"
 import { kitBlocks, SITE_URL, themes } from "@/lib/themes"
 
 // A plain-text map of the site for coding agents.
+
+// The guides, grouped by kind. A guide whose kind is in no group goes in the last one.
+const KNOWN = ["How to", "Worked example", "Explained", "Review", "Roundup"]
+const GUIDE_SECTIONS: { heading: string; kinds: string[] }[] = [
+  { heading: "Guides: how to", kinds: ["How to", "Worked example"] },
+  { heading: "Guides: tools explained", kinds: ["Explained", "Review"] },
+  { heading: "Guides: alternatives compared", kinds: ["Roundup"] },
+  { heading: "Guides: pricing", kinds: ["Pricing", ...new Set(guides.map((guide) => guide.kind).filter((kind) => kind !== "Pricing" && !KNOWN.includes(kind)))] },
+]
 export const GET: APIRoute = () => {
   const lines = [
     "# Strict",
@@ -48,8 +57,21 @@ export const GET: APIRoute = () => {
     "",
     "## Guides",
     "",
-    ...guides.map((guide) => `- [${guide.title}](${SITE_URL}${guideUrls(guide.slug).markdown}): ${guide.description}`),
+    `- [All guides](${SITE_URL}/guides/): ${guides.length} guides, the newest first, twenty a page. Every guide is also a Markdown file, linked below by kind, with the day its facts were last checked.`,
     "",
+    ...GUIDE_SECTIONS.flatMap(({ heading, kinds }) => {
+      const inSection = guides.filter((guide) => kinds.includes(guide.kind))
+      return inSection.length === 0
+        ? []
+        : [
+            `## ${heading}`,
+            "",
+            ...inSection.map(
+              (guide) => `- [${guide.title}](${SITE_URL}${guideUrls(guide.slug).markdown}): ${guide.description} Last checked ${guide.checked}.`
+            ),
+            "",
+          ]
+    }),
     "## Tools",
     "",
     `- [MCP server for the themes](${MCP_URL}): connect an MCP client to this address (Streamable HTTP, no key) to list the themes, get a theme's DESIGN.md and install command, and fetch a page prompt. Its tools are \`list_themes\`, \`get_theme\`, \`list_prompts\` and \`get_prompt\`.`,
