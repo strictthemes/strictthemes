@@ -11,7 +11,7 @@ If your cold emails or Outlook sends are going to spam, check four things in ord
 
 A lot of cold email advice answers "my emails go to spam" with "buy a warmup tool." Warmup helps a new domain build sending history. It does nothing for a broken DKIM record, a blacklisted IP or a link to a domain with a bad reputation. This guide finds the cause first, then matches a tool to it.
 
-We read every price below on each vendor's own pricing page on 24 November 2026 and re-read them on 10 December 2026. Changed since the first read: Unspam's pricing page no longer lists per-test rates, and MailReach's page now shows a slider with $19.50 a mailbox at a multi-mailbox count, so we could not confirm a single-mailbox price. Image captions keep their 24 November dates. We compare what vendors publish, not test results.
+We read every price below on each vendor's own pricing page on 24 November 2026 and re-read them on 10 December 2026. Changed since the first read: MailReach's page now shows a slider with $19.50 a mailbox at a multi-mailbox count, so we could not confirm a single-mailbox price. Image captions keep their 24 November dates. We compare what vendors publish, not test results.
 
 ## TL;DR
 
@@ -90,7 +90,7 @@ Microsoft's Postmaster policies state that servers sending to Outlook.com must h
 
 | Problem | Type of tool | Options | Price as published |
 | --- | --- | --- | --- |
-| Don't know where mail lands | Seed inbox placement test | Unspam, GlockApps | Unspam: free plan with 3 inbox placements a month, then pay per test above a $5 monthly minimum (rates not listed on 10 December). GlockApps: free plan with 2 spam test credits, paid from $59 a month billed yearly |
+| Don't know where mail lands | Seed inbox placement test | Unspam, GlockApps | Unspam: free plan with 3 inbox placements a month, then pay per test above a $5 monthly minimum ($0.50 per placement). GlockApps: free plan with 2 spam test credits, paid from $59 a month billed yearly |
 | Quick free check of one email | Single-message spam score | mail-tester.com | 3 free tests in any 24 hours, then paid test packs |
 | DNS records and blacklists | Lookup and monitoring tools | MxToolbox | Free lookups, and a free plan with weekly blacklist monitoring for 1 domain. Delivery Center is $129 a month, Plus is $399 |
 | New mailbox with no history | Warmup | MailReach | €25 per mailbox a month on 24 November (not reconfirmed), 20% less billed yearly |
@@ -105,9 +105,9 @@ A placement test sends your real message to seed inboxes across Gmail, Outlook, 
 
 ![Unspam's pricing page, with a free plan of 21 tests a month including 3 inbox placements.](/guides/cold-email-spam-checklist/unspam.jpg "Unspam's pricing page, 24 November 2026")
 
-The free plan includes 21 tests a month: 5 spam tests, 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps, with 14-day data retention. The Custom plan is pay per test above a $5 monthly minimum, with rates that drop as you grow, and email verification from $6.40 per 1,000 addresses. On 24 November we read $0.50 per inbox placement and $0.18 per spam test, but the page no longer lists per-test rates, so ask before budgeting on those. For hands-on help, Unspam works with [Email Industries' deliverability consultants](https://unspam.email/email-deliverability), who start with a consultation call and an audit, then help with fixes such as IP warmup and list hygiene. Consulting is quoted on that call.
+The free plan includes 5 spam tests a day, plus 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps a month, with 14-day data retention. The Custom plan is pay per test above a $5 monthly minimum, with rates that drop as you grow, and email verification from $6.40 per 1,000 addresses. On 18 December the page listed $0.50 per inbox placement and $0.18 per spam test. For hands-on help, Unspam works with [Email Industries' deliverability consultants](https://unspam.email/email-deliverability), who start with a consultation call and an audit, then help with fixes such as IP warmup and list hygiene. Consulting is quoted on that call.
 
-We put it first because one test covers most of the checklist above: placement, content, blacklists and the authentication records Gmail and Outlook ask for, plus reverse DNS and list-unsubscribe. It is priced per test rather than as a monthly bundle, and the free plan is enough to try it. Its per-test rates are not published on the pricing page, which makes it harder to budget than a fixed plan.
+We put it first because one test covers most of the checklist above: placement, content, blacklists and the authentication records Gmail and Outlook ask for, plus reverse DNS and list-unsubscribe. It is priced per test rather than as a monthly bundle, and the free plan is enough to try it. Its pricing page lists a rate for each kind of test, with a calculator for a monthly mix.
 
 What it does not do: it does not warm up mailboxes or send your cold email, so it does not replace a warmup tool or a sending platform. If you want a large monthly allowance of tests bundled with DMARC and uptime monitoring, GlockApps' plans may suit you better.
 

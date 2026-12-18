@@ -9,7 +9,7 @@ author: andrian
 
 Email warm-up and inbox placement testing are often sold together, but they do different jobs. A warm-up tool sends and engages with email from your mailbox so it builds a sending history. A placement test sends one real message to a list of test inboxes and tells you which folder each copy landed in. One acts on your reputation. The other measures where you stand.
 
-This guide compares six warm-up tools and shows where a placement test fits. We read every price below on each vendor's own pricing page on 20 November 2026 and re-read them on 10 December 2026. Nothing changed for Warmy, Instantly, InboxAlly or Folderly. lemlist's page showed the same amounts in dollars where we saw euros before, and we could not confirm MailReach's single-mailbox price or Unspam's per-test rates (details below). Image captions keep their 20 November dates. We compare what vendors publish, not results.
+This guide compares six warm-up tools and shows where a placement test fits. We read every price below on each vendor's own pricing page on 20 November 2026 and re-read them on 10 December 2026. Nothing changed for Warmy, Instantly, InboxAlly or Folderly. lemlist's page showed the same amounts in dollars where we saw euros before, and we could not confirm MailReach's single-mailbox price (details below). Image captions keep their 20 November dates. We compare what vendors publish, not results.
 
 ## TL;DR
 
@@ -121,11 +121,11 @@ What it does not do: pricing is spread across several products, so it is harder 
 
 ### Unspam: a test, not a warm-up tool
 
-[Unspam](https://unspam.email/) does not warm up mailboxes. It measures. You send your real campaign to its seed list across Gmail, Outlook, Yahoo and more, and it reports where each copy landed. It also scores the message against spam signals and renders it in more than 60 email clients.
+[Unspam](https://unspam.email/) does not warm up mailboxes. It measures. You send your real campaign to its seed list across Gmail, Outlook, Yahoo and more, and it reports where each copy landed. It also scores the message against spam signals and renders it in 55+ email clients and devices.
 
 ![Unspam's pricing page, with the free plan at $0 a month and 21 tests included.](/guides/email-warm-up-tools/unspam.jpg "Unspam's pricing page, 20 November 2026")
 
-The Free plan is $0 and includes 21 tests a month: 5 spam tests, 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps. The Custom plan is pay per test above a $5 monthly minimum, and rates drop as you grow. On 20 November the page priced a default mix of 25 tests at $6.40 a month, with $0.50 for an inbox placement and $0.18 for a spam test. On 10 December it listed only the $5 minimum and $6.40 per 1,000 for email verification, so confirm the per-test rates before budgeting. We could not reconfirm the DMARC monitoring price (free for the first domain, $6 for each extra, on 20 November).
+The Free plan is $0 and includes 5 spam tests a day, plus 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps a month. The Custom plan is pay per test above a $5 monthly minimum, and rates drop as you grow. On 20 November the page priced a default mix of 25 tests at $6.40 a month, with $0.50 for an inbox placement and $0.18 for a spam test. On 18 December it listed the same $0.50 and $0.18 rates, and DMARC monitoring free for the first domain and $6 for each extra.
 
 What it does not do: it does not warm up mailboxes, send conversations or repair a reputation. It tells you where you land, so you can decide whether a warm-up tool is needed. For how it works with a sender, see [Resend pricing in 2027](/guides/resend-pricing/).
 

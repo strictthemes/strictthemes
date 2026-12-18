@@ -18,7 +18,7 @@ This guide compares six email verifiers on what they do with catch-all addresses
 - **Best for Google and Microsoft domains: Bouncer.** It says it resolves catch-alls on Google and Microsoft infrastructure. Unknown results are free.
 - **Best for scoring the catch-alls you keep: ZeroBounce.** It returns a `catch-all` status and can score those addresses with its AI Scoring, at one more credit each.
 - **Kickbox and Emailable** flag accept-all addresses clearly, and refund unknown results, but don't claim to resolve them.
-- **Unspam** flags catch-alls and is cheap per check, but a catch-all result uses a credit and it doesn't try to resolve it. It is the better pick if you also test inbox placement.
+- **Unspam** flags catch-alls and costs $6.40 per 1,000 at 1,000 a month, falling to $2.58 at 100,000, but a catch-all result uses a credit and it doesn't try to resolve it. It is the better pick if you also test inbox placement.
 
 ## What a catch-all domain is, and why verifiers struggle
 
@@ -36,12 +36,12 @@ What verifiers do about it:
 
 | Tool | What it does with catch-alls | Charged for catch-all or unknown? | Price per 1,000 | Free to start |
 | --- | --- | --- | --- | --- |
-| MillionVerifier | Resolves up to 40%, by its own figure | Unresolved catch-alls and unknowns are free | $3.90 (10,000 for $39), down to $1.78 (50,000 for $89) | 100 credits |
+| MillionVerifier | Resolves up to 40%, by its own figure | Unresolved catch-alls and unknowns are free | $3.90 (10,000 for $39), down to $0.44 (1 million for $449) | 100 credits |
 | Bouncer | Resolves catch-alls on Google and Microsoft infrastructure, by its own description | Unknowns are free | $6 (10,000 for $60) | 100 credits |
 | ZeroBounce | `catch-all` status, plus AI Scoring at 1 credit per address | Unknowns are free | $9.90 on ZeroBounce ONE (10,000 for $99 a month) | 100 credits a month |
 | Kickbox | Labels accept-all addresses as Risky | Unknowns are refunded | $7 (10,000 for $70) | 100 verifications |
 | Emailable | Accept-all detection flag | Unknowns and duplicates are refunded | $7.60 (5,000 for $38) | 250 credits |
-| Unspam | Labels catch-alls as Risky | Unknowns are free. Risky results use a credit | $6.40 on the Custom plan | 10 single checks a day |
+| Unspam | Labels catch-alls as Risky | Unknowns are free. Risky results use a credit | $4.24 (10,000 a month for $42.40 on the Custom plan) | 10 single checks a day |
 
 ## 1. MillionVerifier: best for resolving catch-alls
 
@@ -107,7 +107,7 @@ What verifiers do about it:
 
 **What you pay for:** one credit per verification. Duplicates and unknown results are refunded to your balance when the list finishes.
 
-**Pricing:** 5,000 credits cost $38 ($0.0076 each), the minimum purchase and the only pack price the page lists. We have also seen the same amount in euros, on 25 November and 18 December, so the currency follows the visitor. A new account includes 250 free credits.
+**Pricing:** 5,000 credits cost $38 ($0.0076 each), the minimum purchase. The calculator goes up to 1 million; in euros, as our browser showed it on 18 December, 10,000 cost €60 and 100,000 cost €420. We have seen the same 5,000 price in both dollars and euros, so the currency follows the visitor. A new account includes 250 free credits.
 
 **Limitations:** it detects accept-all addresses but doesn't claim to resolve them.
 

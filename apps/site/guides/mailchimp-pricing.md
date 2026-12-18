@@ -80,11 +80,11 @@ Mailchimp's case is its tools: automation, templates, AI help and 300+ integrati
 
 Mailchimp's reports show opens, clicks, bounces and unsubscribes. A delivered email was accepted by the receiving server, which does not tell you whether Gmail put it in the inbox, the promotions tab or spam. For that you need an inbox placement test.
 
-[Unspam](https://unspam.email/) runs that test. You send your real campaign from Mailchimp to a seed list of inboxes at Gmail, Outlook, Yahoo and others, and it reports where each copy landed. It also scores the message against spam signals, including your domain's SPF, DKIM and DMARC records, and renders it in 60+ email clients and devices.
+[Unspam](https://unspam.email/) runs that test. You send your real campaign from Mailchimp to a seed list of inboxes at Gmail, Outlook, Yahoo and others, and it reports where each copy landed. It also scores the message against spam signals, including your domain's SPF, DKIM and DMARC records, and renders it in 55+ email clients and devices.
 
 ![Unspam's pricing page, headed Plans that scale with your sending, with the No account and Free plans.](/guides/mailchimp-pricing/unspam.jpg "Unspam's pricing page, 18 November 2026")
 
-The free plan gives 21 tests a month, including 3 inbox placements and 5 spam tests. After that, the Custom plan is pay per test from a $5 monthly minimum: $0.50 an inbox placement and $0.18 a spam test. Its API and MCP server, so a test can run from CI or a coding agent, need the Custom plan.
+The free plan gives 5 spam tests a day and 3 inbox placements a month. After that, the Custom plan is pay per test from a $5 monthly minimum: $0.50 an inbox placement and $0.18 a spam test. Its API and MCP server, so a test can run from CI or a coding agent, need the Custom plan.
 
 What it does not do: it does not send your campaigns, warm up a domain or fix a blocklisting. It finds the problem; you fix it.
 

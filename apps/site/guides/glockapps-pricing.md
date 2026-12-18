@@ -115,7 +115,7 @@ The two tests are not identical. GlockApps doesn't publish its seed list size on
 
 ![Unspam's pricing page, with the No account and Free plans, the Free plan including 21 tests a month.](/guides/glockapps-pricing/unspam.jpg "Unspam's pricing page, 25 November 2026")
 
-**Pricing:** the free plan includes 21 tests a month: 5 spam tests, 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps. The Custom plan charges $0.50 per inbox placement and $0.18 per spam test, from a $5 monthly minimum, with rates that drop as volume grows. Every paid plan has a 14-day refund.
+**Pricing:** the free plan includes 5 spam tests a day, plus 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps a month. The Custom plan charges $0.50 per inbox placement and $0.18 per spam test, from a $5 monthly minimum, with rates that drop as volume grows. Its pricing FAQ says payments are final, with no money-back guarantee.
 
 **Limitations:** no uptime monitors. DMARC monitoring, the API and the MCP server need the Custom plan. Check that its 7 providers include the ones your list uses.
 
