@@ -154,7 +154,7 @@ We looked at what a developer adding verification to an app needs to know:
 
 ### What is the cheapest email verification API?
 
-At volume, MillionVerifier: $39 for 10,000, $89 for 50,000 and $449 for 1 million, with credits that never expire. The cheapest one-time pack of 1,000 checks is $8, at Bouncer and NeverBounce. Unspam's monthly allowance of 1,000 checks on its Custom plan is $6.40.
+At volume, MillionVerifier: $39 for 10,000, $89 for 50,000 and $449 for 1 million, with credits that never expire. The cheapest one-time pack of 1,000 checks is $8, at Bouncer and NeverBounce. Unspam's monthly allowance on its Custom plan is $6.40 for 1,000 checks and $258 for 100,000 ($2.58 per 1,000), which at 100,000 is cheaper than Bouncer's $400 pack or Kickbox's $500.
 
 ### Do email verification APIs charge for unknown results?
 

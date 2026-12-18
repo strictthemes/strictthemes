@@ -158,4 +158,4 @@ It varies. MillionVerifier says it doesn't charge for catch-alls it can't resolv
 
 ### What is the cheapest email verifier for large lists?
 
-Of the six here, MillionVerifier: $39 for 10,000 credits, $89 for 50,000, or 1 million for $449. Bouncer is next, at $400 for 100,000.
+Of the six here, MillionVerifier: $39 for 10,000 credits, $89 for 50,000, or 1 million for $449. For 100,000 checks, Unspam is next, at $258 a month ($2.58 per 1,000) on its Custom plan, then Bouncer at $400 and Kickbox at $500 for a one-time pack.
