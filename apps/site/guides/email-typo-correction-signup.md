@@ -323,6 +323,12 @@ Mailcheck has no runtime dependencies and makes no network requests, and its REA
 - **Trusting an MX check alone.** `gmai.com` had working mail servers on 18 December 2026. A typo can pass every domain check.
 - **Never updating the domain list.** Look at which domains your signups use, and add the common ones.
 
+## Related guides
+
+- [How to block disposable emails on signup forms](/guides/block-disposable-emails-signup-forms/)
+- [How to stop bot signups on forms](/guides/stop-bot-signups-forms/)
+- [How to check if an email address exists without sending mail](/guides/check-if-email-exists/)
+
 ## FAQ
 
 ### How do I fix gmial.com and other email typos at signup?

@@ -143,6 +143,13 @@ We looked at what a developer adding verification to an app needs to know:
 - **EU hosting:** Bouncer (EU data storage) or ZeroBounce (EU endpoint). Kickbox says it verifies in both the US and the EU.
 - **Just trying it out:** Emailable's 250 free credits are the largest stated one-time free allowance here. ZeroBounce gives 100 a month, and Unspam gives 10 a day without an account.
 
+## Related guides
+
+- [How to check if an email address exists without sending mail](/guides/check-if-email-exists/)
+- [How to clean an email list before a campaign](/guides/email-list-hygiene/)
+- [How to block disposable emails on signup forms](/guides/block-disposable-emails-signup-forms/)
+- [How to fix email typos at signup](/guides/email-typo-correction-signup/)
+
 ## FAQ
 
 ### What is the cheapest email verification API?

@@ -213,6 +213,12 @@ To keep throwaway addresses out at signup, before you ever need to verify them, 
 | Learning how SMTP works | Run the conversation from a server where port 25 is open, against a domain you control |
 | Many addresses from your own server | Don't. It is slow, often blocked, and risks your sending IP |
 
+## Related guides
+
+- [Best email verification APIs in 2027](/guides/email-verification-apis/)
+- [How to clean an email list before a campaign](/guides/email-list-hygiene/)
+- [Role-based email addresses: should you send to them?](/guides/role-based-email-addresses/)
+
 ## FAQ
 
 ### Can I check if an email exists without sending an email?

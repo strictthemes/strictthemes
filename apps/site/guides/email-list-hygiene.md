@@ -155,6 +155,13 @@ A list you mail weekly gets cleaned by its own bounces and unsubscribes. A list 
 - **Warming a cold list by sending to all of it at once.** Send to engaged subscribers first. See [email warm-up tools](/guides/email-warm-up-tools/) if the domain is new.
 - **Cleaning once and forgetting.** Make verification and the sunset policy part of every campaign.
 
+## Related guides
+
+- [Role-based email addresses: should you send to them?](/guides/role-based-email-addresses/)
+- [How to check if an email address exists without sending mail](/guides/check-if-email-exists/)
+- [Best email verification APIs in 2027](/guides/email-verification-apis/)
+- [How to block disposable emails on signup forms](/guides/block-disposable-emails-signup-forms/)
+
 ## FAQ
 
 ### What is email list hygiene?

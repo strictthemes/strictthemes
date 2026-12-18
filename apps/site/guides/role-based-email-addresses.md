@@ -135,6 +135,12 @@ Take `abuse@`, `postmaster@`, `noreply@`, `no-reply@`, `unsubscribe@` and simila
 | Role segment has high complaints or bounces | Complaints rise after each send | Pause the segment, re-confirm, then remove the ones that don't reply. |
 | Verifier says role-based and catch-all | `info@` on an accept-all domain | Review. Keep only if there is consent. |
 
+## Related guides
+
+- [How to clean an email list before a campaign](/guides/email-list-hygiene/)
+- [How to check if an email address exists without sending mail](/guides/check-if-email-exists/)
+- [Best email verification APIs in 2027](/guides/email-verification-apis/)
+
 ## FAQ
 
 ### Are role-based email addresses bad for deliverability?
