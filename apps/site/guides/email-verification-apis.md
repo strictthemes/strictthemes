@@ -126,7 +126,7 @@ We looked at what a developer adding verification to an app needs to know:
 
 ![Unspam's pricing page with the Custom plan set to 10,000 email verifications a month, at $4.24 per 1,000 instead of $6.40, for $42.40 a month.](/guides/email-verification-apis/unspam-pricing.jpg "Unspam's pricing page, 18 December 2026")
 
-**Pricing:** the API and list verification come with the [Custom plan](https://unspam.email/pricing), from a $5 monthly minimum. A monthly allowance costs $6.40 per 1,000 at 1,000 a month, $4.24 per 1,000 at 10,000 a month ($42.40), and $1.89 per 1,000 at 200,000 a month. One-time top-up credits cost $8.00 per 1,000 at 1,000 and $5.30 per 1,000 at 10,000; they need an active Custom plan and never expire.
+**Pricing:** the API and list verification come with the [Custom plan](https://unspam.email/pricing), from a $5 monthly minimum. A monthly allowance costs $6.40 per 1,000 at 1,000 a month, $4.24 per 1,000 at 10,000 a month ($42.40), $2.58 per 1,000 at 100,000 a month ($258), and $1.89 per 1,000 at 200,000 a month. One-time top-up credits cost $8.00 per 1,000 at 1,000 and $5.30 per 1,000 at 10,000; they need an active Custom plan and never expire.
 
 **What you pay for:** each unique address with a definitive result (deliverable, risky, disposable or undeliverable) uses one credit. Duplicates, malformed addresses and unknown results are free. Yahoo and AOL accept every address during a mailbox check, so they come back as "can't be verified" and aren't charged.
 
@@ -139,7 +139,7 @@ We looked at what a developer adding verification to an app needs to know:
 - **Real-time check inside a signup form:** Kickbox, Bouncer or ZeroBounce. All three document a synchronous endpoint and a timeout you control. Set the timeout low (a few seconds) and let the signup through if the check times out, so a slow mail server doesn't block a real person. Emailable works too, but leave its accept-all check off for speed.
 - **Bulk list cleaning:** MillionVerifier for price, Emailable for its stated speed, or Unspam if you already use it for deliverability tests and want verification on the same bill.
 - **Checks after signup, before the first send:** Unspam's async API fits here: start a check when the account is created and act on the result before your welcome sequence or first campaign.
-- **Cheapest at volume:** MillionVerifier, at $449 for 1 million. At 200,000 a month, Unspam's allowance is $1.89 per 1,000.
+- **Cheapest at volume:** MillionVerifier, at $149 for 100,000 and $449 for 1 million. At 100,000 a month, Unspam's allowance is $258 ($2.58 per 1,000), against $400 at Bouncer and $500 at Kickbox for a one-time pack of 100,000.
 - **EU hosting:** Bouncer (EU data storage) or ZeroBounce (EU endpoint). Kickbox says it verifies in both the US and the EU.
 - **Just trying it out:** Emailable's 250 free credits are the largest stated one-time free allowance here. ZeroBounce gives 100 a month, and Unspam gives 10 a day without an account.
 
