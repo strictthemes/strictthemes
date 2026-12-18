@@ -3,13 +3,13 @@ title: "Best email verifiers for catch-all domains in 2027"
 description: Six email verifiers compared on how they handle catch-all (accept-all) domains, whether you pay for addresses they can't confirm, and what 1,000 checks cost.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2026-12-18
 author: andrian
 ---
 
 Some mail servers say yes to every address on their domain. Ask about `jane@example.com` or `zzz123@example.com`, and the answer is the same: accepted. These are catch-all, or accept-all, domains. They are common at companies, which makes them a problem for anyone verifying a B2B list.
 
-This guide compares six email verifiers on what they do with catch-all addresses, whether they charge for results they can't confirm, and what 1,000 checks cost. We read every price and feature on each vendor's own pages on 25 November 2026 and re-read them on 10 December 2026. The one change: Emailable now shows its prices in US dollars ($38 for 5,000 credits), where we saw euros before. Kickbox's pricing page would not load on 10 December, so its prices are from 25 November.
+This guide compares six email verifiers on what they do with catch-all addresses, whether they charge for results they can't confirm, and what 1,000 checks cost. We read every price and feature on each vendor's own pages on 25 November 2026 and re-read them on 10 and 18 December 2026. The changes on 18 December: MillionVerifier now lists a smaller pack, 10,000 credits for $39, and Bouncer now lists 100 free credits for new accounts. Emailable's prices follow the visitor's currency: we have seen both $38 and €38 for 5,000 credits.
 
 ## TL;DR
 
@@ -36,8 +36,8 @@ What verifiers do about it:
 
 | Tool | What it does with catch-alls | Charged for catch-all or unknown? | Price per 1,000 | Free to start |
 | --- | --- | --- | --- | --- |
-| MillionVerifier | Resolves up to 40%, by its own figure | Unresolved catch-alls and unknowns are free | $1.78 (50,000 for $89) | 100 credits |
-| Bouncer | Resolves catch-alls on Google and Microsoft infrastructure, by its own description | Unknowns are free | $6 (10,000 for $60) | Not listed |
+| MillionVerifier | Resolves up to 40%, by its own figure | Unresolved catch-alls and unknowns are free | $3.90 (10,000 for $39), down to $1.78 (50,000 for $89) | 100 credits |
+| Bouncer | Resolves catch-alls on Google and Microsoft infrastructure, by its own description | Unknowns are free | $6 (10,000 for $60) | 100 credits |
 | ZeroBounce | `catch-all` status, plus AI Scoring at 1 credit per address | Unknowns are free | $9.90 on ZeroBounce ONE (10,000 for $99 a month) | 100 credits a month |
 | Kickbox | Labels accept-all addresses as Risky | Unknowns are refunded | $7 (10,000 for $70) | 100 verifications |
 | Emailable | Accept-all detection flag | Unknowns and duplicates are refunded | $7.60 (5,000 for $38) | 250 credits |
@@ -51,7 +51,7 @@ What verifiers do about it:
 
 **What you pay for:** one standard credit per address, with no extra fee for catch-all resolution. Its FAQ says it doesn't charge for "Unknown" or unresolved "Catch-All" results.
 
-**Pricing:** credits never expire. Its home page lists $89 for 50,000 credits ($0.00178 each) and 1 million for $449. A free account comes with 100 credits. It offers a money-back guarantee.
+**Pricing:** credits never expire. Its smallest pack is 10,000 credits for $39 ($3.90 per 1,000). Its home page also lists $89 for 50,000 credits ($1.78 per 1,000) and 1 million for $449. A free account comes with 100 credits. It offers a money-back guarantee.
 
 **Limitations:** the 30% to 40% recovery rate is MillionVerifier's own figure, and it doesn't say how it gets there. Resolved addresses go straight into the valid and invalid columns, so you can't see which ones were catch-alls.
 
@@ -65,9 +65,9 @@ What verifiers do about it:
 
 **What you pay for:** its pricing page says it never charges for duplicates or "unknown" results. It doesn't say whether a catch-all it can't resolve uses a credit.
 
-**Pricing:** pay as you go from 1,000 credits for $8. 10,000 cost $60, 100,000 cost $400, and 1 million cost $2,000. Credits never expire. It also sells monthly subscriptions.
+**Pricing:** pay as you go from 1,000 credits for $8. 10,000 cost $60, 100,000 cost $400, and 1 million cost $2,000. Credits never expire, and new accounts get 100 free credits. It also sells monthly subscriptions.
 
-**Limitations:** resolution covers domains hosted by Google and Microsoft, by its own description. Catch-alls on other mail servers are flagged. Free credits aren't listed on its pricing page.
+**Limitations:** resolution covers domains hosted by Google and Microsoft, by its own description. Catch-alls on other mail servers are flagged.
 
 **Good for:** lists of companies on Google Workspace or Microsoft 365, which covers many B2B contacts.
 
@@ -107,7 +107,7 @@ What verifiers do about it:
 
 **What you pay for:** one credit per verification. Duplicates and unknown results are refunded to your balance when the list finishes.
 
-**Pricing:** 5,000 credits cost $38 ($0.0076 each), the minimum purchase and the only pack price the page lists. We saw the same amount in euros on 25 November, so the currency follows the visitor. A new account includes 250 free credits.
+**Pricing:** 5,000 credits cost $38 ($0.0076 each), the minimum purchase and the only pack price the page lists. We have also seen the same amount in euros, on 25 November and 18 December, so the currency follows the visitor. A new account includes 250 free credits.
 
 **Limitations:** it detects accept-all addresses but doesn't claim to resolve them.
 
@@ -136,6 +136,8 @@ What verifiers do about it:
 
 Whatever you pick, treat unresolved catch-alls with care. Send to them in small batches, or after your engaged contacts, and watch the bounce rate.
 
+To compare these verifiers as APIs, on price per 1,000 and real-time checks, see [the best email verification APIs in 2027](/guides/email-verification-apis/). To keep a list clean between sends, see [how to clean an email list before a campaign](/guides/email-list-hygiene/).
+
 ## FAQ
 
 ### What is a catch-all email address?
@@ -156,4 +158,4 @@ It varies. MillionVerifier says it doesn't charge for catch-alls it can't resolv
 
 ### What is the cheapest email verifier for large lists?
 
-Of the six here, MillionVerifier: $89 for 50,000 credits, or 1 million for $449. Bouncer is next, at $400 for 100,000.
+Of the six here, MillionVerifier: $39 for 10,000 credits, $89 for 50,000, or 1 million for $449. Bouncer is next, at $400 for 100,000.
