@@ -196,7 +196,7 @@ An email verifier runs all of the layers above from servers set up for it, and h
 - **Single checks:** 10 a day free, with no sign-up. You can paste up to 5 addresses at a time.
 - **Lists:** with an account, upload a CSV or TXT file of up to 100,000 rows. Duplicates, malformed addresses, disposable domains and likely typos are counted before any credit is used.
 - **What is charged:** each unique address with a definitive result (deliverable, risky, disposable or undeliverable) uses 1 credit. Duplicates, malformed addresses and unknown results are free. Yahoo and AOL addresses come back as can't be verified and aren't charged.
-- **Price:** list verification comes with the Custom plan. On the pricing page, rates start at $8.00 per 1,000 and fall with volume; with 200,000 verifications a month, monthly billing, it showed $1.89 per 1,000.
+- **Price:** list verification comes with the Custom plan. On the pricing page, a monthly allowance starts at $6.40 per 1,000 and falls with volume: $2.58 per 1,000 at 100,000 a month ($258), and $1.89 per 1,000 at 200,000 a month, on monthly billing.
 - **API:** on the Custom plan, a REST API and an MCP server verify one address or a list of up to 100,000. You start a check and collect the result when it is done.
 
 What it does not do: it doesn't try to resolve catch-all addresses into valid or invalid, and a catch-all result uses a credit. The FAQ on the page also says it does not flag spam traps, because a trap accepts mail like any ordinary mailbox.

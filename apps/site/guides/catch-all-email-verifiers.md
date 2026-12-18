@@ -121,7 +121,7 @@ What verifiers do about it:
 
 **What you pay for:** duplicates, malformed addresses and unknown results are not charged. Risky results, catch-alls included, use a credit, as its example list shows.
 
-**Pricing:** 10 single checks a day are free with no sign-up. List verification comes with the Custom plan, from a $5 monthly minimum, at $6.40 per 1,000.
+**Pricing:** 10 single checks a day are free with no sign-up. List verification comes with the Custom plan, from a $5 monthly minimum, at $6.40 per 1,000 for 1,000 a month. The rate drops with volume: 100,000 a month cost $258, or $2.58 per 1,000.
 
 **Limitations:** it doesn't try to resolve catch-alls. A list must have at most 100,000 rows. Verification needs the paid Custom plan.
 
