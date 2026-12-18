@@ -22,7 +22,7 @@ In practice, that last step is the hard part. Most cloud servers can't open port
 
 ## Layer 1: Check the syntax
 
-Start with the cheap check. An address needs one `@`, a local part before it and a domain after it. The domain needs at least one dot and only valid characters. Length limits apply too: RFC 5321 allows up to 64 characters before the @ and 254 in total for a usable address.
+Start with the cheap check. An address needs one `@`, a local part before it and a domain after it. The domain needs at least one dot and only valid characters. Length limits apply too: RFC 5321 limits the part before the @ to 64 characters and the whole path to 256, which leaves 254 for the address itself.
 
 Don't write a long regular expression that tries to follow every rule in the standard. A simple test for `something@something.something` catches typing mistakes, and the next layers catch the rest. Do trim spaces and lowercase the domain before you go on.
 
@@ -171,7 +171,7 @@ Even with port 25 open, big mailbox providers look at who is asking. A home IP a
 
 ### Greylisting says "try later"
 
-Some servers turn away every unknown sender the first time with a temporary error. [RFC 6647](https://www.rfc-editor.org/rfc/rfc6647) describes this as greylisting and recommends a `450` reply, or `421` to close the connection. A real mail server retries later and gets through. A quick check doesn't retry, so it gets no answer. The honest result is "unknown, retry later", not "invalid".
+Some servers turn away every unknown sender the first time with a temporary error. [RFC 6647](https://www.rfc-editor.org/rfc/rfc6647) describes this as greylisting. It names a `450` reply, or `421` to close the connection, as the only reasonable choices. A real mail server retries later and gets through. A quick check doesn't retry, so it gets no answer. The honest result is "unknown, retry later", not "invalid".
 
 ### Catch-all domains say yes to everything
 

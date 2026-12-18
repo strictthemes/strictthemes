@@ -53,7 +53,7 @@ MailReach's FAQ says the first warm-up phase should last at least 14 days, with 
 | --- | --- | --- | --- | --- |
 | MailReach | Warm-up and tests | No | €25 | 20 |
 | Warmup Inbox | Warm-up | Free plan (15 warm-up emails a week) and 7-day trial | $19 (Basic), or $15 billed yearly | None listed |
-| Unspam | Tests only | Free plan | Not applicable | 3 placements and 5 spam tests free a month |
+| Unspam | Tests only | Free plan | Not applicable | 3 placements a month and 5 spam tests a day free |
 | Mailwarm | Warm-up with expert calls | No | $79, or $69 billed yearly | None listed |
 | Warmy | Warm-up and tests | 7-day trial | From $49 | Shared allowance, not published |
 | GlockApps | Tests and monitoring | Free plan | Not applicable | Plan-based |
@@ -85,7 +85,7 @@ The prices are in different currencies, so check the rate on the day.
 
 ![Unspam's pricing page, with the No account and Free plans, the Free plan including 21 tests a month.](/guides/mailreach-alternatives/unspam.jpg "Unspam's pricing page, 25 November 2026")
 
-**Pricing:** the free plan includes 21 tests a month: 5 spam tests, 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps. The Custom plan is pay per test from a $5 monthly minimum: $0.50 per inbox placement and $0.18 per spam test. Rates drop as volume grows, and every paid plan has a 14-day refund. Scheduled tests, the API and the MCP server need the Custom plan.
+**Pricing:** the free plan includes 5 spam tests a day, plus 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps a month. The Custom plan is pay per test from a $5 monthly minimum: $0.50 per inbox placement and $0.18 per spam test. Rates drop as volume grows. Its pricing FAQ says payments are final, with no money-back guarantee. Scheduled tests, the API and the MCP server need the Custom plan.
 
 **Limitations:** no warm-up. Tests are one at a time or scheduled, not continuous monitoring of every send.
 

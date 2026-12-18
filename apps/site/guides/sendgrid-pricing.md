@@ -103,11 +103,11 @@ So SendGrid is cheap at 50,000 and 100,000 emails, and Amazon SES is cheaper sti
 
 SendGrid's activity feed shows whether an email was delivered, bounced or marked as spam. Delivered means the receiving server accepted it. It does not tell you whether Gmail put it in the inbox, the promotions tab or spam. For that you need an inbox placement test.
 
-[Unspam](https://unspam.email/) runs that test. You send your real email from SendGrid to a seed list of inboxes at Gmail, Outlook, Yahoo and others, and it reports where each copy landed. It also scores the message against spam signals, including your domain's SPF, DKIM and DMARC records, and renders it in 60+ email clients and devices.
+[Unspam](https://unspam.email/) runs that test. You send your real email from SendGrid to a seed list of inboxes at Gmail, Outlook, Yahoo and others, and it reports where each copy landed. It also scores the message against spam signals, including your domain's SPF, DKIM and DMARC records, and renders it in 55+ email clients and devices.
 
 ![Unspam's pricing page, headed Plans that scale with your sending, with the No account and Free plans.](/guides/sendgrid-pricing/unspam.jpg "Unspam's pricing page, 18 November 2026")
 
-The free plan gives 21 tests a month, including 3 inbox placements and 5 spam tests. After that, the Custom plan is pay per test from a $5 monthly minimum: $0.50 an inbox placement and $0.18 a spam test. Its API and MCP server, so a test can run from CI or a coding agent, need the Custom plan.
+The free plan gives 5 spam tests a day and 3 inbox placements a month. After that, the Custom plan is pay per test from a $5 monthly minimum: $0.50 an inbox placement and $0.18 a spam test. Its API and MCP server, so a test can run from CI or a coding agent, need the Custom plan.
 
 What it does not do: it is not a sandbox for development email, and it does not warm up a domain or fix a blocklisting. It finds the problem; you fix it. For tools that catch email while you build, see [Mailtrap alternatives in 2027](/guides/mailtrap-alternatives/).
 

@@ -179,10 +179,14 @@ const LIST_URL =
 let disposable = new Set();
 
 export async function loadDisposable() {
-  const res = await fetch(LIST_URL);
-  if (!res.ok) return; // keep the old list
-  const next = new Set((await res.text()).split("\n").map((d) => d.trim()).filter(Boolean));
-  if (next.size > 10000) disposable = next;
+  try {
+    const res = await fetch(LIST_URL);
+    if (!res.ok) return; // keep the old list
+    const next = new Set((await res.text()).split("\n").map((d) => d.trim()).filter(Boolean));
+    if (next.size > 10000) disposable = next;
+  } catch {
+    // network error: keep the old list
+  }
 }
 
 function isDisposable(email) {
@@ -255,7 +259,7 @@ export async function verifyTurnstile(token, ip) {
 
 ![The reCAPTCHA pricing table on Google Cloud, showing Essentials free up to 10,000 assessments, Premium with an $8 flat fee from 10,001 to 100,000 assessments, and Enterprise at $1 per 1,000.](/guides/stop-bot-signups-forms/recaptcha-pricing.jpg "reCAPTCHA pricing on Google Cloud, 18 December 2026")
 
-reCAPTCHA is now sold as part of Google Cloud, and only the first 10,000 checks a month are free. Google's [pricing table](https://cloud.google.com/security/products/recaptcha) lists three tiers:
+reCAPTCHA is now sold as part of Google Cloud Fraud Defense, and only the first 10,000 checks a month are free. Google's [pricing table](https://cloud.google.com/security/products/recaptcha) lists three tiers:
 
 - **Essentials:** free up to 10,000 assessments a month.
 - **Premium:** needs a billing account in Google Cloud. The first 10,000 assessments are free, 10,001 to 100,000 cost a flat $8, and above 100,000 it is $1 per 1,000.
@@ -263,11 +267,11 @@ reCAPTCHA is now sold as part of Google Cloud, and only the first 10,000 checks 
 
 The 10,000 free assessments count across your whole organization, all sites and accounts together.
 
-[reCAPTCHA v3](https://developers.google.com/recaptcha/docs/v3) never shows a challenge. It returns a score from 0.0 (very likely a bot) to 1.0 (very likely a person), and Google suggests a threshold of 0.5 to start. You decide what to do with a low score, such as asking for email confirmation instead of blocking. Google marks that v3 page as deprecated and points to its Google Cloud documentation.
+[reCAPTCHA v3](https://developers.google.com/recaptcha/docs/v3) never shows a challenge. It returns a score from 0.0 (very likely a bot) to 1.0 (very likely a person), and Google suggests a threshold of 0.5 to start. You decide what to do with a low score, such as asking for email confirmation instead of blocking. Google marks that v3 page as deprecated and points to its Google Cloud Fraud Defense documentation.
 
 ### hCaptcha
 
-[hCaptcha's plans](https://www.hcaptcha.com/plans) start with Basic, free up to 10,000 requests a month. Pro costs $99 a month billed yearly, or $139 billed monthly, with 100,000 evaluations a month included and $0.99 per 1,000 after that. Pro adds a 99.9% passive mode, in which hCaptcha says fewer than 0.1% of real users see a challenge, plus an invisible mode and custom themes. Enterprise, priced through sales, adds risk scores and a fully passive mode. The low-friction modes are not part of Basic.
+[hCaptcha's plans](https://www.hcaptcha.com/plans) start with Basic, free up to 10,000 requests a month. [Pro](https://www.hcaptcha.com/pro) costs $99 a month billed yearly, or $139 billed monthly, with 100,000 evaluations a month included and $0.99 per 1,000 after that. Pro adds a 99.9% passive mode, in which hCaptcha says fewer than 0.1% of real users see a challenge, and custom themes. Invisible mode, with no checkbox, works on every plan, Basic included, by hCaptcha's docs, though its Pro page also lists it. Enterprise, priced through sales, adds risk scores and a fully passive mode.
 
 ### Friendly Captcha
 
@@ -283,7 +287,7 @@ The 10,000 free assessments count across your whole organization, all sites and 
 | --- | --- | --- | --- | --- |
 | Cloudflare Turnstile | Unlimited challenges, up to 20 widgets | Enterprise, through sales | Says it never harvests data for ad retargeting | Only in Managed mode, and only for risky visitors |
 | Google reCAPTCHA | 10,000 assessments a month per organization | $8 flat to 100,000, then $1 per 1,000 | Google script on your page. Premium needs a Google Cloud billing account | v3: never, it returns a score |
-| hCaptcha | 10,000 requests a month | Pro $99 a month yearly, $139 monthly | Says it complies with GDPR, CCPA, LGPD and PIPL | Low-friction modes start at Pro. In 99.9% passive mode, under 0.1% of users see a challenge |
+| hCaptcha | 10,000 requests a month | Pro $99 a month yearly, $139 monthly | Says it complies with GDPR, CCPA, LGPD and PIPL | Invisible mode on all plans. In Pro's 99.9% passive mode, under 0.1% of users see a challenge |
 | Friendly Captcha | Non-commercial, 1,000 requests a month | From €9 a month | No cookies, no personal data stored, by its own description | No image tasks, fully automated |
 | ALTCHA | Open-source widget, self-hosted | Cloud from €47 a month | No cookies or tracking, self-hosting possible | No, except a check for visitors that look automated on Cloud |
 

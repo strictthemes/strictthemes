@@ -51,7 +51,7 @@ Every sandbox plan includes an HTML check, a spam analysis, a blacklist report, 
 | Mailpit | Sandbox | Free, self-hosted | No paid plan | Local development |
 | Mailosaur | Sandbox | 14-day trial | $20 a month, billed yearly | Automated end-to-end tests |
 | Ethereal | Sandbox | Free | No paid plan | Quick tests from Node |
-| Unspam | Pre-send inbox placement | 21 tests a month | $5 monthly minimum, pay per test | Checking real inboxes before a send |
+| Unspam | Pre-send inbox placement | 5 spam tests a day, 3 placements a month | $5 monthly minimum, pay per test | Checking real inboxes before a send |
 | MailSlurp | Sandbox and inbox placement | Free plan (250 emails received) | $19.99 a month | Test API plus placement in one bill |
 | Postmark | Sending | 100 emails a month | $15 a month | Transactional email |
 | Resend | Sending | 3,000 emails a month | $20 a month | A free tier you can ship on |
@@ -98,13 +98,13 @@ Every sandbox plan includes an HTML check, a spam analysis, a blacklist report, 
 
 ### 4. Unspam: best for checking inbox placement before a send
 
-[Unspam](https://unspam.email/) does what a sandbox cannot. It sends your real email to a seed list of inboxes at Gmail, Outlook, Yahoo and others, then reports where each copy landed: inbox, promotions, spam or missing. It also scores a message against spam signals, including SPF, DKIM and DMARC authentication, renders previews in 60+ email clients and devices, takes screenshots, and draws an attention heatmap. It has a REST API and an MCP server, so a test can run from your CI or from a coding agent. For warm-up tools, which are a different job, see [email warm-up tools in 2027](/guides/email-warm-up-tools/).
+[Unspam](https://unspam.email/) does what a sandbox cannot. It sends your real email to a seed list of inboxes at Gmail, Outlook, Yahoo and others, then reports where each copy landed: inbox, promotions, spam or missing. It also scores a message against spam signals, including SPF, DKIM and DMARC authentication, renders previews in 55+ email clients and devices, takes screenshots, and draws an attention heatmap. It has a REST API and an MCP server, so a test can run from your CI or from a coding agent. For warm-up tools, which are a different job, see [email warm-up tools in 2027](/guides/email-warm-up-tools/).
 
 ![Unspam's pricing page, headed Plans that scale with your sending, with the No account and Free plans.](/guides/mailtrap-alternatives/unspam.jpg "Unspam's pricing page, 18 November 2026")
 
-**Pricing:** without an account you get 3 spam tests, 2 inbox placements and 1 device preview a month. The free plan gives 21 tests a month: 5 spam tests, 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps. The Custom plan is pay per test from a $5 monthly minimum: $0.18 a spam test, $0.50 an inbox placement and $0.10 a device preview. Annual billing takes 15% off, and every paid plan has a 14-day refund.
+**Pricing:** without an account you get 3 spam tests a day, plus 2 inbox placements and 1 device preview a month. The free plan gives 5 spam tests a day, plus 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps a month. The Custom plan is pay per test from a $5 monthly minimum: $0.18 a spam test, $0.50 an inbox placement and $0.10 a device preview. Annual billing takes 15% off. The pricing FAQ says payments are final, with no money-back guarantee.
 
-**Limitations:** it is not a sandbox. It tests email you are about to send for real, not mail from your local app. The API, the MCP server and DMARC monitoring need the Custom plan. It finds problems but does not warm up a sender or fix a blocklisting. And the largest preview tools cover more clients than its 60+.
+**Limitations:** it is not a sandbox. It tests email you are about to send for real, not mail from your local app. The API, the MCP server and DMARC monitoring need the Custom plan. It finds problems but does not warm up a sender or fix a blocklisting. And the largest preview tools cover more clients than its 55+.
 
 **Good for:** developers who already have a sandbox and want to know, before a launch or a big send, whether their email reaches the inbox.
 

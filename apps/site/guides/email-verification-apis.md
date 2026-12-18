@@ -14,8 +14,8 @@ We read every price, free allowance and API detail below on each vendor's own pr
 ## TL;DR
 
 - **Cheapest at volume: MillionVerifier.** $3.90 per 1,000 in its smallest pack (10,000 for $39), down to $0.44 per 1,000 at 1 million. Credits never expire.
-- **Cheapest one-time pack of 1,000: Bouncer or NeverBounce.** Both sell 1,000 checks for $8. NeverBounce's credits expire after 12 months; Bouncer's don't. Unspam's monthly allowance of 1,000 on its Custom plan is $6.40.
-- **Best for a check inside a signup form: Kickbox, Bouncer or ZeroBounce.** Each has a documented synchronous endpoint with a timeout you set.
+- **Cheapest one-time pack of 1,000: Bouncer or NeverBounce.** Both sell 1,000 checks for $8. NeverBounce's credits expire after 12 months; Bouncer's don't. Unspam's one-time top-up of 1,000 is also $8, but needs an active Custom plan, and its monthly allowance of 1,000 is $6.40.
+- **For a check inside a signup form: Kickbox, Bouncer, ZeroBounce, NeverBounce or MillionVerifier.** Each has a documented synchronous endpoint with a timeout you set.
 - **Best for EU data: Bouncer or ZeroBounce.** Bouncer says it stores data in the EU. ZeroBounce has a separate EU API endpoint.
 - **Unknown results are free at almost all of them.** Bouncer, ZeroBounce, Kickbox, Emailable, MillionVerifier and Unspam all say so. NeverBounce and Abstract API don't say on the pages we read.
 - **Unspam's API is asynchronous.** It suits list cleaning and checks after signup more than blocking an address while the visitor waits.
@@ -29,7 +29,7 @@ We read every price, free allowance and API detail below on each vendor's own pr
 | ZeroBounce | $39 (smallest pack is 2,000) | $129 pack, or $99 a month on ZeroBounce ONE | 100 a month | Yes, timeout 3 to 60 s | Yes, 200 per batch call, plus file API | Free | 13 languages |
 | Kickbox | $10 pack | $70 pack | 100 | Yes, timeout 6 s default | Yes, up to 1 million per batch | Refunded | Node.js, PHP, Python, Ruby |
 | Emailable | $38 or €38 (smallest pack is 5,000) | €60 pack (shown to us in euros) | 250 credits | Yes, timeout 5 s default | Yes, up to 50,000 per batch | Refunded | Ruby, Node.js, Python, CLI |
-| NeverBounce | $8 pack | $50 pack, or $49 a month on Growth | Free test credits, amount not stated | Yes | Yes, async jobs | Not stated | Code samples only |
+| NeverBounce | $8 pack | $50 pack, or $49 a month on Growth | Free test credits, amount not stated | Yes, timeout you set | Yes, async jobs | Not stated | PHP, Ruby, Node.js, Python, Go, .NET, Java |
 | Abstract API | $19 a month (5,000 a month) | $39 a month (15,000 a month) | 100 requests | Yes, 3 requests a second | Bulk CSV upload on paid plans | Not stated | None listed |
 | Unspam | $6.40 a month on the Custom plan | $42.40 a month on the Custom plan | 10 a day, no sign-up | No, async only | Yes, up to 100,000 per list | Free | None listed, OpenAPI document |
 
@@ -94,7 +94,7 @@ We looked at what a developer adding verification to an app needs to know:
 
 ## 5. Emailable: bulk speed and a 250-credit trial
 
-[Emailable](https://emailable.com/pricing/) sells a minimum of 5,000 credits. The currency follows the visitor: one read of the page showed $38 for 5,000, and our browser showed €38 for 5,000 and €60 for 10,000. Its monthly option is $32.30 for 5,000 credits. New accounts get 250 free credits. Credits never expire, and credits spent on unknown results and duplicates come back when a list finishes.
+[Emailable](https://emailable.com/pricing/) sells a minimum of 5,000 credits. The currency follows the visitor: one read of the page showed $38 for 5,000, and our browser showed €38 for 5,000 and €60 for 10,000. Its monthly option is 32.30 for 5,000 credits, in the same currency. New accounts get 250 free credits. Credits never expire, and credits spent on unknown results and duplicates come back when a list finishes.
 
 **API:** the [verify endpoint](https://emailable.com/docs/api/emails/) takes a `timeout` from 2 to 10 seconds, 5 by default. A batch endpoint takes up to 50,000 addresses. Its pricing page says it typically processes 10,000 addresses in under 3 minutes. Client libraries cover Ruby, Node.js and Python, plus a command-line tool.
 
@@ -102,15 +102,15 @@ We looked at what a developer adding verification to an app needs to know:
 
 **What it doesn't do:** there is no pack under 5,000.
 
-## 6. NeverBounce: $8 to start, cheapest pay-as-you-go at 10,000 after MillionVerifier
+## 6. NeverBounce: $8 to start, $50 for 10,000
 
 [NeverBounce](https://neverbounce.com/pricing) sells pay-as-you-go credits from 1,000 for $8. 10,000 cost $50. Credits expire 12 months after purchase. Its Growth plan is $49 a month for up to 10,000. It offers free test credits but doesn't say how many.
 
 ![NeverBounce's pricing page, with Pay as you go at $50 for 10,000 credits, the Growth plan at $49 a month, and a note that credits expire 12 months after purchase.](/guides/email-verification-apis/neverbounce-pricing.jpg "NeverBounce's pricing page, 18 December 2026")
 
-**API:** the [single check endpoint](https://developers.neverbounce.com/reference/single-check) returns `valid`, `invalid`, `disposable`, `catchall` or `unknown`, and takes a `timeout` in seconds. A jobs endpoint verifies lists asynchronously. The docs show code samples in PHP, Node.js, Python, Go, Ruby, C# and Java.
+**API:** the [single check endpoint](https://developers.neverbounce.com/reference/single-check) returns `valid`, `invalid`, `disposable`, `catchall` or `unknown`, and takes a `timeout` in seconds. A jobs endpoint verifies lists asynchronously. Its docs link official API wrappers for PHP, Ruby, Node.js, Python, Go, .NET and Java, and a JavaScript widget for forms.
 
-**What it doesn't do:** the pages we read don't say whether unknown results are charged, or name official SDKs. Pay-as-you-go credits expire.
+**What it doesn't do:** the pages we read don't say whether unknown results are charged. Pay-as-you-go credits expire.
 
 ## 7. Abstract API: monthly plans with a speed claim
 
@@ -136,10 +136,10 @@ We looked at what a developer adding verification to an app needs to know:
 
 ## Which should you choose?
 
-- **Real-time check inside a signup form:** Kickbox, Bouncer or ZeroBounce. All three document a synchronous endpoint and a timeout you control. Set the timeout low (a few seconds) and let the signup through if the check times out, so a slow mail server doesn't block a real person. Emailable works too, but leave its accept-all check off for speed.
+- **Real-time check inside a signup form:** Kickbox, Bouncer, ZeroBounce, NeverBounce or MillionVerifier. All document a synchronous endpoint and a timeout you control. Set the timeout low (a few seconds) and let the signup through if the check times out, so a slow mail server doesn't block a real person. Emailable works too, but leave its accept-all check off for speed.
 - **Bulk list cleaning:** MillionVerifier for price, Emailable for its stated speed, or Unspam if you already use it for deliverability tests and want verification on the same bill.
 - **Checks after signup, before the first send:** Unspam's async API fits here: start a check when the account is created and act on the result before your welcome sequence or first campaign.
-- **Cheapest at volume:** MillionVerifier, at $149 for 100,000 and $449 for 1 million. At 100,000 a month, Unspam's allowance is $258 ($2.58 per 1,000), against $400 at Bouncer and $500 at Kickbox for a one-time pack of 100,000.
+- **Cheapest at volume:** MillionVerifier, at $149 for 100,000 and $449 for 1 million. At 100,000 a month, Unspam's allowance is $258 ($2.58 per 1,000), against one-time packs of 100,000 at $400 at Bouncer and NeverBounce, $500 at Kickbox and $649 at ZeroBounce.
 - **EU hosting:** Bouncer (EU data storage) or ZeroBounce (EU endpoint). Kickbox says it verifies in both the US and the EU.
 - **Just trying it out:** Emailable's 250 free credits are the largest stated one-time free allowance here. ZeroBounce gives 100 a month, and Unspam gives 10 a day without an account.
 

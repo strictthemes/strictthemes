@@ -17,7 +17,7 @@ This guide compares the two, explains what the move to Mailgun Inspect means for
 - **Litmus has no public price.** It is sold as part of Validity Engage, which bundles previews with inbox placement testing, monitoring of sent emails, address validation and competitor research. You get a price on a sales call.
 - **Choose Litmus** if you want testing inside your ESP and are buying a full enterprise email platform anyway.
 - **Choose Mailgun Inspect** if you want a published price, API access on every plan and an accessibility audit.
-- **Consider Unspam** if you preview a few clients a few times a month or need to know whether the email reaches the inbox. It costs $0.10 per device preview, from a $5 monthly minimum, and rates drop as volume grows. On published prices it costs less than Inspect at every volume we priced, from 80 to 2,000 previews a month. It covers 60+ clients, against 100+ for the other two.
+- **Consider Unspam** if you preview a few clients a few times a month or need to know whether the email reaches the inbox. It costs $0.10 per device preview, from a $5 monthly minimum, and rates drop as volume grows. On published prices it costs less than Inspect at every volume we priced, from 80 to 2,000 previews a month. It covers 55+ clients and devices, against 100+ for the other two.
 
 ## Litmus vs Email on Acid at a glance
 
@@ -26,7 +26,7 @@ This guide compares the two, explains what the move to Mailgun Inspect means for
 | Sold as | Part of Validity Engage | Mailgun Inspect, part of Mailgun | Standalone |
 | Price | Not published. Contact sales | $99 a month (Basic), $199 a month (Premium) | Free plan, then pay per test from $5 a month |
 | Previews included | Set in your quote | 1,000 or 2,000 a month, then $0.15 each | 3 a month free, then $0.10 each |
-| Clients and devices | 100+, with dark mode | 100+, with dark mode | 60+, with dark mode |
+| Clients and devices | 100+, with dark mode | 100+, with dark mode | 55+, with dark mode |
 | Free trial | Not published | Trial with 1,000 previews | Free plan, no card |
 | Spam test | 25+ spam filters | Content spam checks on Premium and Contract | Yes, with SPF, DKIM, DMARC and blacklist checks |
 | Inbox placement test | In Validity Engage | No. Sold separately in Mailgun Optimize, from $49 a month | Yes, 10 seed mailboxes at 7 providers |
@@ -98,11 +98,11 @@ Extra previews cost $0.15 each on Basic and Premium. Each client or device in a 
 
 ## The third option: Unspam
 
-[Unspam](https://unspam.email/) is a smaller, pay-per-test tool. Its device previews cover 60+ real email clients and devices, including dark mode. It also sends your email to 10 seed mailboxes at 7 providers and reports where each copy landed: inbox, a tab, spam or missing. Mailgun Inspect doesn't include that, and with Litmus it comes only as part of Validity Engage. The spam test checks SPF, DKIM and DMARC, content, blacklists and HTML.
+[Unspam](https://unspam.email/) is a smaller, pay-per-test tool. Its device previews cover 55+ real email clients and devices, including dark mode. It also sends your email to 10 seed mailboxes at 7 providers and reports where each copy landed: inbox, a tab, spam or missing. Mailgun Inspect doesn't include that, and with Litmus it comes only as part of Validity Engage. The spam test checks SPF, DKIM and DMARC, content, blacklists and HTML.
 
 ![Unspam's pricing page, with the No account and Free plans, the Free plan including 21 tests a month.](/guides/litmus-vs-email-on-acid/unspam.jpg "Unspam's pricing page, 25 November 2026")
 
-**Pricing:** the free plan includes 21 tests a month. Three of them are device previews, and one preview is one render on one device. The Custom plan has no fixed allowance. You pay $0.10 per device preview, $0.18 per spam test and $0.50 per inbox placement, from a $5 monthly minimum. Rates drop as monthly volume grows, and every paid plan has a 14-day refund. The 13 renders on the newest devices, such as iPhone 18 Pro and New Outlook for Windows, need the Custom plan. So do the API and the MCP server.
+**Pricing:** the free plan includes 3 device previews a month, and one preview is one render on one device. It also gives 5 spam tests a day. The Custom plan has no fixed allowance. You pay $0.10 per device preview, $0.18 per spam test and $0.50 per inbox placement, from a $5 monthly minimum. Rates drop as monthly volume grows. The pricing FAQ says payments are final, with no money-back guarantee. The Custom plan adds 34 more preview devices, such as iPhone 18 Pro and Outlook for Microsoft 365 on Windows 11 and macOS. So do the API and the MCP server.
 
 **What it costs against Inspect:** we priced device previews alone in the calculator on Unspam's pricing page, against Inspect's published plans and its $0.15 overage. Unspam came out cheaper at every volume we tried. The gap is largest for small teams, and it narrows near 1,000 previews, where Inspect Basic's allowance is used in full. Inspect's Contract plan is priced on request, so we could not compare it.
 
@@ -113,7 +113,7 @@ Extra previews cost $0.15 each on Basic and Premium. Each client or device in a 
 | 1,000 previews | $81.50 | $99 (Basic) |
 | 2,000 previews | $156.50 | $199 (Premium, with the QA checks), or $249 on Basic with overage |
 
-**Limitations:** fewer clients, 60+ against 100+. No ESP extension, no pre-send checklist, no WCAG accessibility audit, and no monitoring of sent emails for rendering changes. The free plan's 3 previews are 3 renders in total, enough to try it but not to QA a campaign.
+**Limitations:** fewer clients, 55+ against 100+. No ESP extension, no pre-send checklist, no WCAG accessibility audit, and no monitoring of sent emails for rendering changes. The free plan's 3 previews are 3 renders in total, enough to try it but not to QA a campaign.
 
 **Good for:** small teams, freelancers and developers who test a handful of clients a few times a month, and anyone who also needs to know whether the email reaches the inbox, not only how it looks.
 
@@ -156,4 +156,4 @@ On Mailgun Inspect and Unspam, each client or device in a test is one preview. A
 
 ### What is the cheapest way to preview emails in Outlook and Gmail?
 
-If you only check a few clients, a pay-per-preview tool costs least. Unspam charges $0.10 per device, from a $5 monthly minimum, with 3 previews free each month. At 1,000 previews a month it is $81.50 against $99 for Mailgun Inspect Basic. Inspect covers more clients, 100+ against 60+, and includes accessibility, code, link and image checks on Premium.
+If you only check a few clients, a pay-per-preview tool costs least. Unspam charges $0.10 per device, from a $5 monthly minimum, with 3 previews free each month. At 1,000 previews a month it is $81.50 against $99 for Mailgun Inspect Basic. Inspect covers more clients, 100+ against 55+, and includes accessibility, code, link and image checks on Premium.

@@ -67,11 +67,15 @@ const LIST_URL =
 let blocked = new Set();
 
 async function loadList() {
-  const res = await fetch(LIST_URL);
-  if (!res.ok) return; // keep yesterday's list
-  const lines = (await res.text()).split("\n");
-  const next = new Set(lines.map((l) => l.trim().toLowerCase()).filter(Boolean));
-  if (next.size > 10000) blocked = next; // ignore a short or broken download
+  try {
+    const res = await fetch(LIST_URL);
+    if (!res.ok) return; // keep yesterday's list
+    const lines = (await res.text()).split("\n");
+    const next = new Set(lines.map((l) => l.trim().toLowerCase()).filter(Boolean));
+    if (next.size > 10000) blocked = next; // ignore a short or broken download
+  } catch {
+    // network error: keep yesterday's list
+  }
 }
 
 function isDisposable(email) {
@@ -100,8 +104,11 @@ blocked = set()
 
 def load_list():
     global blocked
-    with urllib.request.urlopen(LIST_URL, timeout=30) as res:
-        lines = res.read().decode().splitlines()
+    try:
+        with urllib.request.urlopen(LIST_URL, timeout=30) as res:
+            lines = res.read().decode().splitlines()
+    except OSError:  # network or HTTP error: keep yesterday's list
+        return
     nxt = {l.strip().lower() for l in lines if l.strip()}
     if len(nxt) > 10000:  # ignore a short or broken download
         blocked = nxt

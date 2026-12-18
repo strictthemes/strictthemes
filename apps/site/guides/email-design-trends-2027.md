@@ -246,7 +246,7 @@ A newer image detail: caniemail's 16 September 2026 test of the SVG image format
 
 Support tables tell you what should happen. A real render tells you what does. Send the email to a preview tool and look at it in the clients your readers use, in light and dark mode.
 
-[Unspam](https://unspam.email/) shows previews in 55+ clients and devices, dark mode included, and also runs spam tests. Its pricing page, read on 10 December 2026, lists a free plan with 3 device previews and 5 spam tests a month and 14 days of data retention. One preview is one render on one device, so a test on 15 devices uses 15 previews, and the free allowance runs out fast. It lists no per-preview price for paid use: rates drop as volume grows. For bigger teams, [Litmus vs Email on Acid](/guides/litmus-vs-email-on-acid/) compares the two larger tools, which cover more clients.
+[Unspam](https://unspam.email/) shows previews in 55+ clients and devices, dark mode included, and also runs spam tests. Its pricing page, read on 18 December 2026, lists a free plan with 3 device previews a month, 5 spam tests a day and 14 days of data retention. One preview is one render on one device, so a test on 15 devices uses 15 previews, and the free allowance runs out fast. On the Custom plan a preview costs $0.10, and rates drop as volume grows. For bigger teams, [Litmus vs Email on Acid](/guides/litmus-vs-email-on-acid/) compares the two larger tools, which cover more clients.
 
 ## FAQ
 

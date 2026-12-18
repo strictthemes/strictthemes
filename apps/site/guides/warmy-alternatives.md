@@ -135,7 +135,7 @@ Starter includes 1 expert call a month and Growth includes 4. Scale has calls on
 
 Warm-up builds a sending history. It does not tell you where your campaigns land. Before you cancel Warmy, run an inbox placement test on a real campaign, and run the same test a few weeks after you move. If placement drops, you know the change had an effect.
 
-[Unspam](https://unspam.email/) does this without a warm-up subscription. It sends your email to test mailboxes at Gmail, Outlook, Yahoo and other providers and reports whether each copy landed in the inbox, a tab or spam. Its free plan includes 3 placement tests a month. Beyond that, placement tests are pay per test from a $5 monthly minimum ($0.50 each when we read it on 25 November; the 10 December page lists no per-test rates). Unspam does not warm up mailboxes.
+[Unspam](https://unspam.email/) does this without a warm-up subscription. It sends your email to test mailboxes at Gmail, Outlook, Yahoo and other providers and reports whether each copy landed in the inbox, a tab or spam. Its free plan includes 3 placement tests a month. Beyond that, placement tests are pay per test from a $5 monthly minimum ($0.50 each, on the pricing page on 18 December). Unspam does not warm up mailboxes.
 
 ## Which Warmy alternative should you choose?
 
