@@ -156,6 +156,13 @@ Yahoo and AOL accept every address during a mailbox check, so no verifier can co
 - **Checking only in the browser.** It improves the message, but it doesn't stop anyone.
 - **Letting a failed download empty the list.** Keep the previous list if the new one fails to load or is much shorter, as in the code above.
 
+## Related guides
+
+- [How to stop bot signups on forms](/guides/stop-bot-signups-forms/)
+- [How to fix email typos at signup](/guides/email-typo-correction-signup/)
+- [Best email verification APIs in 2027](/guides/email-verification-apis/)
+- [How to clean an email list before a campaign](/guides/email-list-hygiene/)
+
 ## FAQ
 
 ### What is the best way to block disposable emails on a signup form?
