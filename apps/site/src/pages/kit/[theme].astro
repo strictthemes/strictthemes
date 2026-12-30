@@ -6,6 +6,7 @@ import type { GetStaticPaths } from "astro"
 import Command from "@/components/Command.astro"
 import Layout from "@/layouts/Base.astro"
 import { kitUrls, themes, type ThemeView } from "@/lib/themes"
+import { absoluteUrl, jsonLd, themeProduct } from "@/lib/schema"
 
 export const getStaticPaths: GetStaticPaths = () =>
   themes.map((theme) => ({ params: { theme: theme.slug }, props: { theme } }))
@@ -20,6 +21,14 @@ const widths = [
 ]
 const toggle =
   "label rounded-sm border border-foreground px-4 py-2 hover:bg-foreground hover:text-background focus-visible:outline-2 focus-visible:outline-ring aria-pressed:bg-foreground aria-pressed:text-background"
+
+// A page about the theme: its agent kit, which installs free with it.
+const pageData = jsonLd({
+  "@type": "WebPage",
+  name: `Agent kit in ${theme.name}`,
+  url: absoluteUrl(`/kit/${theme.slug}/`),
+  about: themeProduct(theme),
+})
 ---
 
 <Layout
@@ -27,12 +36,13 @@ const toggle =
   description={`A tool call, an approval, a streaming answer and its sources as React blocks, written out in the ${theme.name} theme and checked against it.`}
   theme={theme.slug}
 >
+  <script slot="head" type="application/ld+json" is:inline set:html={pageData} />
   <section class="border-b border-border">
     <div class="mx-auto grid max-w-page gap-8 px-4 py-16 md:grid-cols-12 md:px-8">
       <p class="label text-muted-foreground md:col-span-12">
-        <a href="/kit" class="underline underline-offset-4 hover:text-foreground">Agent kit</a>
+        <a href="/kit/" class="underline underline-offset-4 hover:text-foreground">Agent kit</a>
         <span> / </span>
-        <a href={`/themes/${theme.slug}`} class="underline underline-offset-4 hover:text-foreground"
+        <a href={`/themes/${theme.slug}/`} class="underline underline-offset-4 hover:text-foreground"
           >{theme.name}</a
         >
       </p>

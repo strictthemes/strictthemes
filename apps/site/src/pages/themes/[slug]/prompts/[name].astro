@@ -15,6 +15,7 @@ import {
   type PromptExample,
   type ThemeView,
 } from "@/lib/themes"
+import { absoluteUrl, jsonLd, themeProduct } from "@/lib/schema"
 
 export const getStaticPaths: GetStaticPaths = () =>
   themes.flatMap((theme) =>
@@ -46,7 +47,7 @@ const current = example.prompt === promptVersion(prompt.prompt)
 const count = (n: number, word: string) => `${n === 0 ? "no" : n} ${word}${n === 1 ? "" : "s"}`
 
 const facts = [
-  { name: "Built on", value: built },
+  { name: "Built on", value: built, datetime: example.date },
   {
     name: "Built from",
     value: current ? "The prompt as it is now" : "An earlier version of the prompt, revised since",
@@ -67,6 +68,16 @@ const others = theme.prompts.filter(
 )
 const toggle =
   "label rounded-sm border border-foreground px-4 py-2 hover:bg-foreground hover:text-background focus-visible:outline-2 focus-visible:outline-ring aria-pressed:bg-foreground aria-pressed:text-background"
+
+// A page about the theme: one page built from its prompt, on the date it was built.
+const pageData = jsonLd({
+  "@type": "WebPage",
+  name: `${prompt.title} in ${theme.name}`,
+  description,
+  url: absoluteUrl(urls.preview),
+  dateCreated: example.date,
+  about: themeProduct(theme),
+})
 ---
 
 <Layout
@@ -74,12 +85,13 @@ const toggle =
   description={`${description} Built from the ${theme.name} page prompt, and shown as it came out.`}
   theme={theme.slug}
 >
+  <script slot="head" type="application/ld+json" is:inline set:html={pageData} />
   <section class="border-b border-border">
     <div class="mx-auto grid max-w-page gap-8 px-4 py-16 md:grid-cols-12 md:px-8">
       <p class="label text-muted-foreground md:col-span-12">
-        <a href="/themes" class="underline underline-offset-4 hover:text-foreground">Themes</a>
+        <a href="/themes/" class="underline underline-offset-4 hover:text-foreground">Themes</a>
         <span> / </span>
-        <a href={`/themes/${theme.slug}`} class="underline underline-offset-4 hover:text-foreground"
+        <a href={`/themes/${theme.slug}/`} class="underline underline-offset-4 hover:text-foreground"
           >{theme.name}</a
         >
         <span> / Page prompt</span>
@@ -115,7 +127,9 @@ const toggle =
           facts.map((fact) => (
             <div class="grid gap-1 border-t border-border py-2 md:grid-cols-5 md:gap-4">
               <dt class="label text-muted-foreground md:col-span-2">{fact.name}</dt>
-              <dd class="md:col-span-3">{fact.value}</dd>
+              <dd class="md:col-span-3">
+                {"datetime" in fact ? <time datetime={fact.datetime}>{fact.value}</time> : fact.value}
+              </dd>
             </div>
           ))
         }
