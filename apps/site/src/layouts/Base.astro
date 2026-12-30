@@ -16,21 +16,21 @@ const { title, description, theme } = Astro.props
 const canonical = new URL(Astro.url.pathname, SITE_URL).href
 const shareImage = new URL("/og.png", SITE_URL).href
 const nav = [
-  { href: "/themes", label: "Themes" },
-  { href: "/kit", label: "Kit" },
-  { href: "/guides", label: "Guides" },
+  { href: "/themes/", label: "Themes" },
+  { href: "/kit/", label: "Kit" },
+  { href: "/guides/", label: "Guides" },
   // Left out on a phone, where the header has no room for them: the footer has both.
-  { href: "/spec", label: "Spec", wide: true },
+  { href: "/spec/", label: "Spec", wide: true },
   { href: REPO_URL, label: "GitHub", wide: true },
 ]
 const footer = [
   {
     title: "Site",
     links: [
-      { href: "/themes", label: "Themes" },
-      { href: "/kit", label: "Agent kit" },
-      { href: "/spec", label: "The spec format" },
-      { href: "/guides", label: "Guides" },
+      { href: "/themes/", label: "Themes" },
+      { href: "/kit/", label: "Agent kit" },
+      { href: "/spec/", label: "The spec format" },
+      { href: "/guides/", label: "Guides" },
       { href: "/r/registry.json", label: "Registry index" },
       { href: "/llms.txt", label: "llms.txt" },
     ],

@@ -9,6 +9,7 @@ import SectionHeader from "@/components/SectionHeader.astro"
 import { ThemePreview } from "@/components/ThemePreview"
 import Layout from "@/layouts/Base.astro"
 import { cssFontStack, exampleFor, kitUrls, promptUrls, themes, type ThemeView } from "@/lib/themes"
+import { jsonLd, organization, themeProduct } from "@/lib/schema"
 
 export const getStaticPaths: GetStaticPaths = () =>
   themes.map((theme) => ({ params: { slug: theme.slug }, props: { theme } }))
@@ -121,6 +122,9 @@ const downloads: Record<string, string> = {
   "tokens.json": "W3C design tokens",
   "SKILL.md": "The skill",
 }
+
+// The theme as a free product, published by Strict.
+const productData = jsonLd({ ...themeProduct(theme), publisher: { "@id": organization["@id"] } })
 ---
 
 <Layout
@@ -128,10 +132,11 @@ const downloads: Record<string, string> = {
   description={theme.description}
   theme={theme.slug}
 >
+  <script slot="head" type="application/ld+json" is:inline set:html={productData} />
   <section class="border-b border-border">
     <div class="mx-auto grid max-w-page gap-8 px-4 py-16 md:grid-cols-12 md:px-8">
       <p class="label rise text-muted-foreground md:col-span-12">
-        <a href="/themes" class="underline underline-offset-4 hover:text-foreground">Themes</a>
+        <a href="/themes/" class="underline underline-offset-4 hover:text-foreground">Themes</a>
         <span> / {theme.number}</span>
       </p>
       <h1 class="rise text-h1 md:col-span-12 md:text-display" style="--i:1">

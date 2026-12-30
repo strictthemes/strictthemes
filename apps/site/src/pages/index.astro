@@ -10,6 +10,7 @@ import { CHECK_DOCS_URL, MCP_URL } from "@/lib/brand"
 import { closingTileInPageGrid, closingTileInThemeGrid } from "@/lib/grid"
 import { REPORT_SAMPLE } from "@/lib/report-sample"
 import { exampleFor, promptUrls, themes } from "@/lib/themes"
+import { jsonLd, organization } from "@/lib/schema"
 
 const first = themes[0]
 
@@ -87,12 +88,27 @@ const promptCount = themes.reduce((sum, theme) => sum + theme.prompts.length, 0)
 // window. Sixty of them cover a window 5,800px wide; the number must be even,
 // so that the middle twelve sit under the page grid.
 const BACKDROP_COLUMNS = 60
+
+// The site and the project behind it, for search engines and AI answer engines.
+const siteData = jsonLd({
+  "@graph": [
+    organization,
+    {
+      "@type": "WebSite",
+      "@id": `${organization.url}#website`,
+      name: "Strict",
+      url: organization.url,
+      publisher: { "@id": organization["@id"] },
+    },
+  ],
+})
 ---
 
 <Layout
   title="Strict: themes and guardrails for AI-built UI"
   description="A Strict theme is one DESIGN.md file your coding agent reads and a linter checks. Twenty-three free themes install into shadcn with one command."
 >
+  <script slot="head" type="application/ld+json" is:inline set:html={siteData} />
   <section class="relative border-b border-border">
     <div aria-hidden="true" class="column-backdrop pointer-events-none absolute inset-0 hidden md:grid">
       {Array.from({ length: BACKDROP_COLUMNS }).map(() => <div class="bg-card/60" />)}
@@ -111,12 +127,12 @@ const BACKDROP_COLUMNS = 60
       </p>
       <div class="rise flex flex-wrap items-center gap-4 md:col-span-12" style="--i:3">
         <a
-          href="/themes"
+          href="/themes/"
           class="label rounded-sm bg-primary px-4 py-2 text-primary-foreground hover:bg-primary/80"
         >
           Browse the themes
         </a>
-        <a href="/spec" class="label text-link underline underline-offset-4">
+        <a href="/spec/" class="label text-link underline underline-offset-4">
           Read the spec format
         </a>
       </div>
@@ -149,7 +165,7 @@ const BACKDROP_COLUMNS = 60
         <MoreTile
           label="Your own"
           title="Or write the twenty-fourth."
-          href="/spec"
+          href="/spec/"
           link="Read the spec format"
         >
           <p>
@@ -169,7 +185,7 @@ const BACKDROP_COLUMNS = 60
               Nothing in this box is styled by hand. Install a theme and the components you
               already have take its colors, corners and fonts.
             </p>
-            <a href="/themes" class="label text-link underline underline-offset-4">
+            <a href="/themes/" class="label text-link underline underline-offset-4">
               See all twenty-three this way
             </a>
           </div>
@@ -219,7 +235,7 @@ const BACKDROP_COLUMNS = 60
                     Preview<span class="sr-only"> the {prompt.title} page</span>
                   </a>
                   <a
-                    href={`/themes/${theme.slug}`}
+                    href={`/themes/${theme.slug}/`}
                     class="label text-link underline underline-offset-4"
                   >
                     All {count} {theme.name} prompts
@@ -232,7 +248,7 @@ const BACKDROP_COLUMNS = 60
             <MoreTile
               label={`${promptCount} prompts`}
               title="Four more pages for every theme."
-              href="/themes"
+              href="/themes/"
               link="Browse the themes"
             >
               <p>

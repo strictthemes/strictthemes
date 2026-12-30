@@ -239,7 +239,7 @@ test("the home and themes pages show a card for every theme, in its own skin", (
   for (const page of ["index.html", "themes/index.html"]) {
     const html = read(page)
     for (const theme of THEMES) {
-      assert.match(html, new RegExp(`<a href="/themes/${theme}"[^>]*data-theme="${theme}"`), `${page}: ${theme}`)
+      assert.match(html, new RegExp(`<a href="/themes/${theme}/"[^>]*data-theme="${theme}"`), `${page}: ${theme}`)
     }
   }
 })
@@ -493,7 +493,7 @@ test("every guide has a page, a Markdown file, and a place in the list, the site
     assert.ok(read("llms.txt").includes(`(https://strictthemes.com/guides/${slug}.md)`), slug)
     assert.ok(read("sitemap.xml").includes(`<loc>https://strictthemes.com/guides/${slug}/</loc>`), slug)
   }
-  assert.ok(read("index.html").includes('href="/guides"'))
+  assert.ok(read("index.html").includes('href="/guides/"'))
 })
 
 test("every picture in a guide is a file the site serves, and says what it shows", () => {
@@ -559,4 +559,37 @@ test("the list of guides is split into pages of twenty that link to each other",
   assert.equal(seen.size, GUIDES.length)
   assert.ok(!existsSync(join(dist, "guides", "page", "1")), "the first page is /guides/ only")
   assert.ok(!existsSync(join(dist, "guides", "page", String(GUIDE_PAGES + 1))))
+})
+
+test("links to the site's own pages end in a slash, so they don't redirect", () => {
+  const walk = (dir: string): string[] =>
+    readdirSync(dir, { withFileTypes: true }).flatMap((entry) =>
+      entry.isDirectory() ? walk(join(dir, entry.name)) : [join(dir, entry.name)]
+    )
+  for (const file of walk(dist).filter((f) => f.endsWith(".html"))) {
+    for (const [, href] of readFileSync(file, "utf8").matchAll(/href="(\/[^"#?]*)"/g)) {
+      const last = href.split("/").at(-1) ?? ""
+      assert.ok(href === "/" || href.endsWith("/") || last.includes("."), `${file}: ${href}`)
+    }
+  }
+})
+
+test("pages tell search engines what they are", () => {
+  const data = (page: string) =>
+    [...read(page).matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap(([, json]) => {
+      const parsed = JSON.parse(json ?? "{}")
+      return parsed["@graph"] ?? [parsed]
+    })
+  const types = (page: string) => data(page).map((item) => item["@type"])
+  assert.deepEqual(types("index.html"), ["Organization", "WebSite"])
+  const list = data("themes/index.html")[0]
+  assert.equal(list.mainEntity.itemListElement.length, THEMES.length)
+  for (const theme of THEMES) {
+    const product = data(`themes/${theme}/index.html`)[0]
+    assert.equal(product["@type"], "Product", theme)
+    assert.equal(product.offers.price, "0", theme)
+    assert.equal(data(`kit/${theme}/index.html`)[0].about["@type"], "Product", theme)
+  }
+  const prompt = read("themes/kiln/prompts/product/index.html")
+  assert.match(prompt, /<time datetime="\d{4}-\d{2}-\d{2}">/)
 })

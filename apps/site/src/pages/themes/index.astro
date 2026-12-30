@@ -6,18 +6,38 @@ import { ThemePreview } from "@/components/ThemePreview"
 import Layout from "@/layouts/Base.astro"
 import { closingTileInThemeGrid } from "@/lib/grid"
 import { exampleFor, promptUrls, themes } from "@/lib/themes"
+import { absoluteUrl, jsonLd, organization } from "@/lib/schema"
 
 /** A theme's page prompts that have a built example to look at. */
 const previews = (slug: string) =>
   (themes.find((theme) => theme.slug === slug)?.prompts ?? [])
     .filter((prompt) => exampleFor(slug, prompt.slug))
     .map((prompt) => ({ title: prompt.title, href: promptUrls(slug, prompt.slug).preview }))
+
+// The catalog as a list, in the order the page shows it.
+const listData = jsonLd({
+  "@type": "CollectionPage",
+  name: "Themes",
+  url: absoluteUrl("/themes/"),
+  publisher: { "@id": organization["@id"] },
+  mainEntity: {
+    "@type": "ItemList",
+    numberOfItems: themes.length,
+    itemListElement: themes.map((theme, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: `${theme.name} theme`,
+      url: absoluteUrl(`/themes/${theme.slug}/`),
+    })),
+  },
+})
 ---
 
 <Layout
   title="Themes | Strict"
   description="Twenty-three free themes for AI-built UI. Each is one DESIGN.md file with light and dark modes, and installs into shadcn with one command."
 >
+  <script slot="head" type="application/ld+json" is:inline set:html={listData} />
   <section class="border-b border-border">
     <div class="mx-auto grid max-w-page gap-8 px-4 py-16 md:grid-cols-12 md:px-8">
       <p class="label text-muted-foreground md:col-span-12">Themes</p>
@@ -47,7 +67,7 @@ const previews = (slug: string) =>
           <MoreTile
             label="Your own"
             title="Or write the twenty-fourth."
-            href="/spec"
+            href="/spec/"
             link="Read the spec format"
           >
             <p>
@@ -67,7 +87,7 @@ const previews = (slug: string) =>
             </p>
             <div class="flex min-w-0 flex-col gap-4 md:col-span-9">
               <h2 class="text-h1">
-                <a href={`/themes/${theme.slug}`} class="hover:text-link">
+                <a href={`/themes/${theme.slug}/`} class="hover:text-link">
                   {theme.name}
                 </a>
               </h2>
@@ -76,7 +96,7 @@ const previews = (slug: string) =>
                 <Command command={theme.installCommand} label={`Install ${theme.name}`} />
               </div>
               <a
-                href={`/themes/${theme.slug}`}
+                href={`/themes/${theme.slug}/`}
                 class="label text-link underline underline-offset-4"
               >
                 Tokens, rules and downloads
