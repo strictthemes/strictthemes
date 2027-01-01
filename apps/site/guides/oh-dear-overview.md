@@ -9,7 +9,7 @@ author: andrian
 
 Oh Dear is a website monitor made by two developers in Belgium. One plan covers every check for every site: uptime, SSL certificates, broken links and mixed content, Lighthouse and Core Web Vitals, DNS changes, domain expiry, scheduled tasks, application health, AI browser checks and status pages. Plans differ only in how many sites you monitor, from €15 a month for 2. There is no free plan, but every plan has a 10-day trial.
 
-This guide covers what Oh Dear checks, what changed in 2026, what each plan costs, and how the company handles data and security. Every fact comes from Oh Dear's own pages (pricing, features, docs, security, GDPR, terms and changelog), checked on 10 December 2026. Oh Dear's pricing page showed prices in euros, so we quote them as shown.
+This guide covers what Oh Dear checks, what changed in 2026, what each plan costs, and how the company handles data and security. Every fact comes from Oh Dear's own pages (pricing, features, docs, security, GDPR, terms and changelog), checked on 1 January 2027. Oh Dear's pricing page showed prices in euros, so we quote them as shown.
 
 ## What Oh Dear does
 

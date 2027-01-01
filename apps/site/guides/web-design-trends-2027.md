@@ -1,6 +1,6 @@
 ---
 title: "Web design trends for 2027: what browsers actually support"
-description: Ten web design trends for 2027, each checked against MDN's browser data on 26 November 2026. What works in every browser, what is still Chrome only, and what to skip.
+description: Ten web design trends for 2027, each checked against MDN's browser data on 1 January 2027. What works in every browser, what is still Chrome only, and what to skip.
 kind: Explained
 date: 2026-11-26
 checked: 2027-01-01
@@ -9,7 +9,7 @@ author: andrian
 
 The web design trends you can use in every major browser in 2027 are container queries, `:has()`, modern colour functions, entry animations, popovers, scroll-driven animations, anchor positioning, balanced headings and, since Firefox 162 on 8 December 2026, view transitions between pages. A styled `<select>`, `text-wrap: pretty` in Firefox, `interpolate-size`, `if()` and `@function` are not ready. Each has a support status you can look up.
 
-We read every MDN page, its browser compatibility data, web.dev's Baseline page and the European Accessibility Act on EUR-Lex on 26 November 2026. We read the support data again on 10 December 2026 and on 1 January 2027, the second time using MDN's browser-compat-data release 8.1.14 and web-features 3.51.0, both of 17 December 2026. What changed: Firefox 162 shipped cross-document view transitions on 8 December 2026, so that feature now works in Chrome, Edge, Safari and Firefox. `light-dark()` and `text-wrap: balance` became widely available on 13 November 2026, and `:has()` on 19 June 2026. The EUR-Lex pages did not load on 10 December, so the accessibility section is as of 26 November. Image captions keep their 26 November date, because a caption is true as of its date. Browser support moves every month, so check the linked page before you rely on a feature.
+We read every MDN page, its browser compatibility data, web.dev's Baseline page and the European Accessibility Act on EUR-Lex on 26 November 2026. We read the support data again on 10 December 2026 and on 1 January 2027, the second time using MDN's browser-compat-data release 8.1.14 and web-features 3.51.0, both of 17 December 2026. What changed: Firefox 162 shipped cross-document view transitions on 8 December 2026, so that feature now works in Chrome, Edge, Safari and Firefox. `light-dark()` and `text-wrap: balance` became widely available on 13 November 2026, and `:has()` on 19 June 2026. We read the act on EUR-Lex again on 1 January 2027, and nothing in the accessibility section changed. Image captions keep their 26 November date, because a caption is true as of its date. Browser support moves every month, so check the linked page before you rely on a feature.
 
 ## TL;DR
 
@@ -32,7 +32,7 @@ We use the Baseline labels that MDN shows at the top of each page. web.dev defin
 
 Where a feature has no label yet, we give the browser versions from MDN's compatibility data.
 
-The dates below come from the web-features data that feeds the labels, as read on 10 December 2026. "Newly available" is the date the last core browser shipped the feature.
+The dates below come from the web-features data that feeds the labels, as read on 1 January 2027. "Newly available" is the date the last core browser shipped the feature.
 
 | Feature | Newly available | Widely available |
 | --- | --- | --- |
@@ -343,7 +343,7 @@ We loaded each home page on 26 November 2026 and searched its stylesheets and ma
 
 ## What to skip for now
 
-These appeared in 2025 and 2026 but are not ready for most sites. MDN's data on 26 November 2026 shows the following, and the 10 December 2026 data agrees except where noted:
+These appeared in 2025 and 2026 but are not ready for most sites. MDN's data, as read on 1 January 2027, shows the following:
 
 - **`interpolate-size`** (animating to `height: auto`): marked experimental. Chrome and Edge only. Safari has it only in a preview build.
 - **`interestfor`** (open a popover on hover or focus): marked experimental. Chrome and Edge only.

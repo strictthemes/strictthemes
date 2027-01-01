@@ -9,7 +9,7 @@ author: andrian
 
 Pulsetic is a hosted monitoring service for websites, APIs and scheduled jobs. It checks your sites from up to 15 regions, confirms every failure from another region before it alerts you, publishes status pages on your own domain, and adds real-user speed data, third-party dependency alerts and browser checks written in plain English. There is a free plan with 10 monitors, and paid plans run from $9 to $49 a month.
 
-This guide covers what Pulsetic monitors, how its alerts and status pages work, its plans and limits, and how it compares with a few alternatives. Every fact about Pulsetic comes from its own pages (pricing, home, status pages, dependency monitoring, AI monitoring, API and MCP), checked on 9 December 2026. We found no changelog, security page, SOC 2 report or company address on pulsetic.com, so this guide makes no claim about them.
+This guide covers what Pulsetic monitors, how its alerts and status pages work, its plans and limits, and how it compares with a few alternatives. Every fact about Pulsetic comes from its own pages (pricing, home, status pages, dependency monitoring, AI monitoring, API and MCP), checked on 1 January 2027. We found no changelog, security page, SOC 2 report or company address on pulsetic.com, so this guide makes no claim about them.
 
 ## What Pulsetic does
 

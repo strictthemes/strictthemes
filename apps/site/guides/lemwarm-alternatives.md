@@ -63,7 +63,7 @@ A placement test sends your real email to a seed list of mailboxes and reports w
 
 ![Unspam's pricing page, with the No account and Free plans, the Free plan including 21 tests a month.](/guides/lemwarm-alternatives/unspam.jpg "Unspam's pricing page, 25 November 2026")
 
-**Pricing:** the free plan includes 5 spam tests a day and 3 inbox placements a month. The Custom plan is pay per test from a $5 monthly minimum: $0.50 per inbox placement and $0.18 per spam test. Rates drop as volume grows. We read the same rates again on 18 December. Its pricing FAQ says payments are final, with no money-back guarantee. Scheduled tests, the API and the MCP server need the Custom plan.
+**Pricing:** the free plan includes 5 spam tests a day and 3 inbox placements a month. The Custom plan is pay per test from a $5 monthly minimum: $0.50 per inbox placement and $0.18 per spam test. Rates drop as volume grows. We read the same rates again on 1 January 2027. Its pricing FAQ says payments are final, with no money-back guarantee. Scheduled tests, the API and the MCP server need the Custom plan.
 
 **Limitations:** no warm-up, and no sending. You need another tool for both.
 

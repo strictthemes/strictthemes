@@ -3,13 +3,13 @@ title: "Do you need a website in the AI era? SEO, GEO and AI search"
 description: "AI answers in Google, ChatGPT and Perplexity are built from websites. The data on citations, clicks and AI traffic, what an AI-ready site needs, and how to build one."
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2027-01-01
 author: andrian
 ---
 
 Yes. AI search did not replace websites: it reads them. Google says its AI Overviews and AI Mode pull "relevant, up-to-date web pages from our Search index" and link to them. ChatGPT search only shows sites its crawler is allowed to visit. And when researchers count where AI answers get facts about a business, the business's own website comes first.
 
-What changed is what a website has to do. Fewer people click through from a search page, so the site now has two readers: the person, and the AI that summarises it for them. This guide shows the data behind both, what an AI-ready site needs, and how to build one without a developer. We checked every figure on its source page on 9 December 2026.
+What changed is what a website has to do. Fewer people click through from a search page, so the site now has two readers: the person, and the AI that summarises it for them. This guide shows the data behind both, what an AI-ready site needs, and how to build one without a developer. We checked every figure on its source page on 9 December 2026 and again on 1 January 2027.
 
 ## TL;DR
 
@@ -40,7 +40,7 @@ A social profile or a marketplace listing cannot do this for you. You do not con
 
 | Product | Users | Source |
 | --- | --- | --- |
-| ChatGPT | More than 1 billion a week | OpenAI's figure, as reported in August and September 2026 |
+| ChatGPT | More than 1 billion a week | OpenAI, 31 August 2026 |
 | Google AI Overviews | Over 2.5 billion a month | Google I/O, 19 May 2026 |
 | Google AI Mode | 1 billion a month | Google I/O, 19 May 2026 |
 | Gemini app | Over 1 billion a month | Alphabet's Q3 2026 results, 28 October 2026 |
@@ -56,7 +56,7 @@ AI summaries do take clicks. Pew Research tracked 68,879 real Google searches by
 
 Ahrefs measured the same effect on 300,000 keywords: an AI Overview went with a 58% lower click rate for the top-ranking page in December 2025, compared with December 2023.
 
-But the clicks that are left go to the sources. Seer Interactive studied 5.47 million queries for 53 brands and found that being cited in an AI Overview brought about 120% more organic clicks per impression than not being cited. Pages that were not cited lost 67% of their click rate over 2025.
+But the clicks that are left go to the sources. Seer Interactive studied 5.47 million queries for 53 brands and found that being cited in an AI Overview brought about 120% more organic clicks per impression than not being cited. Pages that were not cited lost 67% of their click rate over 2025. The drop then eased: across all searches with an AI Overview, the click rate went from 1.3% in December 2025 to 2.4% in February 2026.
 
 So the goal moved from "rank on page one" to "be one of the pages the AI uses". You cannot be cited without a page to cite.
 

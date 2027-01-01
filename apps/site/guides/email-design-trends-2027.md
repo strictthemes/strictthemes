@@ -9,7 +9,7 @@ author: andrian
 
 The email design trends worth adopting in 2027 are dark-mode-safe design, summary-first copy, live text with accessible markup, a fluid single column and a visible one-click unsubscribe. Flexbox and grid need a table fallback, and AMP and CSS-only interactivity are not worth it for most senders. This guide checks each of ten trends against [caniemail.com](https://www.caniemail.com/) and the providers' own help pages.
 
-We first read these sources on 26 November 2026 and read them again on 10 December 2026. caniemail's data file still carried its 16 September 2026 date. What changed in the text: Microsoft's new Outlook timeline (opt-out is now recommended from March 2027, and the 12 months' notice applies to the cutover stage), the Gmail AI features of 2026, the BIMI and Outlook.com sender requirements, and the client count on Unspam's pages. Image captions keep their 26 November date, because a caption is true as of its date.
+We first read these sources on 26 November 2026 and read them again on 10 December 2026. On 1 January 2027 we re-read caniemail's data, Microsoft's Outlook pages, Google's sender guidelines and BIMI page, and Unspam's pricing. caniemail's data file still carried its 16 September 2026 date. What changed in the text: Microsoft's new Outlook timeline (opt-out is now recommended from March 2027, and the 12 months' notice applies to the cutover stage), the Gmail AI features of 2026, the BIMI and Outlook.com sender requirements, and the client count on Unspam's pages. Image captions keep their 26 November date, because a caption is true as of its date.
 
 A note on the data. caniemail tests each feature client by client and publishes the results. Each feature has its own test date, and some tests are several years old. We give the date when it matters. Its "estimated support" figure is caniemail's own score across the clients it tests. It is not a share of your readers.
 
@@ -246,7 +246,7 @@ A newer image detail: caniemail's 16 September 2026 test of the SVG image format
 
 Support tables tell you what should happen. A real render tells you what does. Send the email to a preview tool and look at it in the clients your readers use, in light and dark mode.
 
-[Unspam](https://unspam.email/) shows previews in 55+ clients and devices, dark mode included, and also runs spam tests. Its pricing page, read on 18 December 2026, lists a free plan with 3 device previews a month, 5 spam tests a day and 14 days of data retention. One preview is one render on one device, so a test on 15 devices uses 15 previews, and the free allowance runs out fast. On the Custom plan a preview costs $0.10, and rates drop as volume grows. For bigger teams, [Litmus vs Email on Acid](/guides/litmus-vs-email-on-acid/) compares the two larger tools, which cover more clients.
+[Unspam](https://unspam.email/) shows previews in 55+ clients and devices, dark mode included, and also runs spam tests. Its pricing page, read on 1 January 2027, lists a free plan with 3 device previews a month, 5 spam tests a day and 14 days of data retention. One preview is one render on one device, so a test on 15 devices uses 15 previews, and the free allowance runs out fast. On the Custom plan a preview costs $0.10, and rates drop as volume grows. For bigger teams, [Litmus vs Email on Acid](/guides/litmus-vs-email-on-acid/) compares the two larger tools, which cover more clients.
 
 ## FAQ
 

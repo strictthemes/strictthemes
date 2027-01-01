@@ -108,7 +108,7 @@ So for a new static site on Cloudflare, Workers is now the safer choice. An exis
 
 ## Cloudflare Pages or Netlify: which is cheaper?
 
-Cloudflare Pages is cheaper for static files: its static requests are free and unlimited, while Netlify's free plan has 300 credits a month and pauses every site when they run out. Figures below are from each vendor's pricing page or docs, read on 10 December 2026.
+Cloudflare Pages is cheaper for static files: its static requests are free and unlimited, while Netlify's free plan has 300 credits a month and pauses every site when they run out. Figures below are from each vendor's pricing page or docs, read on 1 January 2027.
 
 | | Cloudflare Pages (free) | Netlify Free |
 | --- | --- | --- |

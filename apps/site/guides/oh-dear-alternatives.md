@@ -9,7 +9,7 @@ author: andrian
 
 [Oh Dear](https://ohdear.app/) monitors websites for developers. One plan covers uptime, SSL certificates, broken links, mixed content, Lighthouse performance, DNS, domain expiry and scheduled tasks, for every site you add. That breadth is its strength. The catch is the price: there is no free plan, and the smallest plan is €15 a month for 2 sites.
 
-This guide is for developers who want the same safety net for less, or who only use part of what Oh Dear does. It covers five alternatives and says plainly which Oh Dear checks each one does not have. We read every price and feature on each vendor's own pages on 25 November 2026, and re-read Oh Dear, UptimeRobot and Pulsetic on 10 December 2026. Nothing changed in the prices. For Oh Dear's own details, see our [Oh Dear overview](/guides/oh-dear-overview/). Some vendors showed us prices in euros, so we quote them as shown.
+This guide is for developers who want the same safety net for less, or who only use part of what Oh Dear does. It covers five alternatives and says plainly which Oh Dear checks each one does not have. We read every price and feature on each vendor's own pages on 25 November 2026, and re-read them on 1 January 2027. What changed: Cronitor is now called Monitor.io, and it no longer charges per user. For Oh Dear's own details, see our [Oh Dear overview](/guides/oh-dear-overview/). Some vendors showed us prices in euros, so we quote them as shown.
 
 ![Oh Dear's pricing page, with the Freelance plan at €49, Studio at €99 and Agency at €149 a month, billed monthly.](/guides/oh-dear-alternatives/oh-dear.jpg "Oh Dear's pricing page, 25 November 2026")
 

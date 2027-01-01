@@ -3,7 +3,7 @@ title: A pricing page from one prompt, in three themes
 description: The same request, "a pricing page", in three Strict themes. What the prompt says, what it produces, what was measured, and how to run it in your own project.
 kind: Worked example
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
@@ -80,7 +80,7 @@ Read a column down and you have that theme's character in numbers. Strict One do
 
 Now read across. Not one page has a sixth text size or a stray padding. That is the claim of this whole project in one table: the page uses a short, closed list of values, and a tool can confirm it.
 
-For comparison, when we measured the home pages of three public sites while testing the [generator](/guides/design-md-from-your-site/), one of them used 12 text sizes and 23 spacing values on a single page.
+For comparison, when we [measured the home pages of three public sites](/guides/design-tokens-for-coding-agents/), one of them used 13 text sizes and 19 spacing values on a single page.
 
 ## Does it work in light mode, dark mode and on a phone?
 

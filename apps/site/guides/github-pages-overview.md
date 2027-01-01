@@ -3,13 +3,13 @@ title: "GitHub Pages in 2027: features, limits and pricing"
 description: What GitHub Pages is in 2027, how publishing from a branch or Actions works, custom domains and HTTPS, its limits and rules, and what it costs on each plan.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 GitHub Pages turns a GitHub repository into a free static website, meant for portfolios, project pages and documentation. It serves static files, builds Jekyll sites by default, and can publish the output of any build through GitHub Actions. It costs nothing on GitHub Free for public repositories, and publishing from a private repository needs a paid plan: Team is $4 per user a month.
 
-This guide covers what GitHub Pages is, how publishing works, custom domains and HTTPS, its limits and rules, what it costs on each GitHub plan, and the main alternatives. Every fact below comes from GitHub's own pages: its docs, pricing page and changelog, which we read on 10 December 2026.
+This guide covers what GitHub Pages is, how publishing works, custom domains and HTTPS, its limits and rules, what it costs on each GitHub plan, and the main alternatives. Every fact below comes from GitHub's own pages: its docs, pricing page and changelog, which we read on 1 January 2027.
 
 ## What GitHub Pages is
 

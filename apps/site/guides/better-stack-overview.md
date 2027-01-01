@@ -3,13 +3,13 @@ title: "Better Stack in 2027: uptime, on-call, logs, pricing, limits"
 description: What Better Stack, formerly Better Uptime, does for uptime, on-call, status pages and logs, 2026 changes, a pricing summary, security, and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Better Stack, formerly Better Uptime, is an uptime, on-call and incident platform for teams that want alerts and escalation as well as monitoring, with logs, metrics and error tracking in the same account. The free plan costs $0 and covers 10 monitors and heartbeats and a status page. Paid uptime is priced per responder, at $29 a month billed yearly or $34 monthly, with unlimited phone and SMS alerts.
 
-This guide covers the uptime and incident side: what Better Stack monitors, what changed in 2026, a summary of its pricing, its security claims and how it compares with a few alternatives. Every fact about Better Stack comes from its own pages (pricing, uptime, docs, changelog, security and status pages), checked on 10 December 2026. Prices for the alternatives come from their own pricing pages.
+This guide covers the uptime and incident side: what Better Stack monitors, what changed in 2026, a summary of its pricing, its security claims and how it compares with a few alternatives. Every fact about Better Stack comes from its own pages (pricing, uptime, docs, changelog, security and status pages), checked on 1 January 2027. Prices for the alternatives come from their own pricing pages.
 
 ## What Better Stack does, and what changed in 2026
 
@@ -25,10 +25,17 @@ The changes in 2026, from its changelog:
 - **Plugins for AI coding assistants,** one in October and one for Codex on 19 November.
 - **Native iOS and Android apps** (15 October).
 - **Better Stack Cloud** (1 December), managed Kubernetes and databases.
+- **A command-line tool** (18 December) that manages servers, telemetry, incidents and on-call from a terminal.
 
 ## Incident history
 
-Better Stack's own status page lists one false alarm in the period we could read: on 21 October 2026, it sent incorrect downtime notifications for single-region monitors for about 40 minutes.
+Better Stack's own status page lists these incidents from August 2026 to 1 January 2027:
+
+- **27 December:** status pages degraded for about 20 minutes. Better Stack said it would revisit its DDoS protection.
+- **2 November:** the dashboard was unavailable at times for some users, for under 10 minutes.
+- **21 October:** a false alarm. It sent incorrect downtime notifications for single-region monitors for about 40 minutes.
+- **3 to 6 September:** logs and metrics in the Europe region were delayed after a migration. Better Stack said no data was lost.
+- **20 August:** telemetry performance was degraded.
 
 ## How much does Better Stack cost?
 

@@ -9,7 +9,7 @@ author: andrian
 
 To clean an email list before a campaign, remove duplicates and malformed rows, run every address through an email verifier, and delete the ones that come back undeliverable or disposable. Then decide what to do with risky addresses such as catch-all domains and role addresses like `info@`, remove past hard bounces and subscribers who have not opened or clicked in months, and add everything you removed to a suppression list so it never comes back. Repeat the verification before every large send and on a schedule, because addresses stop working over time.
 
-For the verification step, Unspam's [email verifier](https://unspam.email/email-verifier) takes a CSV or TXT file of up to 100,000 rows, shows you what the file holds before any credit is used, and gives you back a file that is ready to send and a suppression list. For disposable domains, Unspam also publishes a free [disposable email domains list](https://unspam.email/disposable-email-domains), rebuilt every night. We read both pages, Unspam's pricing page and Google's email sender guidelines on 18 December 2026.
+For the verification step, Unspam's [email verifier](https://unspam.email/email-verifier) takes a CSV or TXT file of up to 100,000 rows, shows you what the file holds before any credit is used, and gives you back a file that is ready to send and a suppression list. For disposable domains, Unspam also publishes a free [disposable email domains list](https://unspam.email/disposable-email-domains), rebuilt every night. We read both pages, Unspam's pricing page and Google's email sender guidelines on 18 December 2026 and again on 1 January 2027.
 
 ## TL;DR
 

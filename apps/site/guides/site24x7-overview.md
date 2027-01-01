@@ -3,25 +3,25 @@ title: "Site24x7 in 2027: Zoho monitoring, free plan, prices, limits"
 description: What Site24x7 monitors, from websites to servers and cloud, its free plan, web and infrastructure prices, 2026 AI features, security and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Site24x7 is Zoho's monitoring platform. It watches websites, APIs and browser transactions from 130+ locations, and also servers, cloud services on AWS, Azure and Google Cloud, applications, networks, logs and real users. The free plan covers 50 websites checked every 5 minutes. Website plans start at $9 a month billed yearly, and full infrastructure plans at the same price.
 
-This guide covers what Site24x7 monitors, what changed in 2026, the free plan, the paid plans and their prices, its security claims and how it compares with a few alternatives. Every fact about Site24x7 comes from its own pages (pricing, website monitoring, free plan, features, what's new, security, MCP and help pages), checked on 10 December 2026. Prices for the alternatives come from their own pricing pages.
+This guide covers what Site24x7 monitors, what changed in 2026, the free plan, the paid plans and their prices, its security claims and how it compares with a few alternatives. Every fact about Site24x7 comes from its own pages (pricing, website monitoring, free plan, features, what's new, security, MCP and help pages), checked on 1 January 2027. Prices for the alternatives come from their own pricing pages.
 
 ## What Site24x7 does
 
 - **Website and API monitoring** over IPv4 and IPv6, with DNS, SSL, defacement, blocklist and domain expiry checks, and REST API checks with response validation.
 - **Browser transaction checks** in real browsers, sold by run or by transaction.
-- **Servers, cloud, applications and networks:** 80+ server metrics, AWS, Azure, Google Cloud and Oracle Cloud services, APM with OpenTelemetry, network devices from 450+ vendors, and logs at $0.30 per GB for 7 days.
+- **Servers, cloud, applications and networks:** 100+ server metrics, AWS, Azure, Google Cloud and Oracle Cloud services, APM with OpenTelemetry, network devices from 450+ vendors, and logs at $0.30 per GB for 7 days.
 - **Real-user monitoring** included in the Web Perf plan.
 - **130+ monitoring locations.** Site24x7 rechecks a failure from two other random locations before alerting.
 - **Alerts** by email, SMS, voice call and mobile push, with Slack, Jira, PagerDuty, OpsGenie, Zapier, Mattermost and others.
 - **Status pages** through its StatusIQ product.
 
-In 2026 it added LLM observability, Zia AI agents with human approval, an MCP integration through Zoho, and DNS over HTTPS and BGP monitors.
+In 2026 it added LLM observability, Zia AI agents with human approval, an MCP integration through Zoho, and DNS over HTTPS and BGP monitors. Hetzner Cloud monitoring followed on 16 December.
 
 ## The free plan
 
