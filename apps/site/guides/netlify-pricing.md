@@ -3,13 +3,13 @@ title: "Netlify pricing in 2027: free tier, credits, pauses"
 description: Netlify's Free, Personal and Pro plans in 2027, what the free tier includes, what a credit buys, worked examples for a static site, and what happens when credits run out.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Netlify costs $0 on Free (300 credits a month), $9 a month on Personal (1,000 credits) and from $20 a month on Pro (3,000 credits, unlimited members). Deploys, bandwidth, requests and compute all draw from the monthly credits. On the free plan, when the credits run out, every site on the account goes offline until the next month.
 
-This guide is for anyone who deploys a site to Netlify, whether by hand, from Git or from a coding agent. It covers what each plan costs, what a credit buys, and three worked examples for a plain static site. We read every number below on Netlify's pricing page, in its docs and in its changelog on 9 December 2026, and read the plan prices and credit packs again on 10 December: nothing changed. For what Netlify is and what changed in 2026, see [Netlify in 2027](/guides/netlify-overview/).
+This guide is for anyone who deploys a site to Netlify, whether by hand, from Git or from a coding agent. It covers what each plan costs, what a credit buys, and three worked examples for a plain static site. We read every number below on Netlify's pricing page, in its docs and in its changelog on 9 December 2026, and read the plan prices, credit packs and Netlify Server limits again on 10 December 2026 and 1 January 2027: nothing changed. For what Netlify is and what changed in 2026, see [Netlify in 2027](/guides/netlify-overview/).
 
 ![Netlify's pricing page, showing the Free plan at $0 forever, Personal at $9 a month, Pro at $20 a month with unlimited members, and Enterprise with custom pricing.](/guides/netlify-pricing/netlify.jpg "Netlify's pricing page, 18 November 2026")
 

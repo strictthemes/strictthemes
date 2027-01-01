@@ -3,13 +3,13 @@ title: "Better Uptime pricing in 2027: Better Stack costs"
 description: Better Uptime is now Better Stack. What its uptime monitoring costs per responder, per monitor and per status page, monthly and yearly, with a worked example and cheaper options.
 kind: Pricing
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Better Stack's uptime monitoring is free for 10 monitors and heartbeats and 1 status page, and paid use starts at $34 a month per responder, or $29 billed yearly. Better Uptime is now part of [Better Stack](https://betterstack.com/): the old betteruptime.com address redirects to Better Stack's uptime page. Extra monitors, heartbeats and status page features are add-ons, and a white-label status page is $208 to $250 a month.
 
-This guide covers what the uptime side costs: the free plan, the responder license, extra monitors, heartbeats, status pages and their add-ons. Then it works through a small team's bill and compares it with cheaper uptime monitors. We read every price on each vendor's own page on 25 November 2026 and read them again on 10 December 2026: none of the prices below changed. For what the product does and what changed in 2026, see [Better Stack in 2027](/guides/better-stack-overview/).
+This guide covers what the uptime side costs: the free plan, the responder license, extra monitors, heartbeats, status pages and their add-ons. Then it works through a small team's bill and compares it with cheaper uptime monitors. We read every price on each vendor's own page on 25 November 2026 and read them again on 10 December 2026 and 1 January 2027: none of the prices below changed, though two add-on lines are no longer on the page (see below). For what the product does and what changed in 2026, see [Better Stack in 2027](/guides/better-stack-overview/).
 
 ![Better Stack's pricing page, with Free for personal projects at $0 a month: 10 monitors and heartbeats and 1 status page, and paid plans starting at $29.](/guides/better-stack-uptime-pricing/better-stack.jpg "Better Stack's pricing page, billed yearly, 25 November 2026")
 
@@ -40,7 +40,7 @@ Better Stack charges per responder license, from $34 a month or $29 billed yearl
 
 ![Better Stack's pricing page, Uptime monitoring section: 10 monitors included and additional 50 monitors at $21 a month billed yearly, with checks up to every 30 seconds.](/guides/better-stack-uptime-pricing/better-stack-uptime.jpg "Better Stack's pricing page, uptime monitoring, billed yearly, 25 November 2026")
 
-**The responder license** is what makes an account paid. The page describes it as access to incidents, including on-call, monitoring and status pages, with unlimited phone call and SMS alerts. Other team members are listed at $0 per member a month.
+**The responder license** is what makes an account paid. The page describes it as access to incidents, including on-call, monitoring and status pages, with unlimited phone call and SMS alerts.
 
 **Uptime monitors** check as often as every 30 seconds on paid accounts, and every 3 minutes on the free plan. The page lists HTTP keyword checks, TCP and UDP ports, ping, SSL and domain expiry, DNS servers, email servers (POP3, IMAP, SMTP), checks from multiple locations, screenshots of errors and maintenance windows.
 
@@ -74,11 +74,11 @@ One status page is included. Most of what makes a status page look like your own
 - **Single sign-on for your team:** Google is included. Azure and Okta are $5 per user a month.
 - **Audit logs:** $250 a month, or $208 billed yearly.
 - **Call routing:** $250 per phone number a month, or $208 billed yearly.
-- **Premium DDoS protection and vulnerability monitoring:** $5 per server a month each.
+- **Premium DDoS protection:** $5 per server a month.
 
 ## Worked example: what a small team pays
 
-Prices as listed on 25 November 2026. Each pack is bought whole, so 20 extra monitors cost the same as 50.
+Prices as listed on 25 November 2026 and unchanged on 1 January 2027. Each pack is bought whole, so 20 extra monitors cost the same as 50.
 
 **A solo developer:** 1 responder, 20 monitors, 1 status page.
 

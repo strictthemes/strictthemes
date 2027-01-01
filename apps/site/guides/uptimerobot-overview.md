@@ -3,7 +3,7 @@ title: "UptimeRobot in 2027: free plan, features, pricing and limits"
 description: What UptimeRobot is, its monitor types, the 50-monitor free plan, paid plans and prices, the 2026 fair use policy and other changes, and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -20,6 +20,7 @@ The changes in 2026, from its terms and announcements:
 - **A fair use policy** (26 May). UptimeRobot can rate-limit or throttle accounts whose monitoring has grown beyond what their plan is set up for.
 - **Third-party service monitoring** (23 September), alerts when a provider you rely on has an incident, on paid plans. It reached the API, MCP server and CLI on 9 November.
 - **SLA badges** (30 September), a new **Slack app** (12 November) and **per-monitor slow-response thresholds** (25 November).
+- **SLA reports for clients** (29 December), generated and sent on a schedule.
 - **A hosted MCP server** with 60 tools, on every plan including Free, so ChatGPT, Cursor or another AI assistant can manage monitors.
 
 ## Is UptimeRobot free?

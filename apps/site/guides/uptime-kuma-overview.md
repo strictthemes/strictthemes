@@ -3,11 +3,11 @@ title: "Uptime Kuma in 2027: self-hosted monitor, features, limits"
 description: What Uptime Kuma is, its monitor types, notifications and status pages, how to install it, its 2026 security advisories, version 3.0, and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
-Uptime Kuma is a free, open-source monitoring tool you host yourself, usually in Docker, for people who already run a server and want unlimited monitors without a subscription. It costs nothing beyond that server. It has a dashboard, a long list of monitor types, more than 90 notification services and status pages, with no limit on monitors other than your server. It is MIT licensed and has about 95,000 stars on GitHub.
+Uptime Kuma is a free, open-source monitoring tool you host yourself, usually in Docker, for people who already run a server and want unlimited monitors without a subscription. It costs nothing beyond that server. It has a dashboard, a long list of monitor types, more than 90 notification services and status pages, with no limit on monitors other than your server. It is MIT licensed and has about 96,000 stars on GitHub.
 
 This guide covers what Uptime Kuma monitors, how it is installed, the security advisories published in 2026, the 3.0 beta and how it compares with a few hosted monitors. Every fact about Uptime Kuma comes from its own pages (the GitHub repository, README, wiki, releases and security advisories), checked on 10 December 2026. Prices for the alternatives come from their own pricing pages.
 
@@ -35,7 +35,7 @@ For a comparison with other self-hosted options, see [Gatus vs Uptime Kuma](/gui
 
 ## Version 3.0
 
-Version 3.0 is still a beta. It entered beta on 17 November 2026 with breaking changes, a move to a new SQLite driver and support for more monitors, and 3.0.0-beta.4 was released on 1 December. The release notes warn that it is a beta, and that the way to start it without Docker has changed. The stable line on 10 December 2026 was 2.5.13, released on 1 December.
+Version 3.0 is still a beta. It entered beta on 17 November 2026 with breaking changes, a move to a new SQLite driver and support for more monitors, and 3.0.0-beta.4 was released on 1 December. The release notes warn that it is a beta, and that the way to start it without Docker has changed. The stable line on 1 January 2027 was 2.5.14, released on 30 December 2026.
 
 ## What users say about Uptime Kuma
 
@@ -51,7 +51,7 @@ These come from public Hacker News comments and GitHub issues we read, paraphras
 
 - GitHub, issue opened July 2021 and still open on 10 December 2026: a request for basic user management without full permissions, with 385 reactions ([issue 128](https://github.com/louislam/uptime-kuma/issues/128)).
 - Hacker News, October 2026: the same commenter who praised its features noted it supports only one user ([thread comment](https://news.ycombinator.com/item?id=50016587)).
-- GitHub, issue opened March 2022 and still open: a request to configure monitors from a config file, with 103 reactions ([issue 1354](https://github.com/louislam/uptime-kuma/issues/1354)).
+- GitHub, issue opened March 2022 and still open: a request to configure monitors from a config file, with 106 reactions ([issue 1354](https://github.com/louislam/uptime-kuma/issues/1354)).
 - Hacker News, May 2026: the commenter above said their dashboard looked healthy while critical services were broken and it took four hours to notice, so they added log and metric alerts on top of its uptime checks ([thread comment](https://news.ycombinator.com/item?id=48265359)).
 
 ## Uptime Kuma vs alternatives

@@ -3,7 +3,7 @@ title: Carry your design tokens into HTML email
 description: Turn a DESIGN.md into a sheet of literal values, have your agent write a receipt email from it, and check the result. With real reports, a contrast table and a dark mode.
 kind: How to
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---

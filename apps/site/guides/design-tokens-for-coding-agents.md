@@ -3,7 +3,7 @@ title: Design tokens for coding agents
 description: How to name and count design tokens so a coding agent can use them and a tool can check them, with the names, scales and contrast figures of 23 real themes.
 kind: Explained
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---

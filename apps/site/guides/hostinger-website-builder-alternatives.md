@@ -3,15 +3,13 @@ title: "Hostinger Website Builder alternatives for designers in 2027"
 description: Five Hostinger Website Builder alternatives for designers, with prices read on each vendor's own page. Siter.io, Webflow, Framer, Squarespace and Carrd, and when Hostinger is still the better buy.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Hostinger Website Builder is a drag-and-drop editor that comes with Hostinger's web hosting plans. It is aimed at getting a business online fast: templates, an AI site generator, email and a free domain for the first year. Designers often want something else. They want to place elements freely, set each screen size by hand, start from a Figma file, or keep a CMS under control.
 
-This guide covers five alternatives for designers and what each costs. We read every price on each vendor's own page on 25 November 2026, and re-read the plan prices on 10 December 2026 with no change. Framer and Squarespace showed prices in euros for our location, so those are in euros.
-
-![Hostinger's website builder page during its November sale, showing the Premium, Unlimited and Cloud Startup plans, each with its renewal price under the plan.](/guides/hostinger-website-builder-alternatives/hostinger.jpg "Hostinger's website builder plans during its November sale. The renewal line under each plan is the price to plan around. 25 November 2026")
+This guide covers five alternatives for designers and what each costs. We read every price on each vendor's own page on 25 November 2026, and re-read the plan prices on 10 December 2026 and 1 January 2027. The only price change was Hostinger Unlimited's 1-month plan, now $19.49 a month. Framer and Squarespace showed prices in euros for our location, so those are in euros.
 
 ## TL;DR
 
@@ -29,7 +27,7 @@ The builder is included in Hostinger's web hosting plans, so you pay for hosting
 | Plan | Websites | Renews at, 12 to 48-month terms | 1-month plan |
 | --- | --- | --- | --- |
 | Premium | 3 | $10.99 a month | $12.99 a month |
-| Unlimited | Unlimited, with ecommerce free for 1 year | $16.99 a month | $18.99 a month |
+| Unlimited | Unlimited, with ecommerce free for 1 year | $16.99 a month | $19.49 a month |
 | Pro (was Cloud Startup) | Unlimited | $25.99 a month | $27.99 a month |
 
 The first term costs less than the renewal rate, and that first-term price changes with each promotion. A sale was running when we checked, so we leave it out. Mailboxes and the custom domain are free for the first year. [Hostinger renewal prices in 2027](/guides/hostinger-renewal-prices/) works through the cost over several years.
@@ -59,7 +57,7 @@ The first term costs less than the renewal rate, and that first-term price chang
 
 **Pricing:** Solo is $7 a month billed yearly, or $8 month to month, for 1 website with 10 pages and 2 editor seats. Plus is $12 a month billed yearly ($14 monthly) for 3 websites and 50 pages each. Pro is $24 a month billed yearly ($28 monthly) for 5 websites with unlimited pages, and it adds Download HTML. Extra websites and seats cost $4, $6 or $8 a month on Solo, Plus and Pro. The price is the same every year: there is no first-term discount followed by a higher renewal.
 
-**Limitations:** no free plan. New accounts get a 7-day trial, and you add a card to start it. Pages and forms are capped on Solo and Plus. Monthly traffic is capped at 25, 50 or 100 GB, shared across your sites. Its pricing page lists no online store or blog CMS. Exporting your site as HTML needs Pro.
+**Limitations:** no free plan. New accounts get a 7-day trial, and you add a card to start it. Pages and forms are capped on Solo and Plus. Monthly traffic is capped at 25, 50 or 100 GB, shared across your sites. Its pricing page lists an online store on every plan, but no blog CMS. Exporting your site as HTML needs Pro.
 
 **Good for:** designers who think in frames and screen sizes, and who want to take a design from Figma to a live site without a developer.
 
@@ -101,7 +99,7 @@ The first term costs less than the renewal rate, and that first-term price chang
 
 ## 5. Carrd: cheapest for one-page sites
 
-[Carrd](https://carrd.co/) builds one-page sites: portfolios, link pages and simple landing pages.
+[Carrd](https://carrd.com/) builds one-page sites: portfolios, link pages and simple landing pages.
 
 ![Carrd's Pro plans: Pro Lite at $9 a year for 3 sites, Pro Standard at $19 a year for 10 sites and Pro Plus at $49 a year for 25 sites.](/guides/hostinger-website-builder-alternatives/carrd.jpg "Carrd's Pro plans, priced per year, 25 November 2026")
 
@@ -137,7 +135,7 @@ Webflow, Framer and Carrd have free plans with limits. Squarespace has a 14-day 
 
 ### Can I export my site from these builders?
 
-Siter.io lets you download HTML on its Pro plan. None of the other four lists an HTML export on its pricing page. If owning your files matters, see [open-source Webflow and Framer alternatives](/guides/open-source-webflow-framer-alternatives/).
+Siter.io lets you download HTML on its Pro plan. Webflow's pricing FAQ says you can export your site on any paid Workspace plan, and Carrd lists "Download Sites" on Pro Plus. Framer and Squarespace list no HTML export on their pricing pages. If owning your files matters, see [open-source Webflow and Framer alternatives](/guides/open-source-webflow-framer-alternatives/).
 
 ### Is Webflow cheaper than Hostinger?
 

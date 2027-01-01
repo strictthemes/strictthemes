@@ -3,13 +3,13 @@ title: "Mailtrap alternatives in 2027: for testing, and for sending"
 description: Seven Mailtrap alternatives in 2027, split by job. Sandboxes that catch test email, tools that check inbox placement before you send, and APIs that send it.
 kind: Roundup
 date: 2026-11-18
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Mailtrap does two different jobs. Its Email Sandbox catches the email your app sends while you build it, so nothing reaches a real person. Its Email Sending product delivers email to real people. Most "Mailtrap alternative" searches are about one of the two, and the best replacement depends on which.
 
-This guide is for developers who send email from an app, including apps built with a coding agent. It covers seven alternatives in three groups: sandboxes, a pre-send check of real inbox placement, and sending APIs. We checked every price and limit on each vendor's own page on 18 November 2026 and re-read them on 10 December 2026. One vendor changed: MailSlurp's pricing page now lists Free, Starter ($19.99), Pro ($69) and Growth ($199) plans, replacing the $49 and $79 plans we first read. Screenshot captions keep their 18 November date, so the MailSlurp image shows the old plans. The other prices are unchanged.
+This guide is for developers who send email from an app, including apps built with a coding agent. It covers seven alternatives in three groups: sandboxes, a pre-send check of real inbox placement, and sending APIs. We checked every price and limit on each vendor's own page on 18 November 2026 and re-read them on 10 December 2026. We read them all again on 1 January 2027. One vendor changed twice: on 10 December MailSlurp listed Free, Starter, Pro and Growth plans, and on 1 January 2027 it was back to a $49 testing package and a $79 previews and deliverability package, as in the screenshot below. The other prices are unchanged.
 
 ![Mailtrap's pricing page with the Email Sandbox tab open, showing the Free, Basic, Team, Business and Enterprise plans.](/guides/mailtrap-alternatives/mailtrap.jpg "Mailtrap's Email Sandbox pricing, billed yearly, 18 November 2026")
 
@@ -19,7 +19,7 @@ This guide is for developers who send email from an app, including apps built wi
 - **Best hosted sandbox for automated tests:** Mailosaur, from $20 a month billed yearly ($25 billed monthly).
 - **Best throwaway sandbox for Node apps:** Ethereal. Free, and Nodemailer can create an account in one call.
 - **Best for checking where real email lands before you send:** Unspam. A free plan each month, then pay per test.
-- **Best testing API with inbox placement built in:** MailSlurp, from $19.99 a month, with placement tests on every plan.
+- **Best testing API with inbox placement from the same vendor:** MailSlurp, $49 a month for the testing API, $79 for previews and placement, or $128 for both.
 - **Best sending APIs:** Postmark for transactional email, Resend for a generous free tier.
 
 ## What Mailtrap costs in 2027
@@ -52,7 +52,7 @@ Every sandbox plan includes an HTML check, a spam analysis, a blacklist report, 
 | Mailosaur | Sandbox | 14-day trial | $20 a month, billed yearly | Automated end-to-end tests |
 | Ethereal | Sandbox | Free | No paid plan | Quick tests from Node |
 | Unspam | Pre-send inbox placement | 5 spam tests a day, 3 placements a month | $5 monthly minimum, pay per test | Checking real inboxes before a send |
-| MailSlurp | Sandbox and inbox placement | Free plan (250 emails received) | $19.99 a month | Test API plus placement in one bill |
+| MailSlurp | Sandbox and inbox placement | Free Sandbox account | $49 a month | Test API plus placement from one vendor |
 | Postmark | Sending | 100 emails a month | $15 a month | Transactional email |
 | Resend | Sending | 3,000 emails a month | $20 a month | A free tier you can ship on |
 
@@ -102,23 +102,23 @@ Every sandbox plan includes an HTML check, a spam analysis, a blacklist report, 
 
 ![Unspam's pricing page, headed Plans that scale with your sending, with the No account and Free plans.](/guides/mailtrap-alternatives/unspam.jpg "Unspam's pricing page, 18 November 2026")
 
-**Pricing:** without an account you get 3 spam tests a day, plus 2 inbox placements and 1 device preview a month. The free plan gives 5 spam tests a day, plus 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps a month. The Custom plan is pay per test from a $5 monthly minimum: $0.18 a spam test, $0.50 an inbox placement and $0.10 a device preview. Annual billing takes 15% off. The pricing FAQ says payments are final, with no money-back guarantee.
+**Pricing:** its inbox placement page offers two free tests a month with no signup. The free plan gives 5 spam tests a day, plus 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps a month. The Custom plan is pay per test from a $5 monthly minimum: $0.18 a spam test, $0.50 an inbox placement and $0.10 a device preview. Annual billing takes 15% off. The pricing FAQ says payments are final, with no money-back guarantee.
 
 **Limitations:** it is not a sandbox. It tests email you are about to send for real, not mail from your local app. The API, the MCP server and DMARC monitoring need the Custom plan. It finds problems but does not warm up a sender or fix a blocklisting. And the largest preview tools cover more clients than its 55+.
 
 **Good for:** developers who already have a sandbox and want to know, before a launch or a big send, whether their email reaches the inbox.
 
-### 5. MailSlurp: best testing API with inbox placement built in
+### 5. MailSlurp: best testing API with inbox placement from the same vendor
 
-[MailSlurp](https://www.mailslurp.com/) sells two products. One is an email and SMS testing API, like Mailosaur. Its plans also include inbox placement tests, with a small monthly allowance.
+[MailSlurp](https://www.mailslurp.com/) sells two products. One is an email and SMS testing API, like Mailosaur. The other is email previews and deliverability, with inbox placement tests. You can buy either or both.
 
 ![MailSlurp's pricing page, with Email and SMS testing APIs at $49 a month and Email previews and deliverability at $79 a month.](/guides/mailtrap-alternatives/mailslurp.jpg "MailSlurp's pricing page, 18 November 2026")
 
-**Pricing (re-read 10 December 2026):** Free is $0 for 250 received emails and 1 placement test, with no card. Starter is $19.99 a month for 2,500 received emails and 3 placement tests. Pro is $69 for 5,000 received emails and 10 placement tests. Growth is $199 for 2 users, 5,000 received emails and 100 placement tests. Paid plans have a 7-day trial. Extra placement tests start at $1 each, and the page says paid placement is for Pro and Growth. The page has a yearly toggle but shows no yearly prices. The screenshot above, from 18 November, shows the earlier $49 and $79 plans, which the page no longer lists. It also no longer lists client previews, so check whether you can still get them.
+**Pricing (re-read 1 January 2027):** Email and SMS testing APIs is $49 a month for 1 person, 5,000 received emails and 500 external sends. Email previews and deliverability is $79 a month for 100 client previews, 25 inbox placement tests and 100 monitoring credits. Both together are $128 a month, and yearly billing takes 10% off. There is a free Sandbox account. Pay as you go, a placement test is $1 and previews start at $0.50 a target, and one-off email checks are $9 for 1, $39 for 5 or $69 for 10, valid for 365 days. Existing subscribers can keep the plans they are on.
 
-**Limitations:** the allowance of received emails is small below Growth, and the page gives no price for extra users. Placement tests are few until Growth, which has 100.
+**Limitations:** the testing API is for 1 person at $49, and placement tests are not in it: they come with the $79 package or pay as you go.
 
-**Good for:** a team that wants a test API and placement checks from one vendor and one bill.
+**Good for:** a team that wants a test API and placement checks from one vendor, at $128 a month for both.
 
 ## Sending: if you used Mailtrap to deliver email
 
@@ -152,7 +152,7 @@ Every sandbox plan includes an HTML check, a spam analysis, a blacklist report, 
 - **Your test suite signs up users and reads their email:** Mailosaur, or MailSlurp's testing API.
 - **You want a test email from Node in one line:** Ethereal.
 - **You want to know if email lands in the inbox before a launch:** Unspam's free plan, then pay per test.
-- **You want testing and placement on one bill:** MailSlurp.
+- **You want testing and placement from one vendor:** MailSlurp.
 - **You need to send transactional email:** Postmark, or Resend if a free tier matters more.
 
 Many teams use two of these: a sandbox while they build, and a placement check before they send. If your email uses your site's colors, [carry your design tokens into HTML email](/guides/design-tokens-in-html-email/) shows how to keep the two in step.

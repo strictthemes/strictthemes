@@ -3,13 +3,13 @@ title: "Vercel in 2027: what it is, features, pricing and limits"
 description: What Vercel is in 2027, what changed in 2026, the Hobby plan's non-commercial rule and limits, what Pro costs past its usage credit, lock-in and security.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Vercel is a hosting platform for web apps, especially Next.js, that deploys from a Git repository. It has a free Hobby plan, but only for personal, non-commercial use. Pro costs $20 a month for each seat that can deploy and includes $20 of usage credit, with usage billed on demand after that. Every push gets a preview address, and merging to main goes live.
 
-This guide covers what Vercel is, what changed in 2026, the Hobby plan and its limits, what Pro costs once you use it, lock-in, security and the main alternatives. Every fact below comes from Vercel's own pages: its pricing page, docs, terms and blog, which we read on 10 December 2026.
+This guide covers what Vercel is, what changed in 2026, the Hobby plan and its limits, what Pro costs once you use it, lock-in, security and the main alternatives. Every fact below comes from Vercel's own pages: its pricing page, docs, terms and blog, which we read on 10 December 2026 and again on 1 January 2027.
 
 ## What Vercel is, and what changed in 2026
 
@@ -30,7 +30,7 @@ Yes, Vercel has a free Hobby plan, but it is not for commercial use. Vercel's te
 
 Pro is $20 a month for one seat that can deploy, with $20 of usage credit that expires at the end of the month, and Vercel notifies you at 75% of it. Each extra deploying seat is $20 a month, and viewers are free. Vercel's docs warn that with Auto Approval on, a commit author to a private repository can be added as a paid Developer seat without a confirmation step, so turn that setting off if you want to approve each seat. A paid Pro team also gets one free first-year domain on 16 eligible endings such as .app, .dev and .site; it renews at the standard rate. Past the credit, usage is billed on demand: active CPU from $0.128 an hour, function invocations at $0.60 per million, image transformations from $0.05 per thousand, and builds from $0.0035 per CPU minute. Password protection is $20 a month per project.
 
-For CDN traffic, the pricing page lists 10 million requests and 1 TB of transfer a month with Pro, then from $2 per million requests and $0.15 per GB. Three docs pages, last updated on 14 and 15 September 2026, say Pro includes the lowest Flat Rate CDN tier: 1 million requests and 1 TB. Their paid tiers are $20 a month for 10 million requests, $100 for 50 million and $300 for 150 million. The pricing page's 10 million matches the size of the $20 tier, but no Vercel page says the two are the same thing. Vercel's changelog of 8 September 2026 says Flat Rate CDN is on by default for new Pro teams, so the 1 million requests in the docs is the figure to plan around, and existing teams can switch it on from the billing page. Flat Rate CDN is meant for web apps and APIs, not bulk file or media delivery, which Vercel may move to its Flex CDN tier.
+For CDN traffic, the pricing page now lists requests and data transfer on Pro as "Included in Flat Rate CDN". The Flat Rate CDN docs, last updated 16 December 2026, say Pro includes the lowest tier: 1 million requests and 1 TB a month. The paid tiers are $20 a month for 10 million requests, $100 for 50 million and $300 for 150 million. Vercel's changelog of 8 September 2026 says Flat Rate CDN is on by default for new Pro teams, and existing teams can switch it on from the billing page. Teams on on-demand pricing pay by region, from $2 per million requests and $0.15 per GB. Flat Rate CDN is meant for web apps and APIs, not bulk file or media delivery, which Vercel may move to its Flex CDN tier.
 
 New Pro teams start with a $200 a month on-demand budget and alerts. You can lower it, and you can tell Vercel to pause every project when it is reached. The bill stops, but so do your sites.
 
@@ -38,7 +38,7 @@ For every plan detail, see [Vercel pricing in 2027](/guides/vercel-pricing/).
 
 ## How do I cancel or downgrade Vercel Pro?
 
-In the dashboard, open Settings, then Billing, then Downgrade Plan. Vercel removes every member except the owner who downgrades, and you must first move any connected stores and domains. An account can have only one Hobby team, so you may have to delete or merge teams.
+In the dashboard, open Settings, then Billing, then Cancel Pro, then Cancel Pro Now. Vercel's Pro plan docs, last updated 14 December 2026, say that if the account has no other Hobby team, the Pro team is downgraded in place: its projects, stores and domains stay on it, so you don't need to move anything first. If a Hobby team already exists, the dialog merges it into the team you are downgrading and deletes it. Vercel removes every member except the owner who downgrades.
 
 ## Lock-in
 

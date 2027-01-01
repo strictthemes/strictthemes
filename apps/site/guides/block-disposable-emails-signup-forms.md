@@ -3,7 +3,7 @@ title: "How to block disposable emails on signup forms"
 description: Stop throwaway addresses at signup: check the domain against a daily disposable email list on your server, verify the mailbox before you send, and handle suspected domains without turning real people away. With code for Node.js and Python.
 kind: How to
 date: 2026-12-18
-checked: 2026-12-18
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -14,9 +14,9 @@ The simplest free source for that list is Unspam's [disposable email domains lis
 ## TL;DR
 
 - **Check the domain on your server, not only in the browser.** A check in JavaScript on the page is easy to skip.
-- **Use a list that is updated daily.** New throwaway domains appear all the time: Unspam's list added 3,343 domains in the 14 days to 18 December 2026.
+- **Use a list that is updated daily.** New throwaway domains appear all the time: Unspam's list added 4,642 domains in the 14 days to 1 January 2027.
 - **Check parent domains.** An address at `abc.mailinator.com` should match `mailinator.com`.
-- **Block confirmed domains, review suspected ones.** Unspam splits its list into 67,837 confirmed and 43,311 suspected domains.
+- **Block confirmed domains, review suspected ones.** Unspam splits its list into 70,417 confirmed and 43,465 suspected domains (1 January 2027).
 - **Verify the mailbox before you send.** A domain list can't tell you that `jnae@gmail.com` is a typo. An email verifier can.
 - **Never block Gmail, Outlook or Yahoo.** Free addresses are not disposable.
 
@@ -178,7 +178,7 @@ Check the domain against a daily disposable email list on your server, including
 
 ### Is there a free list of disposable email domains?
 
-Yes. Unspam's list is free to download as TXT, CSV or JSON and is rebuilt every night. On 18 December 2026 it had 67,837 confirmed and 43,311 suspected domains. It merges open lists such as disposable-email-domains on GitHub, which you can also use directly.
+Yes. Unspam's list is free to download as TXT, CSV or JSON and is rebuilt every night. On 1 January 2027 it had 70,417 confirmed and 43,465 suspected domains, 113,882 in all. It merges open lists such as disposable-email-domains on GitHub, which you can also use directly.
 
 ### Should I block disposable emails in JavaScript in the browser?
 

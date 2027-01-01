@@ -3,7 +3,7 @@ title: What is a DESIGN.md, and what goes in one
 description: The parts of a DESIGN.md file, with one real theme taken apart, the sizes of 23 real files, a lint run that fails on purpose and a 45-line file you can copy.
 kind: Explained
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 

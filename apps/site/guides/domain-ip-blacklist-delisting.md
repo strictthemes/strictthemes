@@ -9,7 +9,7 @@ author: andrian
 
 If your domain or IP got blacklisted, here is how to find out where and get removed. Look up your sending IP and your domain on public blacklists. Read your bounce messages to see which listings are actually blocking mail. Fix whatever caused the listing. Only then file a removal request through each list's official page. After that, set up monitoring so you hear about the next listing before your recipients do.
 
-[Unspam](https://unspam.email/) covers most of that work in one place. Its free [blacklist checker](https://unspam.email/blacklist-checker) looks up an IP, a domain or an email address in one step. Its spam test and inbox placement test show whether a listing is actually costing you the inbox, and scheduled monitoring re-runs those checks daily or weekly and alerts you when something changes. This guide walks through every step, including the parts no tool can do for you. We read the Microsoft, Google, Unspam and monitoring tool pages linked below on 24 November 2026, and re-read the Spamhaus, Microsoft, Barracuda, UCEPROTECT, SpamCop and PSBL pages on 10 December 2026. What changed: UCEPROTECT Level 1 now expires after 14 days, not seven, and PSBL's removal page no longer states an expiry time. Spamhaus's own page and your lookup result decide the steps for your listing. We could not re-open the Mailspike, MxToolbox and HetrixTools plan pages, so their figures date from 24 November.
+[Unspam](https://unspam.email/) covers most of that work in one place. Its free [blacklist checker](https://unspam.email/blacklist-checker) looks up an IP, a domain or an email address in one step. Its spam test and inbox placement test show whether a listing is actually costing you the inbox, and scheduled monitoring re-runs those checks daily or weekly and alerts you when something changes. This guide walks through every step, including the parts no tool can do for you. We read the Microsoft, Google, Unspam and monitoring tool pages linked below on 24 November 2026, and re-read the Spamhaus, Microsoft, Barracuda, UCEPROTECT, SpamCop and PSBL pages on 10 December 2026. What changed: UCEPROTECT Level 1 now expires after 14 days, not seven, and PSBL's removal page no longer states an expiry time. Spamhaus's own page and your lookup result decide the steps for your listing. On 1 January 2027 we re-read the Unspam, MxToolbox and HetrixTools pages. We could not re-open Mailspike's, so its figures date from 24 November.
 
 ## Short answer: check, fix, request removal, monitor
 
@@ -94,7 +94,7 @@ The most reliable sign is a bounce, or non-delivery report (NDR), that names the
 - **Outlook.com, for domains sending more than 5,000 emails a day:** `550 5.7.515 Access denied, sending domain ... does not meet the required authentication level`. This is an authentication failure, not a blacklist. Fix SPF, DKIM and DMARC.
 - **A sudden drop in opens at one provider,** with no bounces. That points to junk-folder placement rather than outright rejection.
 
-Unspam's inbox placement test confirms the impact. It sends your real message to seed inboxes at Gmail, Outlook, Yahoo, Zoho, ProtonMail, AOL, GMX and business mailboxes, and reports whether each copy landed in the Inbox, Promotions, Spam or went Missing. Missing is what an outright block looks like.
+Unspam's inbox placement test confirms the impact. It sends your real message to seed inboxes at Gmail, Outlook, Yahoo, iCloud Mail, Zoho, ProtonMail, AOL, GMX and business mailboxes, and reports whether each copy landed in the Inbox, Promotions, Spam or went Missing. Missing is what an outright block looks like.
 
 ## Step 3: Fix the root cause
 
@@ -188,8 +188,8 @@ A one-off lookup tells you where you stand today. Monitoring tells you when that
 | Tool | What it monitors | Lists covered | How often |
 | --- | --- | --- | --- |
 | **Unspam** | Scheduled inbox placement and spam-score tests on the messages and flows you choose. Each run re-checks authentication, content, blacklists and HTML, and alerts you when placement or the score crosses your threshold. The free checker covers IPs, domains and email addresses on demand, plus reverse DNS | Spam test: the sending IP and sender domain against blocklists, plus the links in the message. Free checker: more than 20 email IP blacklists plus domain lists such as SURBL, with Spamhaus and URIBL linked for direct checks | Daily or weekly, set per test |
-| MxToolbox | IP and domain blacklist monitoring | More than 100 blacklists in its lookup | Weekly on the free plan, for 1 domain |
-| HetrixTools | IPs, domains and IP blocks, plus Microsoft SNDS status | 94 blacklists | Every 24 hours on the free plan, for 32 IPs or domains |
+| MxToolbox | IP and domain blacklist monitoring | More than 100 blacklists in its lookup; the free monitor covers the top 30 | Weekly on the free plan, for 1 domain |
+| HetrixTools | IPs, domains and IP blocks, plus Microsoft SNDS status | 95 blacklists | Every 24 hours on the free plan, for 32 IPs or domains |
 | Validity Everest | Blocklist monitoring for IPs and domains | Not published on its product page | Not published on its product page |
 | GlockApps | IP uptime monitor checking an IP against public blacklists | Not published for the monitor. Its spam checker checks the sending IP against 50+ blocklists | Every 2 hours on free monitors; paid monitors from every minute |
 
@@ -234,7 +234,7 @@ Some listings are hard to solve alone:
 - **Infrastructure changes,** such as moving to a new ESP or warming up new IPs.
 - **Listings on major lists** that affect revenue-critical mail, such as receipts, password resets or a large customer base.
 
-Unspam works with Email Industries' deliverability consultants. They run audits, troubleshoot listings and placement problems, give infrastructure guidance, support IP warmup and recommend list hygiene, then work hands-on with your team on the email platform you already use. Every engagement starts with a consultation call and an audit. [Speak with a deliverability consultant](https://unspam.email/email-deliverability).
+Unspam partners with MailSoar, which it describes as an independent team of 25 senior consultants. They run audits, troubleshoot listings and placement problems, give infrastructure guidance, support IP warmup and recommend list hygiene, then work hands-on with your team on the email platform you already use. Every engagement starts with a free 30-minute discovery call, then an audit, and the work is quoted upfront. [Speak with a deliverability consultant](https://unspam.email/email-deliverability).
 
 ## FAQ
 

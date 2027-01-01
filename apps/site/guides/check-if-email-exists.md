@@ -3,13 +3,13 @@ title: "How to check if an email address exists without sending mail"
 description: The layers of an email check, from syntax and MX records to the SMTP RCPT TO question, why doing it yourself from a home or cloud server often fails, and the catch-all, Yahoo and greylisting cases no check can settle.
 kind: How to
 date: 2026-12-18
-checked: 2026-12-18
+checked: 2027-01-01
 author: andrian
 ---
 
 You can check whether an email address exists without sending mail by asking the domain's mail server. Look up the domain's MX records, connect to the mail server on port 25, and start a normal SMTP conversation: `HELO`, `MAIL FROM`, then `RCPT TO` with the address. A `250` reply means the server will accept mail for it; a `550` reply usually means the mailbox doesn't exist. Then hang up with `QUIT` before any message is sent.
 
-In practice, that last step is the hard part. Most cloud servers can't open port 25, many home connections can't either, some servers say yes to every address, and probing many addresses can get your IP blocked. The easy way is an email verifier that runs these checks for you, such as Unspam's free [email verifier](https://unspam.email/email-verifier), with 10 checks a day and no sign-up. We read the vendor pages, cloud provider documentation and RFCs cited here on 18 December 2026.
+In practice, that last step is the hard part. Most cloud servers can't open port 25, many home connections can't either, some servers say yes to every address, and probing many addresses can get your IP blocked. The easy way is an email verifier that runs these checks for you, such as Unspam's free [email verifier](https://unspam.email/email-verifier), with 10 checks a day and no sign-up. We read the vendor pages, cloud provider documentation and RFCs cited here on 18 December 2026, and re-read them on 1 January 2027.
 
 ## TL;DR
 

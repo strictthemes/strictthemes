@@ -3,13 +3,13 @@ title: "How to leave Framer: export options compared"
 description: What Framer lets you take with you, the plugins that copy a published site, and how to move pages, CMS content, redirects and your domain without losing search traffic.
 kind: How to
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 You cannot export a finished site from Framer with a built-in button. Framer's help center says it "does not offer HTML export for self-hosting." What you can take officially is your CMS content (CSV, through a plugin) and your redirects. To get the pages, you use a third-party plugin such as Framer to Code, or you rebuild. This guide sets out what Framer lets you take, what the export plugins do, and the steps to move without breaking links or losing search traffic.
 
-We read Framer's help center, its pricing page, the plugin listings and each host's own pages on 25 November 2026, and re-read them on 10 December 2026. Changed since then: the Full Site Export listing now says the plugin is unavailable, and Netlify's limits for Drop are added below. Framer's plan prices are unchanged.
+We read Framer's help center, its pricing page, the plugin listings and each host's own pages on 25 November 2026, and re-read them on 10 December 2026 and 1 January 2027. Changed since then: the Full Site Export plugin has been removed from the Framer Marketplace, and Framer to Code's free trial is down to 1 page. Framer's plan prices are unchanged.
 
 ## Quick answer: the steps to leave Framer
 
@@ -24,7 +24,7 @@ We read Framer's help center, its pricing page, the plugin listings and each hos
 
 - **Framer has no built-in HTML export.** Its help article "Can I export my website to HTML and self-host it?" says no. A second help article, "Porting your data from Framer", says you can download your published files. The two disagree, so don't plan on an official export.
 - **CMS content and redirects do come out officially,** as CSV files through plugins: CMS Export for collections and Redirect Sync for redirects.
-- **A full static copy needs a third-party plugin,** such as Framer to Code (no price listed) or Full Site Export ($10 a month or $99 a year after 3 free exports, but its Marketplace page showed "unavailable" on 10 December 2026). The copy can include Framer's own scripts, and forms need a new backend.
+- **A full static copy needs a third-party plugin,** such as Framer to Code (a free trial of 1 page; no full price listed). Full Site Export, another such plugin, was no longer in the Marketplace on 1 January 2027. The copy can include Framer's own scripts, and forms need a new backend.
 - **The cleanest route is often a rebuild,** in another builder or as plain HTML, using your exported content.
 - **To host static files,** Static.app is $60 a year for 2 sites. Cloudflare Pages and Netlify have free plans.
 - **Keep every URL, or redirect it with a 301,** before you point your domain away from Framer.
@@ -55,8 +55,7 @@ Your rights matter too. Framer's terms say the customer "retains ownership of th
 
 | Route | Cost | What survives | Effort | Main risk |
 | --- | --- | --- | --- | --- |
-| Static copy with Full Site Export | 3 free exports of 3 pages, then $10 a month for 50 pages a month, or $99 a year (listing as read on 25 November) | Pages, assets, CMS data the site loads, animations, as static files or a Next.js project | Low | Marketplace page showed "unavailable" on 10 December. Forms need a new backend. The copy can carry Framer's own scripts |
-| Static copy with Framer to Code | Price not listed on its Marketplace page | Pages, assets, CSS, JavaScript, fonts, in a ZIP | Low | Same as above |
+| Static copy with Framer to Code | Free trial of 1 page; full price not listed on its Marketplace page | Pages, assets, CSS, JavaScript, fonts, in a ZIP | Low | Forms need a new backend. The copy can carry Framer's own scripts |
 | Rebuild in another builder | The new builder's plan | Content, from your CSV exports and pages | Medium | Design changes, and you rebuild every page by hand |
 | Rebuild as a hand-coded or generated static site | A static host, from free | Content you move yourself | High | The most work, but nothing ties you to a platform |
 
@@ -112,21 +111,13 @@ Open every URL from step 1 on the new site. Each should load, or redirect with a
 
 Plugins in the Framer Marketplace read your published site, the way a visitor's browser does, and save it as files.
 
-### Full Site Export
+### Full Site Export, no longer listed
 
-On 10 December 2026 the plugin's Marketplace page said "This plugin isn't available on Framer Marketplace right now." Check the page before you plan around it. What follows is the listing as we read it on 25 November.
-
-[Full Site Export](https://www.framer.com/marketplace/plugins/full-site-export/) offers three outputs: a static copy of every page and asset, the same copy inside a Next.js project, and a "Readable" rebuild as React components with their own stylesheet.
-
-![The Full Site Export plugin page in the Framer Marketplace, titled Take your Framer site with you.](/guides/leave-framer/full-site-export.jpg "Full Site Export in the Framer Marketplace, 25 November 2026")
-
-**Pricing:** 3 free exports of three pages each, with no account. After that, $10 a month for 50 pages a month, or $99 a year, with 14-day refunds.
-
-**Limitations:** your site must be published. The export runs on the plugin maker's server, which receives your published site's address and your licence key. The listing says the Readable output is "close to your site, not pixel-identical", and that the export "does not change what you are licensed to own".
+Full Site Export was a second plugin of this kind. On 10 December 2026 its Marketplace page said the plugin was not available, and on 1 January 2027 the page returned "Page not found". Do not plan around it.
 
 ### Framer to Code
 
-[Framer to Code](https://www.framer.com/marketplace/plugins/framer-to-code/) packages your published site's pages, assets, CSS, JavaScript and fonts into a ZIP, and rewrites links and asset paths so the files work outside Framer. You can export the whole site or chosen pages. Its Marketplace page does not list a price.
+[Framer to Code](https://www.framer.com/marketplace/plugins/framer-to-code/) packages your published site's pages, assets, CSS, JavaScript and fonts into a ZIP, and rewrites links and asset paths so the files work outside Framer. You can export the whole site or chosen pages. Its Marketplace page, updated on 28 December 2026, says the free trial was cut from 3 pages to 1 "due to heavy demand", and it still does not list a full price.
 
 ### What to know about any static copy
 
@@ -172,7 +163,7 @@ Framer's pricing page lists Basic at $10 a month per site billed yearly, or $15 
 
 ## Which route should you choose?
 
-- **You want out quickly and the site rarely changes:** a static copy with Framer to Code (or Full Site Export, if it is listed again), hosted on Static.app or Cloudflare Pages. Replace the forms first.
+- **You want out quickly and the site rarely changes:** a static copy with Framer to Code, hosted on Static.app or Cloudflare Pages. Replace the forms first.
 - **Non-developers will keep editing the site:** rebuild in another visual builder, using your CMS export.
 - **You want to own every line and never migrate again:** rebuild as a static site.
 - **Your site leans on Framer's CMS:** export each collection to CSV first, whatever route you take.
@@ -182,7 +173,7 @@ Framer's pricing page lists Basic at $10 a month per site billed yearly, or $15 
 
 ### Can you export a Framer site to HTML?
 
-Not with a built-in feature. Framer's help article says it "does not offer HTML export for self-hosting." Marketplace plugins such as Full Site Export and Framer to Code read the published site and save it as HTML, CSS and JavaScript.
+Not with a built-in feature. Framer's help article says it "does not offer HTML export for self-hosting." Marketplace plugins such as Framer to Code read the published site and save it as HTML, CSS and JavaScript.
 
 ### Can I export my Framer CMS?
 

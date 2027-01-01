@@ -3,19 +3,19 @@ title: "How to stop bot signups: honeypots, rate limits, CAPTCHAs"
 description: Stop fake signups with cheap checks first (a honeypot field, a time-to-submit check, rate limits, a disposable domain list and double opt-in), then add an invisible challenge such as Cloudflare Turnstile, hCaptcha, reCAPTCHA, Friendly Captcha or ALTCHA. With Node.js code and a price comparison.
 kind: How to
 date: 2026-12-18
-checked: 2026-12-18
+checked: 2027-01-01
 author: andrian
 ---
 
 To stop bot signups on a form, stack several cheap checks on your server before you reach for a CAPTCHA. Add a hidden honeypot field that people never fill in, reject forms sent back faster than a person can type, limit signups per IP address and per email domain, block disposable email domains, and only add people to your list after they click a confirmation link. Most simple bots fail the first two checks. If bots still get through, add an invisible challenge such as Cloudflare Turnstile, which is free, or a privacy-focused option such as Friendly Captcha or ALTCHA.
 
-For the disposable domain check, Unspam's free [disposable email domains list](https://unspam.email/disposable-email-domains) is rebuilt every night and can be downloaded by a script. We read every price and limit below on each vendor's own page on 18 December 2026.
+For the disposable domain check, Unspam's free [disposable email domains list](https://unspam.email/disposable-email-domains) is rebuilt every night and can be downloaded by a script. We read every price and limit below on each vendor's own page on 18 December 2026, and re-read them on 1 January 2027.
 
 ## TL;DR
 
 - **Start with free checks on your server.** A honeypot field and a time-to-submit check stop most form-filling scripts, cost nothing and don't bother real people.
 - **Rate limit by IP and by email domain.** One person or one bot shouldn't be able to create hundreds of accounts in an hour.
-- **Block disposable domains.** Unspam's free list had 67,837 confirmed and 43,311 suspected domains on 18 December 2026.
+- **Block disposable domains.** Unspam's free list had 70,417 confirmed and 43,465 suspected domains on 1 January 2027.
 - **Use double opt-in.** It is the main defence against signup bombing, where bots sign up other people's addresses to flood their inboxes.
 - **Add an invisible challenge if bots still get through.** Cloudflare Turnstile is free with unlimited challenges. reCAPTCHA and hCaptcha are free up to 10,000 a month. Friendly Captcha focuses on privacy and starts at €9 a month, with a free plan for non-commercial sites. ALTCHA's open-source widget is free to self-host, and its Cloud starts at €47 a month.
 - **Always check on the server.** Anything that only runs in the browser can be skipped.
@@ -165,7 +165,7 @@ Some bots, and some people, sign up with throwaway inboxes from services such as
 
 ![Unspam's disposable email domains list, with a box to check up to 100 addresses or domains, and counts of 67,837 confirmed and 43,311 suspected domains, updated 18 December 2026.](/guides/stop-bot-signups-forms/disposable-domains-list.jpg "Unspam's disposable email domains list, 18 December 2026")
 
-[Unspam's disposable email domains list](https://unspam.email/disposable-email-domains) is free, rebuilt every night, and comes as TXT, CSV or JSON at stable URLs. On 18 December 2026 it had 67,837 confirmed and 43,311 suspected domains, with 3,343 added in the previous 14 days. Block confirmed domains, and ask for a confirmation click for suspected ones.
+[Unspam's disposable email domains list](https://unspam.email/disposable-email-domains) is free, rebuilt every night, and comes as TXT, CSV or JSON at stable URLs. On 1 January 2027 it had 70,417 confirmed and 43,465 suspected domains, with 4,642 added in the previous 14 days. Block confirmed domains, and ask for a confirmation click for suspected ones.
 
 This handler puts all four layers together. It loads the confirmed list when the app starts:
 
@@ -317,7 +317,7 @@ Not if you hide them properly. Put the field in a container with `aria-hidden="t
 
 ### Is Cloudflare Turnstile really free?
 
-Yes. On 18 December 2026, Cloudflare's plans page listed the Free plan with unlimited challenges, up to 20 widgets and 10 hostnames per widget. Enterprise, priced through sales, adds more widgets and hostnames and removes the branding.
+Yes. On 1 January 2027, Cloudflare's plans page listed the Free plan with unlimited challenges, up to 20 widgets and 10 hostnames per widget. Enterprise, priced through sales, adds more widgets and hostnames and removes the branding.
 
 ### Is reCAPTCHA still free?
 

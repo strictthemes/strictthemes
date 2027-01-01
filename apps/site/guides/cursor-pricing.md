@@ -3,13 +3,13 @@ title: "Cursor pricing in 2027: now Grok Build, weekly usage"
 description: What Cursor costs in 2027, now that it is called Grok Build and sold as part of The X Subscription. Free, Plus, Premium, Super, Ultra and Teams, the weekly usage pool, and how third-party models are billed.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Cursor is now called Grok Build. SpaceX completed its acquisition of Cursor in August 2026, and on 30 November the editor was renamed the Grok Build desktop app. Grok's announcement says the editor, your agent sessions and third-party models work as before. Plans are sold as part of The X Subscription, one subscription for Grok, Grok Build and X, and cursor.com/pricing now redirects to Grok's pricing page. There are five individual plans: Free, Plus at $8 a month, Premium at $30, Super at $100 and Ultra at $200. Each paid plan includes a weekly pool of usage for Cursor's own models. Third-party models, from OpenAI, Anthropic, Google and others, are not in the pool: on Premium and up you pay their API list price from prepaid credit.
 
-This guide is for developers who use Cursor or are choosing a coding agent. We read every number below on Grok's pricing page and in the Grok Build docs on 9 December 2026, and read the pricing page again on 10 December: the monthly prices and usage multiples are unchanged. That page shows monthly prices only, so the yearly prices below are not confirmed there, and its Teams tab shows seat prices of $30, $100 and $200 a month for Premium, Super and Ultra, as of 10 December 2026. For what Cursor is now and its security record, see [Cursor in 2027](/guides/cursor-overview/). If you are on an older Cursor plan, such as Pro or Pro+, it keeps working: see [the section on legacy plans](#if-you-are-on-a-legacy-cursor-plan).
+This guide is for developers who use Cursor or are choosing a coding agent. We read every number below on Grok's pricing page and in the Grok Build docs on 9 December 2026, and read the pricing page again on 10 December 2026 and 1 January 2027: the monthly prices and individual usage multiples are unchanged. That page shows monthly prices only, so the yearly prices below are not confirmed there, and its Teams tab shows seat prices of $30, $100 and $200 a month for Premium, Super and Ultra, as of 10 December 2026. For what Cursor is now and its security record, see [Cursor in 2027](/guides/cursor-overview/). If you are on an older Cursor plan, such as Pro or Pro+, it keeps working: see [the section on legacy plans](#if-you-are-on-a-legacy-cursor-plan).
 
 ![Grok's pricing page, where cursor.com/pricing now leads, with Free at $0, Plus at $8 and Premium at $30 a month.](/guides/cursor-pricing/grok-pricing.jpg "Grok's pricing page, 9 December 2026")
 
@@ -43,7 +43,7 @@ Prices exclude tax. Grok's pricing page shows monthly prices only; the yearly pr
 
 ## How Cursor's usage pool works
 
-The Grok Build docs describe one pool of usage per paid plan. It covers Cursor's own models, named in its docs as Grok 4.7, Grok 4.6, Grok 4.5 and Composer 2.5. The pool is shared across everything on the subscription: Agent in the editor, the `grok` terminal app (formerly the Cursor CLI), Cloud Agents, Grok Bot and the Grok apps.
+The Grok Build docs describe one pool of usage per paid plan. It covers Cursor's own models, named in its docs as Grok 4.7, Grok 4.6, Grok 4.5 and Composer 2.5, plus Grok 5 Beta for accounts in its limited beta. The pool is shared across everything on the subscription: Agent in the editor, the `grok` terminal app (formerly the Cursor CLI), Cloud Agents, Grok Bot and the Grok apps.
 
 - **It refreshes weekly.** The docs say this means one heavy day does not use up your month. Unused usage does not roll over.
 - **Models draw at different rates.** Your remaining usage and next reset date are shown in your editor settings and in the Grok dashboard.
@@ -61,9 +61,9 @@ So a developer who mostly uses Anthropic's or OpenAI's models in Cursor pays $30
 
 ## Teams and Enterprise
 
-Teams is priced per seat. Each member gets a Premium, Super or Ultra seat, at $30, $100 or $200 a month, with the same weekly usage as the individual plan. A Super seat has 3.75 times a Premium seat's usage, and an Ultra seat 12.5 times. You can mix tiers on one team. Plus is not available for teams. Teams adds centralized billing, usage analytics, team-wide privacy mode, SAML or OIDC single sign-on and a team marketplace for rules, skills and plugins.
+Teams is priced per seat. Each member gets a Premium, Super or Ultra seat, at $30, $100 or $200 a month. Grok's Teams pricing says a Super seat has 3.5 times a Premium seat's usage, and an Ultra seat 12 times. You can mix tiers on one team. Plus is not available for teams. Teams adds centralized billing, usage analytics, team-wide privacy mode, SAML or OIDC single sign-on and a team marketplace for rules, skills and plugins.
 
-**The Grok Build Token Rate** (called the Cursor Token Rate before the rename). On Teams and Enterprise, eligible third-party model requests carry an extra $0.25 per million tokens on top of the model's API price, including requests made with your own API key. It does not apply to Cursor's own models, to Cost mode, or to cache reads priced under $0.10 per million tokens. Individual plans do not pay it.
+**The Grok Build Token Rate** (called the Cursor Token Rate before the rename). On Teams and Enterprise, eligible third-party model requests carry an extra $0.25 per million tokens on top of the model's API price, including requests made with your own API key. It applies to input, output and cached tokens. It does not apply to Cursor's own models, to Cost mode, or to third-party models whose cache-read price is under $0.10 per million tokens on every pricing tier. Individual plans do not pay it.
 
 Enterprise adds pooled usage across the organization, invoicing, SCIM, granular spend controls, audit logs and priority support.
 
@@ -134,7 +134,7 @@ Cursor has a free plan, then Plus at $8 a month, Premium at $30, Super at $100 a
 
 ### Is Cursor now Grok Build?
 
-Yes. SpaceX completed its acquisition of Cursor in August 2026, and on 30 November Cursor was renamed Grok Build. The editor is now the Grok Build desktop app, and in Slack, GitHub, Linear and Jira you mention @Build instead of @Cursor from 7 December.
+Yes. SpaceX completed its acquisition of Cursor in August 2026, and on 30 November Cursor was renamed Grok Build. The editor is now the Grok Build desktop app, and in Slack, GitHub, Linear and Jira you mention @Build instead of @Cursor since 7 December.
 
 ### Why is Cursor part of The X Subscription?
 

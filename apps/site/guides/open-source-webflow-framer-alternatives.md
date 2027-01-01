@@ -3,13 +3,13 @@ title: "Open-source Webflow and Framer alternatives in 2027"
 description: Five open-source visual builders compared with Webflow and Framer. Webstudio, Silex, GrapesJS, Onlook and Puck, with their licenses, what each is for, and what self-hosting takes.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Webflow and Framer are closed platforms. Your site lives on their servers, in their format, at their price. An open-source builder lets you read the code, run it yourself, and keep your site if the company changes course. The catch is that "open-source Webflow alternative" covers very different things: a finished builder you can use today, a framework you build an editor with, or a code editor for designers.
 
-This guide sorts five real projects by what they are. We read each project's GitHub page and license on 25 November 2026 and re-read them on 10 December 2026. Star counts in the table are from 10 December and licenses are unchanged. We read Webstudio's pricing page again in a browser on 10 December: Pro is $15 and Team $35 a month billed yearly, with 100,000 page views on Pro and extra views at $20 per 100,000. Screenshot captions keep their 25 November date.
+This guide sorts five real projects by what they are. We read each project's GitHub page and license on 25 November 2026 and re-read them on 10 December 2026 and 1 January 2027. Star counts in the table are from 1 January 2027 and licenses are unchanged. We read Webstudio's pricing page again in a browser on 1 January 2027: Pro is $15 and Team $35 a month billed yearly, with 100,000 page views on Pro and extra views at $20 per 100,000. Screenshot captions keep their 25 November date.
 
 ![The Webstudio pricing page, with a choice between Cloud, where Webstudio hosts, and Self-host, where you host.](/guides/open-source-webflow-framer-alternatives/webstudio.jpg "Webstudio's pricing page, with cloud and self-host options, 25 November 2026")
 
@@ -24,13 +24,13 @@ This guide sorts five real projects by what they are. We read each project's Git
 
 ## At a glance
 
-| Project | License | What it is | Hosted option | Self-host | GitHub stars, 10 Dec 2026 |
+| Project | License | What it is | Hosted option | Self-host | GitHub stars, 1 Jan 2027 |
 | --- | --- | --- | --- | --- | --- |
-| Webstudio | AGPL-3.0 | Visual website builder | Free, Pro $15 a month billed yearly | Yes | 9.2k |
+| Webstudio | AGPL-3.0 | Visual website builder | Free, Pro $15 a month billed yearly | Yes | 9.3k |
 | Silex | AGPL-3.0 | Visual builder for static sites | Free online editor | Yes, Docker or Node.js | 3.1k |
-| GrapesJS | BSD-style | Framework for web builders | Grapes Studio, free or $8.33 a month billed yearly | You build the app | 26.5k |
-| Onlook | Apache-2.0 | Desktop editor for code | No, it runs locally | Runs on your machine | 28.3k |
-| Puck | MIT | React visual editor library | Puck Cloud | You embed it | 13.8k |
+| GrapesJS | BSD-style | Framework for web builders | Grapes Studio, free or $8.33 a month billed yearly | You build the app | 26.6k |
+| Onlook | Apache-2.0 | Desktop editor for code | No, it runs locally | Runs on your machine | 28.8k |
+| Puck | MIT | React visual editor library | Puck Cloud | You embed it | 13.9k |
 
 ## What "open source" changes, and what it doesn't
 
@@ -90,7 +90,7 @@ This guide sorts five real projects by what they are. We read each project's Git
 
 ![Puck's GitHub README, describing an open-source visual editor for React that you embed in your own app.](/guides/open-source-webflow-framer-alternatives/puck.jpg "Puck on GitHub, 25 November 2026")
 
-**Pricing:** the library is free. Puck Cloud, a hosted backend, is sold separately: its AI module is available, while Pages, Auth, Assets and Multiplayer were in early access on 10 December 2026. Its prices are on a separate pricing page.
+**Pricing:** the library is free. Puck Cloud, a hosted backend, is sold separately: its AI module is available, while Pages, Auth, Assets and Multiplayer were in early access on 1 January 2027. Its prices are on a separate pricing page.
 
 **License:** MIT, which allows internal and commercial use.
 

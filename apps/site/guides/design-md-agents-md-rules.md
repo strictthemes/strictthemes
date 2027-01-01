@@ -3,7 +3,7 @@ title: "DESIGN.md, AGENTS.md and Cursor rules: what goes where"
 description: Four kinds of instruction file for coding agents, when each is read, how long each should be, and where design rules belong. With real files for one project.
 kind: Explained
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
@@ -18,7 +18,7 @@ Three copies of a color list means three chances for one to be out of date, and 
 
 **An instruction file the agent always loads.** [`AGENTS.md`](https://agents.md/) is the common name: plain Markdown in the repository's root, with no required fields. Its own site describes it as "a README for agents" and lists Codex, Cursor and GitHub Copilot's coding agent among the tools that read it. Where a project has several, in subfolders, the one nearest the file being edited takes precedence, and an explicit instruction in the chat overrides every file. Some tools read a file with a name of their own in place of it. It is the same kind of file: your agent's instruction file (such as `AGENTS.md`).
 
-**Editor rules scoped by path.** Cursor keeps project rules in `.cursor/rules`, as `.mdc` files. (Cursor's [rules documentation](https://docs.grok.com/build/agents-window/rules) is now served from docs.grok.com, since Cursor became Grok Build on 30 November 2026.) Each has front matter with three fields, `description`, `globs` and `alwaysApply`, which decide when it applies: in every session, when the agent judges the description relevant, when a file matching the pattern is in play, or only when you mention the rule by name. Cursor's documentation says an applied rule is put at the start of the model's context. A plain `.md` file in that folder is ignored.
+**Editor rules scoped by path.** Cursor keeps project rules in `.cursor/rules`, as `.mdc` files. (Cursor's [rules documentation](https://docs.grok.com/build/agents-window/rules) is now served from docs.grok.com, since Cursor became Grok Build on 30 November 2026.) Each has front matter with three fields, `description`, `globs` and `alwaysApply`, which decide when it applies: in every session, when the agent judges the description relevant, when a file matching the pattern is in play, or only when you mention the rule by name. The Grok Build documentation says an applied rule is put at the start of the model's context. A plain `.md` file in that folder is ignored in the Agents Window, but loaded in the Terminal UI.
 
 **Skills that load on demand.** A skill is a folder holding a `SKILL.md`, which starts with a `name` (up to 64 characters, lowercase letters, digits and hyphens, matching the folder name) and a `description` (up to 1,024 characters). The Agent Skills specification describes the loading in three steps: the name and description of every skill are loaded at startup, the body of one skill is loaded when a task matches its description, and any further files in the folder are read only when needed. So a skill costs a sentence until it is used.
 
@@ -33,7 +33,7 @@ Three copies of a color list means three chances for one to be out of date, and 
 | Example path | `AGENTS.md` | `.cursor/rules/design.mdc` | `.claude/skills/<name>/SKILL.md` | `DESIGN.md` |
 | Read when | Every session | Depends on its type: always, by description, by file pattern, or by name | Name and description at startup, body when the task matches | When another file says so, and by the check |
 | Belongs in it | Build and test commands, conventions, pointers to other files | A short reminder tied to a part of the codebase | A procedure: steps, in order, with the commands | The design: values, rules, and what each is for |
-| Length | As short as you can make it: every line is read in every task | [Cursor's advice](https://docs.grok.com/build/agents-window/rules) is under 500 lines | The [Agent Skills specification](https://agentskills.io/specification) advises under 500 lines, and a body under 5,000 tokens | The 23 themes in this repo run from 177 to 191 lines |
+| Length | As short as you can make it: every line is read in every task | [Grok Build's advice](https://docs.grok.com/build/agents-window/rules) is under 500 lines | The [Agent Skills specification](https://agentskills.io/specification) advises under 500 lines, and a body under 5,000 tokens | The 23 themes in this repo run from 177 to 191 lines |
 | Can anything verify it | No | No | Its front matter can be validated. Its instructions cannot | Yes: a linter checks the file, and a check measures the pages against it |
 
 The last row is the reason design values go in `DESIGN.md` and nowhere else. A sentence in an instruction file is a request. You find out whether it was followed by looking. A token in `DESIGN.md` is data: a program can compare `#1F3BFF` with the color the browser drew.
@@ -210,7 +210,7 @@ Read the fifth row as a warning as much as a guide. The theme skills are long be
 - **The skill has a copy of the tokens.** The generated skill lists the colors and sizes "in short". Change `DESIGN.md` and that list is stale. The skill says the spec wins, and generating it again with `--force` replaces it.
 - **Skill folders differ by tool.** The command writes to `.claude/skills/`. For a tool that looks elsewhere, `--skill-out <file>` writes the same text where you say. We have not checked which folder each tool reads.
 - **Not every tool has every kind.** Path-scoped rules are described here as Cursor documents them. If your tool has only an instruction file, the two-line section above still works, and the skill's text can be pasted under it at the cost of loading it every time. Even the instruction file can need a setting: [agents.md](https://agents.md/) says Aider reads it through a `read:` entry in `.aider.conf.yml` and Gemini CLI through `context.fileName` in `.gemini/settings.json`.
-- **Rule folders differ by product.** Cursor's documentation says its Terminal UI reads `*.md` files from `.grok/rules/`, and that the `.mdc` rules do not carry over to it. Check where your tool looks before you copy a path from here.
+- **Rule folders differ by product.** The Grok Build documentation says its Terminal UI reads the `.mdc` rules (except those in subfolders), and also loads the `*.md` files in `.cursor/rules/` and `.claude/rules/` in full every session. Check where your tool looks before you copy a path from here.
 - **The check covers numbers, not sentences.** The repo's own check skill says it: `bg-primary` on a whole panel "passes the check and can still break the theme". What a color is for stays in the prose of `DESIGN.md`, and a person still reviews it.
 
 ## FAQ
@@ -219,9 +219,9 @@ Read the fifth row as a warning as much as a guide. The theme skills are long be
 
 In `DESIGN.md`. Put the colors, sizes, spacing, corners and the rules there once, and give `AGENTS.md` two lines: where the file is and which command checks the result. An instruction file is read in every session, and a copy of the values in it can go out of date without anyone noticing.
 
-### Does Cursor read AGENTS.md?
+### Does Cursor (now Grok Build) read AGENTS.md?
 
-Yes. Cursor's rules documentation says it supports `AGENTS.md` in the project root and in subdirectories, with the more specific file taking precedence. Its own scoped rules in `.cursor/rules` are a separate mechanism and can sit beside it.
+Yes. The Grok Build rules documentation says it supports `AGENTS.md` in the project root and in subdirectories, with the more specific file taking precedence. Its own scoped rules in `.cursor/rules` are a separate mechanism and can sit beside it.
 
 ### What happens when two AGENTS.md files disagree?
 

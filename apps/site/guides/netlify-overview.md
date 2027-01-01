@@ -3,13 +3,13 @@ title: "Netlify in 2027: what it is, features, pricing and limits"
 description: What Netlify is in 2027, what changed in 2026, how credits are spent, what happens when they run out, plans and prices, Netlify Server and security.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Netlify builds and hosts sites from Git, the command line or a coding agent, with a preview for every pull request. It has a free plan with 300 credits a month, Personal at $9 a month with 1,000 credits, and Pro from $20 a month with 3,000 credits and unlimited members. Since September 2025, new accounts pay in credits: deploys, bandwidth, requests and compute all draw from the monthly allowance.
 
-This guide covers what Netlify is, what changed in 2026, how credits are spent and what happens when they run out, the plans, security and the main alternatives. Every fact below comes from Netlify's own pages: its pricing page, docs and changelog, which we read on 10 December 2026.
+This guide covers what Netlify is, what changed in 2026, how credits are spent and what happens when they run out, the plans, security and the main alternatives. Every fact below comes from Netlify's own pages: its pricing page, docs and changelog, which we read on 10 December 2026 and again on 1 January 2027.
 
 ## What Netlify is, and what changed in 2026
 

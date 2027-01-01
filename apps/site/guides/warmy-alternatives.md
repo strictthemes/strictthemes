@@ -3,20 +3,20 @@ title: "Warmy alternatives in 2027: what warm-up costs per mailbox"
 description: Five Warmy alternatives in 2027, compared on what you pay for 1, 3 and 10 mailboxes. MailReach, Warmup Inbox, Mailwarm, Instantly and lemlist, with prices from each vendor's own page.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
-Warmy sells email warm-up as part of a larger deliverability platform. Plans start at $49 a month and are priced by the volume of warm-up emails you need, not by mailbox. That works for some teams. Others leave because they want a price per mailbox they can work out before a sales call, or because they only need warm-up and not the rest of the platform.
+Warmy sells email warm-up as part of a larger deliverability platform. Plans start at $48.99 a month and are priced by the volume of warm-up emails you need, not by mailbox. That works for some teams. Others leave because they want a price per mailbox they can work out before a sales call, or because they only need warm-up and not the rest of the platform.
 
-This guide is for people moving off Warmy. It compares five alternatives on what you actually pay for 1, 3 and 10 mailboxes, and on what each plan includes. We read every price on the vendor's own pricing page on 25 November 2026, leaving out Black Friday and first-month discounts, and re-read them on 10 December 2026. Warmy, Warmup Inbox, Mailwarm and Instantly were unchanged. lemlist shows the same amounts in dollars where we saw euros, and we could not confirm MailReach's single-mailbox price. Image captions keep their 25 November dates. For a broader look at warm-up tools and how they differ from placement tests, see [email warm-up tools in 2027](/guides/email-warm-up-tools/).
+This guide is for people moving off Warmy. It compares five alternatives on what you actually pay for 1, 3 and 10 mailboxes, and on what each plan includes. We read every price on the vendor's own pricing page on 25 November 2026, leaving out Black Friday and first-month discounts, and re-read them on 10 December 2026 and 1 January 2027. Warmy's plans now start at $48.99 a month, where they were $49. Warmup Inbox, Mailwarm, Instantly, lemlist and MailReach were unchanged. Image captions keep their 25 November dates. For a broader look at warm-up tools and how they differ from placement tests, see [email warm-up tools in 2027](/guides/email-warm-up-tools/).
 
 ![Warmy's pricing page, listing what every plan includes: email verification, DMARC tracking, a deliverability tester, a reputation tracker and Google Postmaster data.](/guides/warmy-alternatives/warmy.jpg "Warmy's pricing page, 25 November 2026")
 
 ## TL;DR
 
 - **Cheapest per mailbox:** Warmup Inbox, from $15 per inbox a month for 75 warm-up emails a day, with a volume discount from 6 inboxes.
-- **Best for warming a few mailboxes well:** MailReach, at €25 per mailbox a month on 25 November, with 20 spam test credits included.
+- **Best for warming a few mailboxes well:** MailReach, at €25 per mailbox a month, with 20 spam test credits included.
 - **Best for a small team that wants expert calls:** Mailwarm, from $69 a month billed yearly for 1 mailbox, with a monthly call with a deliverability expert.
 - **Best if you also send cold email:** Instantly, from $47 a month with unlimited email accounts and unlimited warm-up.
 - **Best if you already use lemlist:** its Email plan includes warm-up, from 55 a month billed yearly (euros or dollars by location).
@@ -24,7 +24,7 @@ This guide is for people moving off Warmy. It compares five alternatives on what
 
 ## What Warmy costs in 2027
 
-Warmy's pricing page shows three plan types: B2B senders, B2C senders and a custom plan. All three say "plans starting from $49 / month", with a 7-day free trial and no card. Pricing is by the volume of warm-up emails Warmy generates for you.
+Warmy's pricing page shows three plan types: B2B senders, B2C senders and a custom plan. All three say "plans starting from $48.99 / month", with a 7-day free trial and no card. Pricing is by the volume of warm-up emails Warmy generates for you.
 
 Every plan lists the same features:
 
@@ -46,8 +46,8 @@ Warmy's FAQ says you can invite as many users as you need, and that they share t
 
 | Tool | Priced by | 1 mailbox | 3 mailboxes | 10 mailboxes | Trial |
 | --- | --- | --- | --- | --- | --- |
-| Warmy | Warm-up volume | From $49 a month | Not published | Not published | 7 days, no card |
-| MailReach | Mailbox | €25 a month (25 November) | €75 a month at that rate | €250 a month at that rate | Not listed |
+| Warmy | Warm-up volume | From $48.99 a month | Not published | Not published | 7 days, no card |
+| MailReach | Mailbox | €25 a month | €75 a month at that rate | €250 a month at that rate | Not listed |
 | Warmup Inbox | Inbox | $15 a month (Basic) | $45 a month | Up to $150 a month, before the volume discount | 7 days, no card |
 | Mailwarm | Plan | $79 a month, or $69 billed yearly | $189 a month, or $159 billed yearly | $549 a month, or $479 billed yearly | Not listed |
 | Instantly | Plan | $47 a month | $47 a month | $47 a month | Not listed |
@@ -61,7 +61,7 @@ The tools count different things. MailReach and Warmup Inbox charge per mailbox.
 
 ![MailReach's pricing page, with a slider for the number of mailboxes and a price of €25 per mailbox a month.](/guides/warmy-alternatives/mailreach.jpg "MailReach's pricing page, 25 November 2026")
 
-**Pricing:** €25 per mailbox a month on 25 November, excluding tax. Yearly billing saves 20%. On 10 December the page showed a slider with $19.50 a mailbox at a larger mailbox count, so we could not confirm a current single-mailbox price. The plan includes 20 spam test credits, warm-up of up to 100 emails a day per mailbox, a reputation dashboard, and health checks for blacklists, SPF, DKIM and DMARC. Agencies can ask for custom pricing.
+**Pricing:** €25 per mailbox a month, excluding tax, re-read on 1 January 2027. Yearly billing saves 20%. The plan includes 20 spam test credits, warm-up of up to 100 emails a day per mailbox, a reputation dashboard, and health checks for blacklists, SPF, DKIM and DMARC. Agencies can ask for custom pricing.
 
 **Limitations:** the per-mailbox price adds up past a handful of mailboxes. The page shows the price for 1 mailbox, and you see your total by moving its slider. It works with Google, Outlook and any provider that supports SMTP.
 
@@ -149,7 +149,7 @@ Warm-up builds a sending history. It does not tell you where your campaigns land
 
 ### How much does Warmy cost?
 
-Warmy's plans start at $49 a month. The price depends on the volume of warm-up emails you need, and the page doesn't list prices by mailbox. There is a 7-day free trial with no card.
+Warmy's plans start at $48.99 a month. The price depends on the volume of warm-up emails you need, and the page doesn't list prices by mailbox. There is a 7-day free trial with no card.
 
 ### What is the cheapest Warmy alternative?
 

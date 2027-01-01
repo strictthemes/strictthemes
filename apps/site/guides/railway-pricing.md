@@ -3,19 +3,20 @@ title: "Railway pricing in 2027: Free, Hobby, Pro and usage"
 description: What Railway costs in 2027. The Free plan's $5 of monthly usage, the 30-day trial, Hobby at $5 and Pro at $20 with usage included, CPU and memory rates, and how to cap a bill.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Railway has a Free plan with $5 of usage a month and no card, Hobby at $5 a month and Pro at $20 a month. It charges for the CPU, memory, storage and bandwidth your app uses, billed as it runs. Each paid plan's fee comes back to you as usage credit: Hobby includes $5 of usage and Pro $20, and you pay more only when your usage goes over that amount.
 
-This guide is for developers who deploy an app, an API or a database to Railway, including apps built with a coding agent. The screenshot below is dated 19 November 2026. We re-read Railway's pricing page and docs on 10 December 2026, and one thing changed: the Free plan's usage is now $5 a month, where our November version said $1. Railway's older reference pages and several third-party guides still say $1; the pricing page, the plans docs and the free-plan docs we read now say $5. Hobby also now lists 3 members per project and 2 custom domains, and Pro 20 custom domains.
+This guide is for developers who deploy an app, an API or a database to Railway, including apps built with a coding agent. The screenshot below is dated 19 November 2026. We re-read Railway's pricing page and docs on 10 December 2026, and one thing changed: the Free plan's usage is now $5 a month, where our November version said $1. Railway's older reference pages and several third-party guides still say $1; the pricing page, the plans docs and the free-plan docs we read now say $5. Hobby also now lists 3 members per project and 2 custom domains, and Pro 20 custom domains. We read them again on 1 January 2027. Since then Railway has launched Websites (10 December 2026): static sites that are free on every plan, the Free plan included, with unmetered bandwidth and requests and one custom domain. Sandbox and VM prices have also come down.
 
 ![Railway's pricing page, with the Free plan at $0, Hobby at $5 and Pro at $20 minimum usage.](/guides/railway-pricing/railway.jpg "Railway's pricing page, 19 November 2026")
 
 ## TL;DR
 
-- **Free is $0 with $5 of usage a month,** no card. Services sleep after 5 to 10 minutes without outbound traffic. When the $5 is used, services stop until next month. No custom domains.
+- **Free is $0 with $5 of usage a month,** no card. Services sleep after 5 to 10 minutes without outbound traffic. When the $5 is used, services stop until next month. No custom domains on app services.
+- **Static websites are free on every plan,** with unmetered bandwidth and one custom domain even on Free.
 - **New accounts get a 30-day trial** with a one-time $5 credit and higher limits, then move to Free.
 - **Hobby is $5 a month, with $5 of usage included.** If your usage is $3, you pay $5. If it is $7, you pay $7.
 - **Pro is $20 a month, with $20 of usage included,** unlimited seats and 30 days of logs.
@@ -36,7 +37,7 @@ This guide is for developers who deploy an app, an API or a database to Railway,
 | Volume storage | 0.5 GB | Up to 5 GB | Up to 1 TB | Up to 5 TB |
 | Members per project | 1 | 3 | Unlimited | Unlimited |
 | Log history | 3 days | 7 days | 30 days | 90 days |
-| Custom domains | 0 | 2 | 20 | Per agreement |
+| Custom domains | 0 for services, 1 per static website | 2 | 20 | Per agreement |
 
 Railway's docs say Hobby's subscription fee is waived for a small set of active builders, judged on things like platform usage and GitHub account. If you qualify, the dashboard tells you.
 
@@ -53,7 +54,7 @@ Railway's docs say Hobby's subscription fee is waived for a small set of active 
 
 Railway meters these by the second and bills, in its words, "only for active CPU and memory". A service that uses a quarter of a vCPU on average pays for a quarter.
 
-Railway's newer sandboxes and VMs, for running agents and untrusted code, are priced separately: about $50 per vCPU a month and $50 per GB of memory a month while running.
+Railway's newer sandboxes and VMs, for running agents and untrusted code, are priced separately: $40 per vCPU a month and $20 per GB of memory a month while awake.
 
 ## How the included usage works
 
@@ -70,7 +71,7 @@ Railway's Free plan docs set these rules:
 - **When the $5 runs out,** your services stop until the next cycle or until you upgrade. Volumes and bucket files are kept.
 - **Limits:** 1 project with up to 3 services, each up to 1 vCPU and 0.5 GB of memory, plus one 0.5 GB volume.
 - **Databases** such as Postgres, Redis, MySQL and MongoDB deploy on Free as single-node databases, and sleep too. High-availability clusters need Hobby.
-- **Custom domains, cron jobs and always-on services** need Hobby. Each Free service gets a `*.up.railway.app` address.
+- **Custom domains on app services, cron jobs and always-on services** need Hobby. Static websites are the exception: they stay on and get one custom domain on Free. Each Free service gets a `*.up.railway.app` address.
 
 New accounts start with a 30-day trial: a one-time $5 credit on top of the Free plan, with higher limits (up to 2 vCPU and 1 GB per service) and services that do not sleep. Custom domains and cron jobs work during the trial. Railway's docs say accounts not verified through GitHub get a Limited Trial with restricted outbound network access. When the 30 days or the $5 end, services stop: switch to Free or upgrade to Hobby, then redeploy.
 
@@ -94,7 +95,7 @@ Usage for Railway's AI agent is tracked separately, with a default hard limit of
 
 ## If your site is only static files
 
-Railway runs servers and databases. A site that is only HTML, CSS and images does not need either. These hosts serve static files without one:
+Railway now hosts static sites too. Its Websites docs say "Static websites are free on all plans, including the Free plan, with unmetered bandwidth and request counts", with one custom domain on Free and more on Hobby and Pro. Railway's pricing page still lists Free's custom domains as trial only, so check your dashboard. If you want a static host that is not tied to an app platform, these serve static files too:
 
 | Host | Price | Custom domain | Metered | Git needed |
 | --- | --- | --- | --- | --- |
@@ -110,7 +111,7 @@ Railway runs servers and databases. A site that is only HTML, CSS and images doe
 
 What it does not do: it runs no server code, so your API stays on Railway. There is no free plan, only a 7-day trial on a free subdomain. It does not build from Git. And 500 MB of storage on Starter is small for an image-heavy site.
 
-**Good for:** a marketing site or landing page with a custom domain, where Railway's Free plan would not allow one.
+**Good for:** a marketing site or landing page with forms, analytics and flat pricing, kept apart from your app platform.
 
 ### Cloudflare Pages
 
@@ -136,7 +137,7 @@ Railway and Render are the closest pair: Railway bills by use, Render by fixed i
 - **A side project that must stay up, or needs a custom domain:** Hobby at $5. Small apps often stay inside the included $5.
 - **A team, or an app in production:** Pro at $20, with unlimited seats and 30 days of logs.
 - **Any paid plan:** set a hard usage limit you can afford.
-- **A site that is only static files:** a static host, such as Static.app or Cloudflare Pages.
+- **A site that is only static files:** Railway Websites if your app is already there, or a static host such as Static.app or Cloudflare Pages.
 
 Wherever you deploy, check the live page, not only the build. [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/) shows how.
 
@@ -144,7 +145,7 @@ Wherever you deploy, check the live page, not only the build. [Put an agent-buil
 
 ### Is Railway free?
 
-Yes, there is a Free plan with $5 of usage a month and no card. Its services sleep when idle, and stop when the $5 is used up until the next month. It has no custom domains. New accounts also get a 30-day trial with a one-time $5 credit.
+Yes, there is a Free plan with $5 of usage a month and no card. Its services sleep when idle, and stop when the $5 is used up until the next month. Its app services get no custom domain, but a static website gets one. New accounts also get a 30-day trial with a one-time $5 credit.
 
 ### How much does Railway cost per month?
 

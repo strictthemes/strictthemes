@@ -3,12 +3,12 @@ title: Use a DESIGN.md with Bootstrap
 description: Map the tokens of a DESIGN.md onto Bootstrap 5's Sass variables by hand, see which Bootstrap defaults a strict spec rejects, and get a Bootstrap page to pass Strict Check.
 kind: How to
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
 
-**Quick answer:** `@strictthemes/spec` has no Bootstrap export, so you map a `DESIGN.md` onto Bootstrap 5 by hand: set the Sass variables before the Bootstrap import, write a little plain CSS for what variables cannot reach (dark-mode fills, per-size type styles), then run Strict Check on the built page. In our run on Bootstrap 5.3.9 the stock page scored 64.9%, the variables alone 93%, and the finished stylesheet 100%. Bootstrap 5.3.9 is still the current release on getbootstrap.com as of 10 December 2026.
+**Quick answer:** `@strictthemes/spec` has no Bootstrap export, so you map a `DESIGN.md` onto Bootstrap 5 by hand: set the Sass variables before the Bootstrap import, write a little plain CSS for what variables cannot reach (dark-mode fills, per-size type styles), then run Strict Check on the built page. In our run on Bootstrap 5.3.9 the stock page scored 64.9%, the variables alone 93%, and the finished stylesheet 100%. Bootstrap 5.3.9 is still the current release on getbootstrap.com as of 1 January 2027. Use Sass 1.x: Sass 2.0 (16 December 2026) removed functions Bootstrap 5.3.9 calls, and the build fails.
 
 A coding agent writes Bootstrap fluently and generically. Ask for a pricing page and you get the blue of `btn-primary`, 6px corners and `mb-3` under everything. The page works, and it looks like every other Bootstrap page.
 
@@ -33,10 +33,11 @@ $primary: #963614;
 ```
 
 ```bash
+npm i -D sass@1
 npx sass --load-path=node_modules --quiet-deps --silence-deprecation=import,global-builtin scss/custom.scss dist/app.css
 ```
 
-The `--silence-deprecation` flags hide Dart Sass warnings about `@import` and global functions. Bootstrap's docs say these warnings do not prevent compiling and can be ignored for now, while the project works on a long-term fix.
+The `--silence-deprecation` flags hide Dart Sass warnings about `@import` and global functions. Bootstrap's docs say these warnings do not prevent compiling and can be ignored for now, while the project works on a long-term fix. That holds on Sass 1.x only. Sass 2.0 turned the global functions (`red()`, `green()`, `blue()` and others) from warnings into errors: on Sass 2.3.0 the same file stops with `Undefined operation "red(#963614) > 0"` inside Bootstrap's `_functions.scss`. Pin `sass@1` until Bootstrap ships a fix; 1.109.0 compiles it.
 
 ### Colors
 
@@ -268,7 +269,7 @@ Yes, by hand. `@strictthemes/spec` exports `tailwind`, `shadcn`, `shadcn-css`, `
 
 ### Which Bootstrap version does this guide use?
 
-Bootstrap 5.3.9 with Sass 1.108.2. Bootstrap 5.3.9 is the version the Bootstrap site's download page shows as current.
+Bootstrap 5.3.9 with Sass 1.108.2. Bootstrap 5.3.9 is the version the Bootstrap site's download page shows as current on 1 January 2027. It does not compile with Sass 2, so pin `sass@1`.
 
 ### Why does Strict Check fail a stock Bootstrap page?
 

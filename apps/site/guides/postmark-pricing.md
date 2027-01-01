@@ -3,13 +3,13 @@ title: "Postmark pricing in 2027: Basic, Pro, Platform, free plan"
 description: What Postmark costs in 2027 at each volume, from the free 100 emails a month to 1.5 million, what each plan adds, the add-ons, and how it compares with Resend.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Postmark sends transactional email: password resets, receipts, sign-in links. It has a free developer plan with 100 emails a month, and three paid plans whose price rises with the number of emails you send. At 10,000 emails a month, Basic is $15, Pro is $16.50 and Platform is $18.
 
-This guide is for developers who send email from an app. It covers what each plan costs at each volume, what the plans add, the add-ons, and what Postmark does not tell you about where your email lands. We read every number below on Postmark's pricing page on 18 November 2026, and re-read the page on 10 December 2026. The plan prices at 10,000 emails, overage rates and add-on prices were the same; the larger volume steps in the tables are from 18 November.
+This guide is for developers who send email from an app. It covers what each plan costs at each volume, what the plans add, the add-ons, and what Postmark does not tell you about where your email lands. We read every number below on Postmark's pricing page on 18 November 2026, and re-read the page on 10 December 2026. The plan prices at 10,000 emails, overage rates and add-on prices were the same; the larger volume steps in the tables are from 18 November. On 1 January 2027 we stepped the slider through every volume: all prices matched.
 
 ![Postmark's pricing page, headed Simple pricing that scales with your business, with a slider for monthly email volume.](/guides/postmark-pricing/postmark.jpg "Postmark's pricing page, 18 November 2026")
 

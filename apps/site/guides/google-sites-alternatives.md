@@ -3,13 +3,13 @@ title: "Google Sites alternatives in 2027: pick by what you need"
 description: Google Sites is quick to start and hard to grow. Eight alternatives in 2027, grouped by job, with prices checked on each vendor's page, and how to move your site off Google Sites.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Google Sites is the fastest way to put a page online if you already work in Google. You build it with your Google account, drop in Docs, Sheets and Forms, and publish. The trouble starts when the site needs to do more than show those files. Code only goes in through embed boxes. A custom domain needs a subdomain such as www. And there is no plan to upgrade to.
 
-This guide is for two kinds of readers. Teams leaving Google Sites for a better public site or a better internal wiki. And people who can produce plain HTML, by hand or with a coding agent, and want a place to host it. We group the alternatives by job, not in one long ranking. We read every price on each vendor's own page on 25 November 2026, and re-read them on 10 December 2026. Only Notion's custom domain price was added; the screenshot captions keep their 25 November dates.
+This guide is for two kinds of readers. Teams leaving Google Sites for a better public site or a better internal wiki. And people who can produce plain HTML, by hand or with a coding agent, and want a place to host it. We group the alternatives by job, not in one long ranking. We read every price on each vendor's own page on 25 November 2026, and re-read them on 10 December 2026 and 1 January 2027. Since November, Notion's custom domain price was added, Siter.io lists an online store, and the Carrd and Webflow export cells are corrected; the screenshot captions keep their 25 November dates.
 
 ![Google's help page "Use a custom domain for your site", with the steps to connect a domain to a site in Google Sites.](/guides/google-sites-alternatives/google-sites-domain.jpg "Google Sites help: use a custom domain, 25 November 2026")
 
@@ -40,11 +40,11 @@ What it doesn't list: a blog, a store, member logins, or any paid tier with more
 | Static.app | Hosting HTML you or an agent wrote | 7-day trial, no card | $60 a year | Yes, from Starter | Your files are yours |
 | Cloudflare Pages | Free static hosting with Git | Free plan | Free | Yes | Your files are yours |
 | GitHub Pages | Free personal and project sites | Free for public repos | Free | Yes | Your files are yours |
-| Carrd | One-page sites | 3 sites with Carrd branding | $19 a year with custom domain | Pro Standard and up | Not listed |
+| Carrd | One-page sites | 3 sites with Carrd branding | $19 a year with custom domain | Pro Standard and up | Download Sites on Pro Plus |
 | Siter | Designed multi-page sites | 7-day trial, card needed | $7 a month, billed yearly | Yes | HTML on Pro |
 | Notion Sites | Team wiki or docs | notion.site address | €9.50 per seat a month, billed yearly | $8 a month per domain, billed yearly | Notion's own exports |
 | Squarespace | Polished site or small store | 14-day trial | €12 a month, billed yearly | Yes | Not listed |
-| Webflow | Sites that need a CMS | Starter, 2 pages | $15 a month per site, billed yearly | Basic and up | Not listed |
+| Webflow | Sites that need a CMS | Starter, 2 pages | $15 a month per site, billed yearly | Basic and up | On paid Workspace plans |
 | Framer | Animated marketing sites | Framer domain | €10 a month, billed yearly | Basic and up | See our Framer guide |
 
 ## If you can write HTML, or a coding agent can
@@ -65,7 +65,7 @@ Google Sites only lets your code into embed boxes. If you can produce a whole pa
 
 ### 2. Cloudflare Pages: best free host if you use Git
 
-[Cloudflare Pages](https://pages.cloudflare.com/) serves static sites from Cloudflare's network. You deploy from a Git repository or from its command-line tool. Cloudflare's limits page lists 500 builds a month on the free plan.
+[Cloudflare Pages](https://www.cloudflare.com/products/pages/) serves static sites from Cloudflare's network. You deploy from a Git repository or from its command-line tool. Cloudflare's limits page lists 500 builds a month on the free plan.
 
 **Pricing:** free for most small sites. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) covers the paid limits.
 
@@ -87,7 +87,7 @@ Google Sites only lets your code into embed boxes. If you can produce a whole pa
 
 ### 4. Carrd: cheapest for a one-page site
 
-[Carrd](https://carrd.co/) builds one-page sites: a profile, a landing page, a link page.
+[Carrd](https://carrd.com/) builds one-page sites: a profile, a landing page, a link page.
 
 ![Carrd's Pro page, saying Pro starts at $19 a year and listing custom domains with full SSL support.](/guides/google-sites-alternatives/carrd.jpg "Carrd Pro, 25 November 2026")
 
@@ -105,7 +105,7 @@ Google Sites only lets your code into embed boxes. If you can produce a whole pa
 
 **Pricing:** Solo is $7 a month billed yearly, or $8 month to month, for 1 site, 10 pages and 3 forms. Plus is $12 a month billed yearly, or $14, for 3 sites and 50 pages. Pro is $24 a month billed yearly, or $28, for 5 sites with unlimited pages and forms, and it adds Download HTML. Extra sites cost $4, $6 or $8 a month by plan.
 
-**Limitations:** no free plan. Every plan starts with a 7-day trial that needs a card. Pages are capped on Solo and Plus. Its pricing page lists no store and no blog. HTML download is on Pro only.
+**Limitations:** no free plan. Every plan starts with a 7-day trial that needs a card. Pages are capped on Solo and Plus. Its pricing page lists an online store on every plan, but no blog. HTML download is on Pro only.
 
 **Good for:** a small business or designer who wants a site that doesn't look like a template, with forms, and a way to take the files later.
 

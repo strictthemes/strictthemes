@@ -3,13 +3,13 @@ title: "Framer in 2027: Agents, AI credits, pricing and limits"
 description: What Framer is in 2027, what changed in 2026, how AI credits for Agents work, what each site plan and add-on costs, and whether you can move your site off it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Framer is a website builder for designers: you design on a canvas, and Framer hosts the result. It has a free plan on a Framer domain, and paid plans from $10 a month per site billed yearly ($15 billed monthly). In June 2026 it launched Framer 3.0 with AI Agents that build and edit pages for you, moved AI features to monthly credits, cut the price of an editor seat and retired its Scale plan. Framer still does not export a site as HTML to host elsewhere.
 
-This guide covers what Framer does, what changed in 2026, how AI credits work, what each plan and add-on costs, and what leaving involves. Every fact about Framer comes from Framer's own pages (pricing, help center, blog, updates and security page), checked on 10 December 2026; the section on user opinions is the exception and is labelled.
+This guide covers what Framer does, what changed in 2026, how AI credits work, what each plan and add-on costs, and what leaving involves. Every fact about Framer comes from Framer's own pages (pricing, help center, blog, updates and security page), checked on 10 December 2026 and re-read on 1 January 2027; the section on user opinions is the exception and is labelled.
 
 ## What Framer is, and what changed in 2026
 
@@ -37,11 +37,13 @@ Framer prices each site separately. Prices from its pricing page, in US dollars 
 | Domain | Framer domain only | Custom domain | Custom domain | Custom |
 | Pages | | 30 | 150 | Custom |
 | CMS collections | | 2 | 10 | Custom |
+| CMS items | | 1,000 | 2,500 | Custom |
+| Automations | 1 | 3 | 10 | Custom |
 | Bandwidth a month | 5 GB | 50 GB | 100 GB | Custom |
 | AI credits | 500, to try Agents | 1,000 a month | 3,000 a month | Volume |
 | Extras | | | Redirects, staging, branching | SSO, SCIM, unlimited editors |
 
-A free domain name is included with yearly billing. Extra editors are $20 a month on yearly billing and $30 on monthly; viewers are free. Bandwidth over the limit is billed at $6 per 10 GB, or $50 per 100 GB as an add-on. Translation is $20 a month per locale, Convert (A/B tests and funnels) $50 per 500,000 events, and Advanced hosting $200. Framer's FAQ calls the free plan "ideal for non-commercial use", and says it includes 10 CMS collections, 1,000 pages, 5 MB uploads, one free locale and up to three editors, figures that do not match the plan table's blanks, so confirm them. Content editor seats are $10 a month. Framer's pricing page says users in the EU or Turkey can get a refund within 14 days of buying, by contacting support.
+A free domain name is included with yearly billing. Extra editors are $20 a month on yearly billing and $30 on monthly; viewers are free. Bandwidth over the limit is billed at $6 per 10 GB; on Basic and Pro you can instead buy a bandwidth add-on at $4 per 10 GB, up to 2 TB. Pro also sells extra pages at $20 per 100 (up to 700) and extra CMS collections at $40 per 10 (up to 40). Framer's pricing page showed us these prices in euros on 1 January 2027; the amounts are the same as the dollar figures in this guide. Translation is $20 a month per locale, Convert (A/B tests and funnels) $50 per 500,000 events, and Advanced hosting $200. Framer's FAQ calls the free plan "ideal for non-commercial use", and says it includes 10 CMS collections, 1,000 pages, 5 MB uploads, one free locale and up to three editors, figures that do not match the plan table's blanks, so confirm them. Framer's pricing page says users in the EU or Turkey can get a refund within 14 days of buying, by contacting support.
 
 ## Can you leave Framer?
 

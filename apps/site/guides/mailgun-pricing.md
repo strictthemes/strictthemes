@@ -1,21 +1,21 @@
 ---
 title: "Mailgun pricing in 2027: Free, Basic, Foundation and Scale"
-description: What Mailgun costs in 2027. The free plan's 100 emails a day, Basic, Foundation and Scale prices by volume, overage rates, log retention, dedicated IPs and validations.
+description: What Mailgun costs in 2027. The free plan's 100 emails a day (up to 3,000 a month), Basic, Foundation and Scale prices by volume, overage rates, log retention, dedicated IPs and validations.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
-Mailgun has four plans for sending email. Free sends 100 emails a day. Basic is $15 a month for 10,000 emails. Foundation is $35 a month for 50,000, and Scale is $90 a month for 100,000. Foundation and Scale rise with the volume you choose, and both come with one month free.
+Mailgun has four plans for sending email. Free sends 100 emails a day, up to 3,000 a month. Basic is $15 a month for 10,000 emails. Foundation is $35 a month for 50,000, and Scale is $90 a month for 100,000. Foundation and Scale rise with the volume you choose, and both come with one month free.
 
-This guide is for developers who send email from an app. We read every number below on Mailgun's pricing page on 19 November 2026, with the currency set to US dollars, and re-read it on 10 December 2026. The plan prices, overage rates and free plan were the same. The page showed prices only for 50,000 and 100,000 emails on the 10 December read, so the higher volume steps below are from 19 November.
+This guide is for developers who send email from an app. We read every number below on Mailgun's pricing page on 19 November 2026, with the currency set to US dollars, and re-read it on 10 December 2026. The plan prices, overage rates and free plan were the same. The page showed prices only for 50,000 and 100,000 emails on the 10 December read, so the higher volume steps below are from 19 November. On 1 January 2027 the prices were the same, the free plan also showed 3,000 emails a month included, and the slider showed Scale at $215 for 250,000 emails.
 
 ![Mailgun's pricing page, with Free at $0, Basic at $15, Foundation at $35 and Scale at $90 a month.](/guides/mailgun-pricing/mailgun.jpg "Mailgun Send pricing, 19 November 2026")
 
 ## TL;DR
 
-- **Free is 100 emails a day,** with 1 sending domain and 1 day of logs.
+- **Free is 100 emails a day, up to 3,000 a month,** with 1 sending domain and 1 day of logs.
 - **Basic is $15 a month for 10,000 emails,** with no daily limit. Extra emails cost from $1.80 per 1,000.
 - **Foundation is $35 for 50,000 or $75 for 100,000,** with 1,000 sending domains and 5 days of logs. Extra emails from $1.30 per 1,000.
 - **Scale is $90 for 100,000 and $1,250 for 2.5 million,** with 30 days of logs, SSO, dedicated IP pools and 5,000 validations.
@@ -27,7 +27,7 @@ This guide is for developers who send email from an app. We read every number be
 | | Free | Basic | Foundation | Scale |
 | --- | --- | --- | --- | --- |
 | Price | $0 | $15 a month | From $35 a month | From $90 a month |
-| Emails included | 100 a day | 10,000 a month | From 50,000 a month | From 100,000 a month |
+| Emails included | 100 a day, 3,000 a month | 10,000 a month | From 50,000 a month | From 100,000 a month |
 | Extra emails, per 1,000 | Not available | From $1.80 | From $1.30 | From $1.10 |
 | Sending domains | 1 | 1 | 1,000 | 1,000 |
 | Log retention | 1 day | 1 day | 5 days | 30 days |
@@ -44,6 +44,7 @@ Mailgun's page has a slider for monthly volume. Basic stays at $15 for 10,000 em
 | --- | --- | --- |
 | 50,000 | $35 | Not offered |
 | 100,000 | $75 | $90 |
+| 250,000 | Not read | $215 |
 | 500,000 | Not offered | $400 |
 | 1,000,000 | Not offered | $700 |
 | 2,500,000 | Not offered | $1,250 |
@@ -88,7 +89,7 @@ What it does not do: it is not a sandbox for development email, and it does not 
 
 ## Which Mailgun plan should you choose?
 
-- **Testing an integration, or a tiny app:** Free, at 100 emails a day.
+- **Testing an integration, or a tiny app:** Free, at 100 emails a day and 3,000 a month.
 - **One app, one domain, up to 10,000 emails a month:** Basic at $15.
 - **50,000 emails, or many sending domains:** Foundation at $35. Try it free for a month.
 - **100,000 emails or more, a team that needs SSO, or longer logs:** Scale, from $90.
@@ -97,7 +98,7 @@ What it does not do: it is not a sandbox for development email, and it does not 
 
 ### Is Mailgun free?
 
-Yes, there is a free plan with 100 emails a day, 1 custom sending domain and 1 day of logs. Foundation and Scale also come with one month free before billing starts.
+Yes, there is a free plan with 100 emails a day (up to 3,000 a month), 1 custom sending domain and 1 day of logs. Foundation and Scale also come with one month free before billing starts.
 
 ### How much does Mailgun cost?
 

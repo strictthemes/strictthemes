@@ -3,7 +3,7 @@ title: shadcn blocks and registries explained
 description: A registry is JSON files that the shadcn command turns into files in your project. What themes, blocks, components and fonts are, counted and installed from a live registry.
 kind: Explained
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
@@ -12,7 +12,7 @@ A shadcn registry is a set of JSON files, each describing one item such as a the
 
 `npx shadcn@latest add` followed by a web address is now a common way to hand someone a button, a whole page or a color theme. It looks like installing a package. It is not: nothing is added to `node_modules` for the component itself, and there is no version to update later. The command copies source code into your project and leaves.
 
-Knowing what it copies, and from where, tells you what to expect from any "shadcn block" you find, and what a coding agent can do with one. This guide takes one live registry apart: the one on this site, read on 13 November 2026 with shadcn 4.23.0. On 10 December 2026 the latest release on npm was 4.24.1; the runs below were not repeated, and the format facts were re-read against the [shadcn registry documentation](https://ui.shadcn.com/docs/registry/registry-item-json) that day.
+Knowing what it copies, and from where, tells you what to expect from any "shadcn block" you find, and what a coding agent can do with one. This guide takes one live registry apart: the one on this site, read on 13 November 2026 with shadcn 4.23.0. On 1 January 2027 the latest release on npm was still 4.24.1; the runs below were not repeated, and the format facts were re-read against the [shadcn registry documentation](https://ui.shadcn.com/docs/registry/registry-item-json) that day.
 
 ## What is a shadcn registry?
 

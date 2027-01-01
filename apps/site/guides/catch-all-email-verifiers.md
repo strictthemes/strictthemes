@@ -3,13 +3,13 @@ title: "Best email verifiers for catch-all domains in 2027"
 description: Six email verifiers compared on how they handle catch-all (accept-all) domains, whether you pay for addresses they can't confirm, and what 1,000 checks cost.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-18
+checked: 2027-01-01
 author: andrian
 ---
 
 Some mail servers say yes to every address on their domain. Ask about `jane@example.com` or `zzz123@example.com`, and the answer is the same: accepted. These are catch-all, or accept-all, domains. They are common at companies, which makes them a problem for anyone verifying a B2B list.
 
-This guide compares six email verifiers on what they do with catch-all addresses, whether they charge for results they can't confirm, and what 1,000 checks cost. We read every price and feature on each vendor's own pages on 25 November 2026 and re-read them on 10 and 18 December 2026. The changes on 18 December: MillionVerifier now lists a smaller pack, 10,000 credits for $39, and Bouncer now lists 100 free credits for new accounts. Emailable's prices follow the visitor's currency: we have seen both $38 and €38 for 5,000 credits.
+This guide compares six email verifiers on what they do with catch-all addresses, whether they charge for results they can't confirm, and what 1,000 checks cost. We read every price and feature on each vendor's own pages on 25 November 2026 and re-read them on 10 and 18 December 2026 and on 1 January 2027, when nothing had changed. The changes on 18 December: MillionVerifier now lists a smaller pack, 10,000 credits for $39, and Bouncer now lists 100 free credits for new accounts. Emailable's prices follow the visitor's currency: we have seen both $38 and €38 for 5,000 credits.
 
 ## TL;DR
 
@@ -107,7 +107,7 @@ What verifiers do about it:
 
 **What you pay for:** one credit per verification. Duplicates and unknown results are refunded to your balance when the list finishes.
 
-**Pricing:** 5,000 credits cost $38 ($0.0076 each), the minimum purchase. The calculator goes up to 1 million; in euros, as our browser showed it on 18 December, 10,000 cost €60 and 100,000 cost €420. We have seen the same 5,000 price in both dollars and euros, so the currency follows the visitor. A new account includes 250 free credits.
+**Pricing:** 5,000 credits cost $38 ($0.0076 each), the minimum purchase. The calculator goes up to 1 million; in euros, as our browser showed it on 1 January 2027, 10,000 cost €60 and 100,000 cost €420. We have seen the same 5,000 price in both dollars and euros, so the currency follows the visitor. A new account includes 250 free credits.
 
 **Limitations:** it detects accept-all addresses but doesn't claim to resolve them.
 
@@ -158,4 +158,4 @@ It varies. MillionVerifier says it doesn't charge for catch-alls it can't resolv
 
 ### What is the cheapest email verifier for large lists?
 
-Of the six here, MillionVerifier: $39 for 10,000 credits, $89 for 50,000, or 1 million for $449. For 100,000 checks, Unspam is next, at $258 a month ($2.58 per 1,000) on its Custom plan, then Bouncer at $400 and Kickbox at $500 for a one-time pack.
+Of the six here, MillionVerifier: $39 for 10,000 credits, $89 for 50,000, or 1 million for $449. For 100,000 checks, MillionVerifier costs $149, Unspam $258 a month ($2.58 per 1,000) on its Custom plan, Bouncer $400, Emailable €420 (in euros, as our browser showed it), Kickbox $500 for a one-time pack and ZeroBounce $649 pay as you go.

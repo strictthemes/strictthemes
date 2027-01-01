@@ -3,7 +3,7 @@ title: Move a Wix, Squarespace or Webflow site to static HTML
 description: Copy a builder site with the Static.app Chrome Extension, turn its look into a DESIGN.md, edit it with a coding agent that sticks to your colors and type, and publish it on a static host.
 kind: How to
 date: 2026-12-03
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -15,7 +15,7 @@ This guide does both parts. It copies the site with a free Chrome extension. The
 
 ![A diagram in four steps. Copy: your builder site, copied as HTML, CSS, images and fonts. Measure: a DESIGN.md with colors, type and spacing as rules. Edit: a coding agent changes pages, then runs the check. Publish: a static host on your domain, with forms reconnected.](/guides/move-builder-site-to-static-html/flow.svg "What this guide sets up")
 
-We read the extension's Chrome Web Store listing, Static.app's extension and pricing pages, and each builder's own help or pricing page on 3 December 2026. We re-read Static.app's extension and pricing pages on 10 December 2026: the page limit, steps and plan prices are unchanged. We could not re-open the Chrome Web Store listing then, so the version and user count come from 3 December.
+We read the extension's Chrome Web Store listing, Static.app's extension and pricing pages, and each builder's own help or pricing page on 3 December 2026. We re-read Static.app's extension and pricing pages on 10 December 2026 and 1 January 2027, with each builder's help pages: the page limit, steps and plan prices are unchanged. By 1 January the Web Store listing was renamed "Static.app Website Copier: Download & Host Any Website", and the panel also publishes a folder, files or a ZIP you drop on it.
 
 ## Quick answer: the steps
 
@@ -28,7 +28,7 @@ We read the extension's Chrome Web Store listing, Static.app's extension and pri
 
 ## TL;DR
 
-- **Copy the site** with the [Static.app Chrome Extension](https://chromewebstore.google.com/detail/staticapp-chrome-extensio/afljgceofpmlepeplggfnkmfkhjbpogo). It is free. It saves the open page, or every page on the domain, as HTML, CSS, images and fonts, after each page has finished loading.
+- **Copy the site** with the [Static.app Chrome Extension](https://chromewebstore.google.com/detail/staticapp-website-copier/afljgceofpmlepeplggfnkmfkhjbpogo). It is free. It saves the open page, or every page on the domain, as HTML, CSS, images and fonts, after each page has finished loading.
 - **Save a ZIP** without an account, or publish straight to Static.app with one.
 - **Measure the copy** into a `DESIGN.md` with one command: `npx @strictthemes/check generate`.
 - **Edit with a coding agent** that reads the `DESIGN.md`, then run the check to catch values that are off the scale.
@@ -40,7 +40,7 @@ We read the extension's Chrome Web Store listing, Static.app's extension and pri
 
 | Route | What you get | Cost | Works with JavaScript-built pages | Main limit |
 | --- | --- | --- | --- | --- |
-| Static.app Chrome Extension | HTML, CSS, JavaScript, images and fonts for one page or every page on the domain, links rewritten, as a ZIP or a Static.app site | Free. Publishing needs a Static.app account | Yes. Each page is saved after it finishes loading | Server features don't come along. New: version 1.0.1, 5 users, no ratings yet |
+| Static.app Chrome Extension | HTML, CSS, JavaScript, images and fonts for one page or every page on the domain, links rewritten, as a ZIP or a Static.app site | Free. Publishing needs a Static.app account | Yes. Each page is saved after it finishes loading | Server features don't come along |
 | Webflow's own export | The site's code, to host anywhere | Any paid Webflow Workspace plan | Not stated on the pricing page | CMS content exports collection by collection, and forms stop working |
 | Squarespace's own export | An `.xml` file of some content, for import into WordPress | Included | Not applicable | No style settings or custom CSS, one blog page only, and many page types left out |
 | HTTrack | A mirror of the site's files in a local folder | Free, GPL | Its FAQ says JavaScript-heavy sites "might be bogus/incomplete" | A desktop app to install and configure |
@@ -56,9 +56,7 @@ We could not find a Wix help page on exporting a site, so Wix's own options are 
 
 ## 1. Copy the site with the Static.app Chrome Extension
 
-![The Static.app Chrome Extension listing in the Chrome Web Store, showing 5 users and the overview line: Grab any website and publish it to Static.app in seconds.](/guides/move-builder-site-to-static-html/web-store.jpg "Chrome Web Store, Static.app Chrome Extension, 3 December 2026")
-
-Install the extension from the Chrome Web Store. The listing names the developer as Designmodo Inc. and the version as 1.0.1, at 442 KiB.
+Install the extension from the Chrome Web Store, where it is listed as "Static.app Website Copier: Download & Host Any Website".
 
 Then open your live site and click the extension's icon. Static.app's page describes three steps:
 
@@ -193,7 +191,7 @@ You can publish from the extension: pick a new site or an existing one, and clic
 - Medium is $120 a year for 7 sites and 3 GB. Large is $180 a year for 30 sites and 10 GB.
 - Monthly billing starts at $6 a month, according to the extension page.
 
-**Limits:** paid plans cap the number of sites and the storage. The extension is new.
+**Limits:** paid plans cap the number of sites and the storage.
 
 ### Other static hosts
 

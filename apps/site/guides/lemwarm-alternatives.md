@@ -3,13 +3,13 @@ title: "lemwarm alternatives: warm-up and testing without lemlist"
 description: lemwarm comes with lemlist's plans. If you are leaving lemlist, or want warm-up and placement tests without an outreach platform, here are five alternatives with prices from each vendor's own page.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 lemwarm is lemlist's email warm-up. It exchanges real emails with real inboxes to build your sender reputation, and lemlist's pricing FAQ says it is included in all plans. We found no standalone lemwarm plan on lemlist's pricing page, so lemwarm costs what a lemlist plan costs.
 
-That matters if you are leaving lemlist, or if you only wanted warm-up and a way to check where your email lands. This guide splits the job in two: testing deliverability, and replacing the warm-up. We read every price on each vendor's own page on 25 November 2026, leaving out seasonal sales and first-month discounts. We re-read lemlist, Unspam, GlockApps and Warmup Inbox on 10 December 2026: nothing changed except that lemlist now shows the same amounts in dollars (we saw euros), and we could not confirm MailReach's prices (see its entry). Image captions keep their 25 November dates.
+That matters if you are leaving lemlist, or if you only wanted warm-up and a way to check where your email lands. This guide splits the job in two: testing deliverability, and replacing the warm-up. We read every price on each vendor's own page on 25 November 2026, leaving out seasonal sales and first-month discounts. We re-read lemlist, Unspam, GlockApps, Warmup Inbox and MailReach on 10 December 2026 and again on 1 January 2027. MailReach's prices were unchanged, and Unspam's seed list has grown to 22 mailboxes. Image captions keep their 25 November dates.
 
 For a wider look at warm-up tools, see [email warm-up tools in 2027](/guides/email-warm-up-tools/). For per-mailbox warm-up prices, see [Warmy alternatives](/guides/warmy-alternatives/).
 
@@ -19,8 +19,8 @@ For a wider look at warm-up tools, see [email warm-up tools in 2027](/guides/ema
 
 - **lemwarm is not sold on its own.** It comes with lemlist, from 55 a month billed yearly or 69 monthly (euros or dollars by location).
 - **Best for placement testing without a platform:** Unspam. 3 inbox placements a month and 5 spam tests a day free, then pay per test from a $5 monthly minimum ($0.50 per placement on 25 November). It does not do warm-up.
-- **Best for tests on a subscription, with alerts:** MailReach Spam Tester, from €15 a month for 20 test credits on 25 November.
-- **Best for warm-up and tests from one vendor:** MailReach All-In-One, €25 per mailbox a month on 25 November, with 20 test credits.
+- **Best for tests on a subscription, with alerts:** MailReach Spam Tester, from €15 a month for 20 test credits.
+- **Best for warm-up and tests from one vendor:** MailReach All-In-One, €25 per mailbox a month, with 20 test credits.
 - **Cheapest warm-up on its own:** Warmup Inbox, from $15 per inbox a month.
 - **Best for testing with DMARC reports:** GlockApps, from $59 a month billed yearly.
 
@@ -59,7 +59,7 @@ A placement test sends your real email to a seed list of mailboxes and reports w
 
 ### 1. Unspam: best for placement tests without a platform
 
-[Unspam](https://unspam.email/pricing) sends your email to a seed list of 10 mailboxes at 7 providers, including Gmail, Outlook and Yahoo, and reports where each copy landed: inbox, a tab, spam or missing. Its spam test checks SPF, DKIM and DMARC, content, blacklists and HTML. You can paste your email in, or add the seed address to a campaign in any sending tool. Unspam does not warm up mailboxes.
+[Unspam](https://unspam.email/pricing) sends your email to a seed list of 22 mailboxes (18 consumer accounts and 4 business tenants) at 8 providers, including Gmail, Outlook and Yahoo. A Free test uses 11 of them and the Custom plan tests all 22. It reports where each copy landed: inbox, a tab, spam or missing. Its spam test checks SPF, DKIM and DMARC, content, blacklists and HTML. You can paste your email in, or add the seed address to a campaign in any sending tool. Unspam does not warm up mailboxes.
 
 ![Unspam's pricing page, with the No account and Free plans, the Free plan including 21 tests a month.](/guides/lemwarm-alternatives/unspam.jpg "Unspam's pricing page, 25 November 2026")
 
@@ -75,7 +75,7 @@ A placement test sends your real email to a seed list of mailboxes and reports w
 
 ![MailReach's pricing page with the Spam Tester tab open, showing 300 credits pay as you go at €175.50.](/guides/lemwarm-alternatives/mailreach.jpg "MailReach's Spam Tester pricing, pay as you go, 25 November 2026")
 
-**Pricing:** prices showed in euros for us on 25 November, before tax. We could not reconfirm these on 10 December, and third-party sites list different Spam Tester prices.
+**Pricing:** prices show in euros, before tax. We re-read them on 1 January 2027 and they were unchanged from 25 November.
 
 | Credits | Monthly subscription | Pay as you go |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ The Spam Tester includes automatic tests with alerts to Slack or webhooks, a pla
 
 ### 4. MailReach All-In-One: warm-up and tests from one vendor
 
-The same MailReach account can warm up your mailboxes too. The All-In-One plan is €25 per mailbox a month, with 20 spam test credits for one mailbox, up to 100 warm-up emails a day, and checks for blacklists, SPF, DKIM and DMARC. Billed yearly, it is 20% less. MailReach works with any provider that supports SMTP. On 10 December the page showed a mailbox slider with $19.50 a mailbox at a larger mailbox count, so we could not confirm the single-mailbox price and kept the 25 November figure.
+The same MailReach account can warm up your mailboxes too. The All-In-One plan is €25 per mailbox a month, with 20 spam test credits for one mailbox, up to 100 warm-up emails a day, and checks for blacklists, SPF, DKIM and DMARC. Billed yearly, it is 20% less. MailReach works with any provider that supports SMTP. We re-read that price for one mailbox on 1 January 2027.
 
 **Good for:** one or two mailboxes, where one bill for warm-up and tests is simplest. [MailReach alternatives](/guides/mailreach-alternatives/) compares it with the rest.
 

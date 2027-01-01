@@ -3,7 +3,7 @@ title: "How to clean an email list before a campaign"
 description: A step-by-step list hygiene checklist for the day before a send. Remove duplicates and broken rows, verify every address, drop disposable and undeliverable ones, decide on role and catch-all addresses, sunset inactive subscribers and keep a suppression list.
 kind: How to
 date: 2026-12-18
-checked: 2026-12-18
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -106,7 +106,7 @@ Each address comes back with a status, the reason behind it and an action: keep,
 
 ### Step 5: Remove disposable domains
 
-The verifier flags disposable addresses on its own. If you also want to filter a list yourself, or block these addresses at signup, download Unspam's free [disposable email domains list](https://unspam.email/disposable-email-domains). On 18 December 2026 it had 67,837 confirmed and 43,311 suspected domains, as TXT, CSV or JSON. Remove addresses on confirmed domains. Look at suspected ones before you delete them, since some alias services that forward to a real inbox are in that group.
+The verifier flags disposable addresses on its own. If you also want to filter a list yourself, or block these addresses at signup, download Unspam's free [disposable email domains list](https://unspam.email/disposable-email-domains). On 1 January 2027 it had 70,417 confirmed and 43,465 suspected domains, as TXT, CSV or JSON. Remove addresses on confirmed domains. Look at suspected ones before you delete them, since some alias services that forward to a real inbox are in that group.
 
 ### Step 6: Decide on role-based and catch-all addresses
 

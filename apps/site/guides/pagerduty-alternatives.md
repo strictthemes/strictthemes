@@ -3,15 +3,13 @@ title: "PagerDuty alternatives in 2027: on-call tools compared"
 description: Eight PagerDuty alternatives for on-call and incident response in 2027, with per-user prices, free plans, phone and SMS limits, a 10-person cost table, and the Opsgenie shutdown.
 kind: Roundup
 date: 2026-12-10
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 The cheapest PagerDuty alternative with full on-call is All Quiet, at $4.99 per user a month with unlimited phone and SMS alerts. For a free plan, ilert covers 5 users with 100 SMS and voice alerts a month, and Grafana Cloud IRM covers 3 active users. incident.io and Rootly are the closest to PagerDuty's incident response features. Better Stack puts on-call, uptime monitoring and status pages on one $29 responder license. If you only need to be alerted when a site goes down, not a rotation, a monitor such as Pulsetic is enough.
 
-PagerDuty itself has a free plan for 5 users and charges $21 per user a month billed yearly for Professional, or $25 monthly. This guide is for teams who find that too much, or who are moving off Atlassian Opsgenie before it shuts down on 5 April 2027. We read every price on each vendor's own pricing page on 10 December 2026. Most pages show prices in dollars without saying which billing period a price is for, and we say so where that is the case. For PagerDuty's own features and record, see our [PagerDuty overview](/guides/pagerduty-overview/).
-
-![PagerDuty's plan comparison, with Free and Professional at $21 per user a month under Incident Management, and Starter at $2,800, Essential at $12,000 and Plus at $48,000 a year under the PD Reliability Platform.](/guides/pagerduty-alternatives/pagerduty.jpg "PagerDuty's pricing page, 10 December 2026")
+PagerDuty charges $21 per user a month billed yearly for Professional, or $25 monthly, and its pricing page no longer shows a Free plan card. This guide is for teams who find that too much, or who are moving off Atlassian Opsgenie before its end of support on 15 December 2027. We read every price on each vendor's own pricing page on 10 December 2026 and re-read them on 1 January 2027. Most pages show prices in dollars without saying which billing period a price is for, and we say so where that is the case. For PagerDuty's own features and record, see our [PagerDuty overview](/guides/pagerduty-overview/).
 
 ## TL;DR
 
@@ -29,25 +27,26 @@ PagerDuty sells two lines. Incident Management is priced per user, and the PD Re
 
 | Plan | Price | What you get |
 | --- | --- | --- |
-| Free | $0 | 5 users, 1 on-call schedule, 1 escalation policy, limited email, push, SMS and phone notifications |
-| Professional | $21 per user a month billed yearly, $25 monthly | Adds an enhanced chat experience and post-incident reviews. AIOps, AI, runbook automation, status pages and live call routing are add-ons |
-| Starter | $2,800 a year | 5 seats plus 5 bonus seats, capped at 30, with AI agents, status pages and incident workflows |
+| Professional | $21 per user a month billed yearly, $25 monthly | On-call schedules, escalation policies, chat and post-incident reviews. Signal Intelligence, PagerDuty Advance (AI), runbook automation, status pages and live call routing are add-ons |
+| Starter | $2,800 a year | 10 seats, capped at 30, with AI agents, status pages and incident workflows |
 | Essential | $12,000 a year | 25 seats, 2 live call routing lines |
 | Plus | $48,000 a year | 50 seats |
 | Ultimate | Custom | 500 seats, 100 public and 100 private status pages |
 
+The pricing page showed no Free plan card on 1 January 2027. PagerDuty's billing docs still say free accounts can use 100 SMS and phone notifications a month, so existing free accounts appear to carry on; ask PagerDuty whether you can still open one.
+
 ## Why teams look for a PagerDuty alternative
 
 - **Price per seat.** Professional costs $210 a month for 10 people billed yearly, and status pages and AI are add-ons on top. Two Hacker News commenters in February 2026 called the per-seat pricing too high, one of them comparing it with Datadog ([comment](https://news.ycombinator.com/item?id=47087344), [comment](https://news.ycombinator.com/item?id=47090789)).
-- **The free plan is small.** One schedule and one escalation policy suit one team, not a rotation across teams.
-- **Opsgenie is shutting down.** Atlassian stopped selling Opsgenie on 4 June 2025 and ends support on 5 April 2027. After that the product cannot be reached and data that was not moved is deleted, so every Opsgenie team has to choose a new tool.
+- **No free plan on the pricing page.** It now starts at Professional. The older free accounts had one schedule and one escalation policy, enough for one team, not a rotation across teams.
+- **Opsgenie is shutting down.** Atlassian stopped selling Opsgenie on 4 June 2025, and its migration page says Opsgenie works without interruption until end of support on 15 December 2027. Every Opsgenie team has to choose a new tool before then.
 - **Simpler needs.** A small team that only wants a phone call when a site goes down does not need incident workflows or AI agents.
 
 ## PagerDuty alternatives at a glance
 
 | Tool | Free plan | Paid from, per user a month | Phone and SMS | Status page |
 | --- | --- | --- | --- | --- |
-| PagerDuty | 5 users | $21 billed yearly | Limited on Free | Add-on on Professional |
+| PagerDuty | Not on the pricing page | $21 billed yearly | Included on Professional | Add-on on Professional |
 | All Quiet | No | $4.99, billed monthly | Unlimited | Pro plan and up |
 | ilert | 5 users | $19, minimum 3 users | 100 a month free, unlimited on paid plans | 1 free, then add-on |
 | incident.io | Single team | $15 billed yearly, plus $10 for on-call | In its docs, limits not stated | 1 public |
@@ -92,7 +91,7 @@ The table compares on-call seats, not whole products. Better Stack's license als
 
 **Limitations:** the 100-alert cap on the free plan is hard, so a noisy week can stop phone alerts.
 
-**Good for:** a small team replacing PagerDuty Free or the Opsgenie free tier, with room for 5 people instead of 1 schedule each.
+**Good for:** a small team replacing a PagerDuty free account or the Opsgenie free tier, with room for 5 people instead of 1 schedule each.
 
 ## 3. incident.io: closest for incident response
 
@@ -124,7 +123,7 @@ The table compares on-call seats, not whole products. Better Stack's license als
 
 **Pricing:** free for 3 active users. Pro starts at $20 per active user a month, on top of a $19 a month platform fee that covers 3 users. Enterprise has a $25,000 a year minimum. The pricing page does not state phone or SMS limits.
 
-**Open source has ended.** Grafana put the open-source OnCall into maintenance on 11 March 2025, and its blog and README said it would be archived on 24 March 2026, with phone, SMS and push for self-hosted installs ending the same day. If you planned to self-host it, that path is closed.
+**Open source has ended.** Grafana put the open-source OnCall into maintenance on 11 March 2025 and archived it on 24 March 2026, and phone, SMS and push for self-hosted installs ended that day. If you planned to self-host it, that path is closed.
 
 **Good for:** teams whose alerts already come from Grafana dashboards and Prometheus.
 
@@ -136,7 +135,7 @@ The table compares on-call seats, not whole products. Better Stack's license als
 
 **Limitations:** it is a full service desk, priced per agent, so you pay for ticketing even if you only want paging.
 
-**Good for:** Opsgenie teams already on Jira who want the least migration work before 5 April 2027.
+**Good for:** Opsgenie teams already on Jira who want the least migration work before 15 December 2027.
 
 ## 7. Rootly: incident response and on-call, sold separately
 
@@ -162,7 +161,7 @@ The table compares on-call seats, not whole products. Better Stack's license als
 
 ## Other options
 
-- **Zenduty, now Xurrent IMR:** from $6 per user a month for up to 5 seats, with 100 calls and SMS per user a month. Xurrent bought it in February 2025.
+- **Zenduty, now Xurrent IMR:** from $5 per user a month billed yearly ($6 monthly) for up to 5 seats, with 100 calls and SMS per user a month. Xurrent bought it in February 2025.
 - **Spike.sh:** $7 per user a month billed monthly, with 100 phone and SMS alerts a month and a status page.
 - **SolarWinds Incident Response, formerly Squadcast:** from $15 per user a month billed yearly, with metered phone and SMS on the Pro plan. SolarWinds announced the acquisition on 3 March 2025.
 - **FireHydrant:** free for up to 10 responders, Pro at $25 per responder a month billed yearly, with SMS and voice sold separately. Freshworks announced it was buying FireHydrant on 15 December 2025.
@@ -191,9 +190,9 @@ These come from public Hacker News comments we read, paraphrased. They are a sma
 - **You want a free plan for a small team:** ilert, or Grafana Cloud IRM for 3 users.
 - **You run incidents in Slack or Teams:** incident.io.
 - **You also need uptime monitoring and a status page:** Better Stack.
-- **You are leaving Opsgenie and live in Jira:** Jira Service Management, before 5 April 2027.
+- **You are leaving Opsgenie and live in Jira:** Jira Service Management, before 15 December 2027.
 - **You only need a call when a site is down:** Pulsetic, without paying per user.
-- **You rely on AIOps, runbook automation or many integrations:** stay on PagerDuty, which lists more than 700 integrations. Check that an alternative covers the ones you use.
+- **You rely on Signal Intelligence, runbook automation or many integrations:** stay on PagerDuty, which lists 800+ integrations. Check that an alternative covers the ones you use.
 
 ## FAQ
 
@@ -203,11 +202,11 @@ All Quiet, at $4.99 per user a month billed monthly, with unlimited phone and SM
 
 ### Does PagerDuty have a free plan?
 
-Yes. It covers 5 users, 1 on-call schedule and 1 escalation policy, with limited email, push, SMS and phone notifications.
+Not on its pricing page. On 1 January 2027 the page showed no Free plan card, only Professional from $21 per user a month billed yearly. PagerDuty's billing docs still mention free accounts with 100 SMS and phone notifications a month, so ask PagerDuty whether you can still open one.
 
 ### What replaces Opsgenie?
 
-Atlassian moves Opsgenie customers to Jira Service Management or Compass. Opsgenie stopped selling on 4 June 2025 and ends support on 5 April 2027. Any of the on-call tools in this guide can also replace it.
+Atlassian moves Opsgenie customers to Jira Service Management. Opsgenie stopped selling on 4 June 2025, and its end of support is 15 December 2027. Any of the on-call tools in this guide can also replace it.
 
 ### Is incident.io cheaper than PagerDuty?
 

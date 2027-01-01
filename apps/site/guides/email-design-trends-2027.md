@@ -3,7 +3,7 @@ title: "Email design trends for 2027: what inboxes actually support"
 description: Ten email design trends for 2027, each checked against caniemail.com data and the mail providers' own pages. Dark mode, the new Outlook, inbox summaries, BIMI, one-click unsubscribe and what to skip.
 kind: Explained
 date: 2026-11-26
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -164,7 +164,7 @@ BIMI, Brand Indicators for Message Identification, lets mail clients show your l
 
 ![Google Workspace Admin Help page Set up BIMI, saying Gmail shows a checkmark next to senders verified with a VMC.](/guides/email-design-trends-2027/gmail-bimi.jpg "Google Workspace Admin Help, Set up BIMI, 26 November 2026")
 
-**What Gmail requires.** Google's [Set up BIMI](https://knowledge.workspace.google.com/admin/security/set-up-bimi) page, last updated on 3 December 2026, says:
+**What Gmail requires.** Google's [Set up BIMI](https://knowledge.workspace.google.com/admin/security/set-up-bimi) page, last updated on 17 December 2026, says:
 
 - You need a Verified Mark Certificate (VMC) or a Common Mark Certificate (CMC) from a certificate authority.
 - A VMC needs a trademarked logo. Google says the trademark process can take 6 to 12 months.
@@ -186,12 +186,12 @@ Unsubscribing used to be a footer link and nothing more. For bulk senders it is 
 
 **What Gmail requires.** Google's [Email sender guidelines](https://support.google.com/a/answer/81126) say that if you send more than 5,000 messages a day, your marketing and subscribed messages must support one-click unsubscribe. That means two headers, `List-Unsubscribe-Post: List-Unsubscribe=One-Click` and `List-Unsubscribe`, as defined in RFC 8058. The same page asks senders to keep their spam rate in Postmaster Tools below 0.10% and never reach 0.30%.
 
-**Outlook.com.** Microsoft's [post on high-volume senders](https://techcommunity.microsoft.com/blog/outlook/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730) applies to domains that send more than 5,000 emails a day to Outlook.com, Hotmail.com and Live.com. SPF and DKIM must pass, and DMARC must be published at p=none or stricter and align with SPF or DKIM. Effective 5 May 2025, non-compliant mail goes to the Junk folder, with rejection to follow on a date Microsoft had not announced when the post was last updated (30 April 2025). Microsoft's rules do not mention one-click unsubscribe.
+**Outlook.com.** Microsoft's [post on high-volume senders](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730) applies to domains that send more than 5,000 emails a day to Outlook.com, Hotmail.com and Live.com. SPF and DKIM must pass, and DMARC must be published at p=none or stricter and align with SPF or DKIM. An update at the top of the post, dated 29 April 2025, says Microsoft rejects mail that fails these checks, with the error `550; 5.7.515 Access denied`, from 5 May 2025. An older paragraph further down still says failing mail goes to the Junk folder first; the update is the later word. Microsoft's rules do not mention one-click unsubscribe.
 
 | Provider | Volume it applies to | Authentication | Unsubscribe | Source |
 | --- | --- | --- | --- | --- |
 | Gmail | More than 5,000 messages a day, from 1 February 2024 | SPF or DKIM for all senders. DMARC for bulk senders (p=none is allowed) | One-click for marketing and subscribed mail | [Google](https://support.google.com/a/answer/81126) |
-| Outlook.com | More than 5,000 emails a day | SPF and DKIM must pass. DMARC at p=none or stricter, aligned | Not part of the rules | [Microsoft](https://techcommunity.microsoft.com/blog/outlook/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730) |
+| Outlook.com | More than 5,000 emails a day | SPF and DKIM must pass. DMARC at p=none or stricter, aligned | Not part of the rules | [Microsoft](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730) |
 
 **The design side.** Google's page says letting people opt out can improve open rates, click-through rates and sending efficiency, and it suggests letting recipients choose which lists they leave. So put a plain, readable unsubscribe link in the footer, with a "manage preferences" link next to it. Don't shrink it or hide it in pale grey text.
 

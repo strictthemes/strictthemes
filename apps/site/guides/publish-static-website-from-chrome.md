@@ -3,7 +3,7 @@ title: "Publish a static website from Chrome, no command line"
 description: Five ways to put a folder of HTML, CSS and images online from your browser, with no terminal. The Static.app Chrome Extension, Static.app's upload page, Netlify Drop, Cloudflare Pages and GitHub Pages, with their limits and costs.
 kind: How to
 date: 2026-12-03
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -11,11 +11,11 @@ You can publish a static website from Chrome with no command line in four steps:
 
 A static website is a folder of files: HTML, CSS, JavaScript, images and fonts. You don't need a terminal, Git or a build tool. Everything in this guide happens in a Chrome tab.
 
-We read each host's own pages and docs on 3 December 2026, and re-read them on 10 December 2026. What changed: Netlify's docs now give size guidance for Drop (under 50 MB works best, files over 10 MB can stall) and say a drop without signing in is protected by a temporary password until you claim it. The limits for Cloudflare and GitHub are unchanged. We did not sign in or create accounts, so the screenshots show public pages, not dashboards.
+We read each host's own pages and docs on 3 December 2026, re-read them on 10 December 2026, and read them again on 1 January 2027. What changed by 10 December: Netlify's docs now give size guidance for Drop (under 50 MB works best, files over 10 MB can stall) and say a drop without signing in is protected by a temporary password until you claim it. The limits for Cloudflare and GitHub are unchanged. By 1 January 2027 the extension's Web Store listing was renamed "Static.app Website Copier: Download & Host Any Website", and its panel also publishes a folder, files or a ZIP you drop on it. We did not sign in or create accounts, so the screenshots show public pages, not dashboards.
 
 ## TL;DR
 
-- **Fewest steps for a page that is already open in Chrome:** the [Static.app Chrome Extension](https://chromewebstore.google.com/detail/staticapp-chrome-extensio/afljgceofpmlepeplggfnkmfkhjbpogo). It copies the page or the whole site and publishes it from the same panel. Publishing needs a Static.app account.
+- **Fewest steps for a page that is already open in Chrome:** the [Static.app Chrome Extension](https://chromewebstore.google.com/detail/staticapp-website-copier/afljgceofpmlepeplggfnkmfkhjbpogo). It copies the page or the whole site and publishes it from the same panel, and it also publishes a folder, files or a ZIP you drop on it. Publishing needs a Static.app account.
 - **Fewest steps for a folder on your computer:** drag it onto [Static.app](https://static.app/) or [Netlify Drop](https://app.netlify.com/drop). Both take a folder or a ZIP file.
 - **Free for good:** Netlify, Cloudflare Pages and GitHub Pages all have free plans. Static.app has a 7-day free trial, then plans from $5 a month billed yearly.
 - **Biggest limits:** Cloudflare's drag and drop takes up to 1,000 files of 25 MiB each. GitHub's browser upload takes 100 files at a time and 25 MiB a file, and GitHub Pages is not allowed for an online business or store.
@@ -43,11 +43,9 @@ This is the same command as in [Make a DESIGN.md from a site you already have](/
 
 ## Route 1: the Static.app Chrome Extension
 
-![The Static.app Chrome Extension in the Chrome Web Store, by static.app, in Developer Tools, with 5 users.](/guides/publish-static-website-from-chrome/chrome-web-store.jpg "Chrome Web Store, Static.app Chrome Extension, 3 December 2026. We covered one tab label in the listing's picture.")
-
 This route suits a page that is already live, or open in a tab. The extension copies what the browser shows, then publishes the copy. Its Web Store listing and [its page on Static.app](https://static.app/chrome-extension) describe these steps:
 
-1. **Add the extension.** It is free. The listing shows version 1.0.1, 442 KiB, published by Designmodo Inc.
+1. **Add the extension.** It is free. In the Chrome Web Store it is listed as "Static.app Website Copier: Download & Host Any Website".
 2. **Open the page you want to publish** and click the Static.app icon.
 3. **Choose what to copy.** "This page" copies the open page with everything it needs. "All pages" follows links on the same domain, up to a page limit you set. The limit is 100 by default. On an artifact or preview made in an AI chat, the panel offers to copy just that, without the chat around it.
 4. **Pick where it goes:** a new site, or one of your sites in any workspace. The listing says the panel shows how many sites and how much storage your plan has left.
@@ -61,9 +59,11 @@ This route suits a page that is already live, or open in a tab. The extension co
 
 **Without an account:** you can still copy and download the ZIP, then publish it with any route below.
 
+**Your own files:** Static.app's page says you can drop a folder, files or a ZIP on the panel at any time, and they go live as they are.
+
 **Privacy:** the FAQ says copying happens in your browser, and nothing leaves your computer until you click Publish.
 
-**Limits:** the extension is new. The listing showed 5 users and no ratings yet. Copy only sites you own or have permission to copy. Static.app's FAQ says the same. To move a whole site off Wix, Squarespace or Webflow this way, see [Move a builder site to static HTML](/guides/move-builder-site-to-static-html/).
+**Limits:** copy only sites you own or have permission to copy. Static.app's FAQ says the same. To move a whole site off Wix, Squarespace or Webflow this way, see [Move a builder site to static HTML](/guides/move-builder-site-to-static-html/).
 
 ## Route 2: Static.app's upload page
 
@@ -95,7 +95,7 @@ Every site gets SSL. During the trial, the site lives on a subdomain such as `cu
 ![Netlify Drop, with the headline Drag and drop to publish instantly, and a drop area for a file, a folder or an example.](/guides/publish-static-website-from-chrome/netlify-drop.jpg "Netlify Drop, 3 December 2026")
 
 1. Open [app.netlify.com/drop](https://app.netlify.com/drop).
-2. Drag a folder or a ZIP file onto the page. If a ZIP fails, unzip it and drop the folder: Netlify's deploy docs tell you to unzip first.
+2. Drag a folder or a ZIP file onto the page. Netlify's Drop docs say deploys under 50 MB work best, and that single files over 10 MB may get a deploy stuck.
 3. You get a public link.
 
 Netlify's docs say a drop without signing in is published "as-is", and its URL is protected with a temporary password until you claim it by logging in or signing up. If you sign in first, Netlify can also find your framework and run a build step for a project that still needs one. The Drop page says you can keep dropped projects on the free plan "for as long as you like". It also says you can add password protection, rename the project, or connect a custom domain.
