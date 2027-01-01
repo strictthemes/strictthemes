@@ -3,13 +3,13 @@ title: "Best AI tools for web app development in 2027"
 description: The AI tools for building web apps in 2027, by what you are building. Browser app builders, coding agents, and an AI website editor for the site around your app, with prices, free plans and limits.
 kind: Roundup
 date: 2026-12-11
-checked: 2026-12-11
+checked: 2027-01-01
 author: andrian
 ---
 
-The best AI tool for building a web app depends on who writes the code. If you want a working app with a database and sign-in without writing code, use a browser app builder: Lovable, Bolt.new, Base44, v0 or Replit, from free to about $25 a month. If you are a developer and want to own the code, use a coding agent in your editor: Grok Build (formerly Cursor) from $8 a month, GitHub Copilot from $10, or Devin Desktop (formerly Windsurf) from $20. For the marketing site around your app, with a landing page and interactive tools such as a price calculator, use an AI website editor such as Siter.io, from $7 a month billed yearly.
+The best AI tool for building a web app depends on who writes the code. If you want a working app with a database and sign-in without writing code, use a browser app builder: Lovable, Bolt.new, Base44, v0 or Replit, from free to about $30 a month. If you are a developer and want to own the code, use a coding agent in your editor: Grok Build (formerly Cursor) from $8 a month, GitHub Copilot from $10, or Devin Desktop (formerly Windsurf) from $20. For the marketing site around your app, with a landing page and interactive tools such as a price calculator, use an AI website editor such as Siter.io, from $7 a month billed yearly.
 
-This guide sorts nine tools into those three groups, with what each costs, what its free plan gives you and what it does not do. We read the prices for Siter.io and GitHub Copilot on their own pricing pages on 11 December 2026, and the others on 10 December 2026, for our guides on each tool. Screenshot captions keep the date each picture was taken.
+This guide sorts nine tools into those three groups, with what each costs, what its free plan gives you and what it does not do. We read the prices for Siter.io and GitHub Copilot on their own pricing pages on 11 December 2026, and the others on 10 December 2026, for our guides on each tool. We re-read them all on 1 January 2027: prices are unchanged, and we corrected the Devin Teams fee (it becomes shared usage credits) and where Lovable's SSO sits (every plan). Screenshot captions keep the date each picture was taken.
 
 ## TL;DR
 
@@ -53,7 +53,7 @@ These build and host an app from a chat. You can start without writing code.
 
 ![Lovable's pricing page, with Free, Pro at 25 and Business at 50 a month, shown in euros for our location.](/guides/ai-tools-for-web-app-development/lovable.jpg "Lovable's pricing page, shown in euros, 19 November 2026")
 
-**Pricing:** free gives 5 build credits a day, up to 30 a month. Pro is $25 a month for 100 credits, with a custom domain, no badge and credits that roll over. Business is $50 a month and adds SSO and a team workspace.
+**Pricing:** free gives 5 build credits a day, up to 30 a month. Pro is $25 a month for 100 credits, with a custom domain, no badge and credits that roll over. Business is $50 a month and adds a team workspace. SSO is on every plan, per Lovable's docs.
 
 **What it does not do:** credits are your whole budget, and 30 a month on the free plan is enough to try it, not to build much. See our [Lovable overview](/guides/lovable-overview/).
 
@@ -135,7 +135,7 @@ These work on a codebase you own. You choose the hosting and keep the code, but 
 
 [Devin Desktop](https://devin.ai/pricing) is the new name for Windsurf, from Cognition, since 2 June 2026.
 
-**Pricing:** Free has a light quota. Pro is $20 a month with frontier models and cloud agents. Max is $200 a month. Teams is a flat $80 a month for up to 100 members, plus usage.
+**Pricing:** Free has a light quota. Pro is $20 a month with frontier models and cloud agents. Max is $200 a month. Teams is a flat $80 a month for up to 100 members, and the $80 is added to the team's shared on-demand credits each month; usage beyond it draws on credits that admins top up.
 
 **What it does not do:** it does not host, and the pricing page does not say how large each plan's usage allowance is. See [Windsurf pricing in 2027](/guides/windsurf-pricing/).
 
@@ -189,7 +189,7 @@ Before you share the link, [check the live page against your design](/guides/pub
 
 ### What is the best AI tool for building a web app without code?
 
-Lovable and Base44 both build the front end, database and sign-in from a chat, and host the app. Base44 has the larger free plan for apps with a backend, at 25 message credits a month for up to 5 apps. Lovable allows unlimited collaborators on every plan.
+Lovable and Base44 both build the front end, database and sign-in from a chat, and host the app. Their free plans count differently: Base44 gives 25 message credits a month for up to 5 apps, and Lovable up to 30 build credits a month. Lovable allows unlimited collaborators on every plan.
 
 ### Which AI web app builders are free?
 

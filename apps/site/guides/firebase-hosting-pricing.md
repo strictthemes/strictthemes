@@ -3,13 +3,13 @@ title: "Firebase Hosting pricing in 2027: Spark, Blaze and limits"
 description: What Firebase Hosting costs in 2027. The no-cost Spark plan's storage and data transfer limits, Blaze's pay-as-you-go rates, why budget alerts do not cap a bill, and App Hosting's prices.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Firebase Hosting is free up to 10 GB of storage and about 10 GB of data transfer a month. That is the no-cost Spark plan, and it needs no payment method. Past those limits you need Blaze, the pay-as-you-go plan: storage is then $0.026 per GB and data transfer $0.15 per GB. Firebase App Hosting, for server-rendered apps, is priced separately and needs Blaze from the start.
 
-This guide is for developers who host a site or a web app on Firebase. We read every number below on Firebase's pricing page and in its Hosting docs on 19 November 2026, and re-read them on 10 December 2026. None of the Hosting or App Hosting prices changed.
+This guide is for developers who host a site or a web app on Firebase. We read every number below on Firebase's pricing page and in its Hosting docs on 19 November 2026, and re-read them on 10 December 2026 and 1 January 2027. None of the Hosting or App Hosting prices changed.
 
 ![Firebase's pricing page, with the no-cost Spark plan and the pay-as-you-go Blaze plan.](/guides/firebase-hosting-pricing/firebase.jpg "Firebase's pricing page, 19 November 2026")
 
@@ -87,7 +87,7 @@ Firebase Hosting serves static files well, and Spark costs nothing. The question
 
 ![Static.app's pricing page, with a 7-day free trial, and the Starter plan at $5 a month when billed yearly.](/guides/firebase-hosting-pricing/static-app.jpg "Static.app's pricing page, shown with yearly billing, 18 November 2026")
 
-What it does not do: it runs no server code, and has no database or sign-in like Firebase's. There is no free plan, only a 7-day trial on a free subdomain. It has no command-line deploy like `firebase deploy`, though its API and GitHub Action fill that role. And 500 MB of storage on Starter is small for an image-heavy site.
+What it does not do: it runs no server code, and has no database or sign-in like Firebase's. There is no free plan, only a 7-day trial on a free subdomain. It has a command-line tool, an API and a GitHub Action for deploys. And 500 MB of storage on Starter is small for an image-heavy site.
 
 **Good for:** a site that has outgrown Spark's transfer limit, where a fixed bill matters more than pay-as-you-go.
 

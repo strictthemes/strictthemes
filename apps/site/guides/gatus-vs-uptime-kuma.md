@@ -3,13 +3,13 @@ title: "Gatus vs Uptime Kuma vs hosted monitoring in 2027"
 description: Gatus and Uptime Kuma are two popular self-hosted uptime monitors. How they differ, where to run them so they can see an outage, and when a hosted monitor costs less than the server.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Gatus and Uptime Kuma are free, open-source uptime monitors that you run yourself. Both check your sites and services on a schedule, show a status page, and alert you when something fails. They suit different people. Gatus is configured in a YAML file and fits a repo or a Kubernetes cluster. Uptime Kuma is configured in a web dashboard and fits anyone who would rather click than write config.
 
-This guide compares the two, explains the one mistake that makes a self-hosted monitor useless, and shows when a hosted monitor is the simpler choice. We read both projects' GitHub pages and every hosted price on the vendor's own page on 25 November 2026. On 10 December 2026 we re-read the GitHub release pages, star counts and the HetrixTools price list. Changed since 25 November: Uptime Kuma's latest stable release (2.5.12 to 2.5.13) and both star counts.
+This guide compares the two, explains the one mistake that makes a self-hosted monitor useless, and shows when a hosted monitor is the simpler choice. We read both projects' GitHub pages and every hosted price on the vendor's own page on 25 November 2026. On 10 December 2026 we re-read the GitHub release pages, star counts and the HetrixTools price list. On 1 January 2027 we re-read them and every hosted price again. Changed since 25 November: Uptime Kuma's latest stable release (2.5.12, then 2.5.13, now 2.5.14) and both star counts.
 
 ## TL;DR
 
@@ -25,8 +25,8 @@ This guide compares the two, explains the one mistake that makes a self-hosted m
 | --- | --- | --- |
 | Configured in | A YAML file | A web dashboard |
 | License | Apache-2.0 | MIT |
-| Latest stable release, 10 December 2026 | v5.38.0, 28 October 2026 | 2.5.13, 1 December 2026 |
-| GitHub stars, 10 December 2026 | 13.1k | 95.4k |
+| Latest stable release, 1 January 2027 | v5.38.0, 28 October 2026 | 2.5.14, 30 December 2026 |
+| GitHub stars, 1 January 2027 | 13.3k | 96.1k |
 | Check types | HTTP, ICMP, TCP, UDP, SCTP, DNS, SSH, TLS, STARTTLS, WebSocket, gRPC | HTTP(s), keyword, JSON query, TCP, ping, DNS record, push, WebSocket, Docker containers, Steam game servers |
 | Shortest interval | Set per endpoint, 60 seconds by default | 20 seconds |
 | Certificate expiry | A condition you set, such as more than 48 hours | Certificate info shown per monitor |
@@ -97,7 +97,7 @@ The Gatus README links to [Gatus.io](https://gatus.io/pricing), a managed versio
 - 90+ notification services, including Telegram, Discord, Slack and email.
 - Multiple status pages, each mapped to its own domain.
 - Two-factor sign-in and proxy support.
-- A 3.0 beta is out (3.0.0-beta.4 on 1 December 2026), and its notes warn of breaking changes. The latest stable release is 2.5.13, from 1 December 2026.
+- A 3.0 beta is out (3.0.0-beta.4 on 1 December 2026), and its notes warn of breaking changes. The latest stable release is 2.5.14, from 30 December 2026.
 
 **Pricing:** free and open source, under the MIT license. You pay for the server.
 

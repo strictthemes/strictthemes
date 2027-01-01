@@ -3,7 +3,7 @@ title: "Pulsetic in 2027: uptime, status pages, pricing, limits"
 description: What Pulsetic does for uptime checks, status pages on your own domain, alerts, dependency and real-user monitoring, its plans and limits, and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -14,7 +14,7 @@ This guide covers what Pulsetic monitors, how its alerts and status pages work, 
 ## What Pulsetic does
 
 - **Uptime checks** for websites, API endpoints and IPv4 or IPv6 hosts, with keyword, SSL, port, TCP and ICMP ping monitoring on every plan, including Free.
-- **Domain and SSL expiry.** Domain alerts arrive 14 and 7 days before expiry and again the day before.
+- **Domain and SSL expiry.** Reminders come in the last 14 days before a domain or certificate expires, the last one the day before.
 - **Heartbeats** for cron jobs and scheduled tasks: the job checks in, and you hear about it when it goes quiet.
 - **Dependency monitoring.** You pick services from a catalogue of 4,300+, and Pulsetic emails you when a provider opens, updates or resolves an incident.
 - **Real-user monitoring.** One script measures LCP, CLS, INP and FCP on real visitors, with no cookies and nothing stored on the visitor's device.

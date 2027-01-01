@@ -3,13 +3,13 @@ title: "Uptime.com alternatives in 2027: what add-ons cost"
 description: Uptime.com now sells monitoring, status pages, real user monitoring and extra probe locations as separate modules. Four alternatives that bundle more into one price, with what each costs.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
-Uptime.com is a mature uptime monitor with a long list of check types, 100+ probe servers and SLA reporting. Since 2025 it has been sold as separate modules. Website monitoring starts at $9 a month, or $7 a month billed yearly ($84 a year). Status pages, real user monitoring and extra probe locations are each priced on their own, so the bill grows as you add them.
+Uptime.com is a mature uptime monitor with a long list of check types, 80+ monitoring locations and SLA reporting. Since 2025 it has been sold as separate modules. Website monitoring starts at $9 a month, or $7 a month billed yearly ($84 a year). Status pages, real user monitoring and extra probe locations are each priced on their own, so the bill grows as you add them.
 
-This guide is for Uptime.com customers, and people comparing it, who want to know what the add-ons cost and where else to go. It covers four alternatives. We read every price on each vendor's own pricing page on 25 November 2026 and re-read them on 10 December 2026. Black Friday discounts are left out. On 10 December we confirmed Uptime.com's entry price and the Better Stack, HetrixTools and UptimeRobot plans. Uptime.com's higher tiers, status page, real user monitoring and probe location prices load by JavaScript and were not re-read, so they are as of 25 November. For Uptime.com's own details, see our [Uptime.com overview](/guides/uptime-com-overview/).
+This guide is for Uptime.com customers, and people comparing it, who want to know what the add-ons cost and where else to go. It covers four alternatives. We read every price on each vendor's own pricing page on 25 November 2026 and re-read them on 10 December 2026. Black Friday discounts are left out. On 1 January 2027 we re-read all of them again, including Uptime.com's higher tiers, status page, real user monitoring and probe location prices, and none had changed. For Uptime.com's own details, see our [Uptime.com overview](/guides/uptime-com-overview/).
 
 ![Uptime.com's pricing page, billed yearly, with Website Monitoring starting at $7 a month for 10 Basic Checks, 1 Advanced Check and 25 SMS alerts.](/guides/uptime-com-alternatives/uptime-com.jpg "Uptime.com's pricing page, billed yearly, 25 November 2026")
 
@@ -86,7 +86,7 @@ Solo includes 5 check regions, 30 SMS or call alerts, 10,000 real user monitorin
 
 **Against Uptime.com:** the $22 example above, 10 sites and a status page, costs $9 on Pulsetic Solo, and real user monitoring is already included.
 
-**Limitations:** no multi-step transaction or page speed checks, which Uptime.com sells as Advanced Checks. Solo includes no teammates, while Uptime.com includes unlimited users. Fewer probe locations: 5 regions on Solo and 15 on Team, against Uptime.com's 12 included and up to 106 extra.
+**Limitations:** no multi-step transaction or page speed checks, which Uptime.com sells as Advanced Checks. Solo includes no teammates, while Uptime.com includes unlimited users. Fewer probe locations: 5 regions on Solo and 15 on Team, against Uptime.com's 12 included and up to 106 in total on its largest probe tier.
 
 **Good for:** small teams and agencies that need monitoring, a public status page and real user data on one bill.
 
@@ -132,7 +132,7 @@ Solo includes 5 check regions, 30 SMS or call alerts, 10,000 real user monitorin
 - **You want 1-minute checks for free:** HetrixTools, for up to 15 monitors.
 - **You watch many small sites:** UptimeRobot's free plan, 50 monitors at 5 minutes.
 - **You run on-call and need transaction checks:** Better Stack.
-- **You rely on Uptime.com's transaction, page speed or private location checks, or its 100+ probe servers:** stay on Uptime.com, and price the status page as a module. None of the cheaper tools here matches its probe network.
+- **You rely on Uptime.com's transaction, page speed or private location checks, or its 80+ monitoring locations:** stay on Uptime.com, and price the status page as a module. None of the cheaper tools here matches its probe network.
 
 ## FAQ
 

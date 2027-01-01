@@ -3,7 +3,7 @@ title: "Upptime vs hosted uptime monitoring in 2027"
 description: Upptime turns GitHub Actions, Issues and Pages into a free uptime monitor and status page. What GitHub's scheduler and billing limits mean for it, and when a hosted monitor is the better choice.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 

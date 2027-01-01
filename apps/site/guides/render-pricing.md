@@ -3,13 +3,13 @@ title: "Render pricing in 2027: free tier, plans and compute"
 description: What Render costs in 2027. The free tier's sleep, hours and database limits, the Hobby, Pro and Scale workspace plans, compute prices, bandwidth and build minutes.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Render costs $0 to start and $7 a month for the smallest always-on service. It charges in two layers: a workspace plan (Hobby $0, Pro $25 a month, Scale $499) for team features, bandwidth and build minutes, plus compute for each service, from $0 on the free instance to $7 a month for the smallest paid one. Static sites are free to deploy on every plan. For what Render is and what changed in 2026, see [Render in 2027](/guides/render-overview/).
 
-This guide is for developers who deploy an app, an API or a database to Render, including apps built with a coding agent. It covers the free tier's limits first, because that is where most questions start. The screenshots below are dated 19 November 2026. We re-read the prices and limits on Render's pricing page, free-tier docs and changelog on 10 December 2026: no price changed. We corrected how spend limits work, and added the November change to pull request previews and the free Key Value size.
+This guide is for developers who deploy an app, an API or a database to Render, including apps built with a coding agent. It covers the free tier's limits first, because that is where most questions start. The screenshots below are dated 19 November 2026. We re-read the prices and limits on Render's pricing page, free-tier docs and changelog on 10 December 2026 and 1 January 2027: no price changed. We corrected how spend limits work, and added the November change to pull request previews and the free Key Value size.
 
 ![Render's pricing page, headed Predictable pricing that scales with you, with the Hobby, Pro, Scale and Enterprise plans.](/guides/render-pricing/render.jpg "Render's pricing page, 19 November 2026")
 

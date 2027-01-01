@@ -3,13 +3,13 @@ title: "Cloudflare Pages and Workers pricing in 2027"
 description: Cloudflare Pages and Workers pricing in 2027. Static files are free, Workers Paid starts at $5 a month, functions bill as Workers, and the limits on builds, files and KV.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Cloudflare Pages is free for static files, with no charge for bandwidth or for requests that only fetch a file. You start paying in two cases: when your site runs server code through Pages Functions, and when you need more builds or files than the free plan allows. There is also a change to know about first. Cloudflare's own Pages docs now tell you to start new sites on Workers instead.
 
-This guide is for anyone who deploys to Cloudflare by hand, from Git or from a coding agent. We read every number below in Cloudflare's docs and on its pricing pages on 18 November 2026, and read them again on 10 December: the Workers pricing page (changed 8 December) and the Pages limits page (changed 28 November) show the same numbers as below. For what Pages is and what changed in 2026, see [Cloudflare Pages in 2027](/guides/cloudflare-pages-overview/).
+This guide is for anyone who deploys to Cloudflare by hand, from Git or from a coding agent. We read every number below in Cloudflare's docs and on its pricing pages on 18 November 2026, and read them again on 10 December 2026 and 1 January 2027: the Workers pricing page (last updated 21 December) and the Pages limits page (changed 28 November) show the same numbers as below. For what Pages is and what changed in 2026, see [Cloudflare Pages in 2027](/guides/cloudflare-pages-overview/).
 
 ![The Cloudflare Pages documentation, last updated 28 November 2026, saying: for new static sites and full-stack applications, start with Cloudflare Workers.](/guides/cloudflare-pages-pricing/pages-docs.jpg "Cloudflare's Pages docs, 9 December 2026")
 
@@ -61,7 +61,7 @@ Cloudflare's Workers pricing page works through an example. A Worker that serves
 
 ## Cloudflare Workers pricing
 
-Workers is Cloudflare's platform for server code, and since Pages Functions bill as Workers, its prices are the ones that matter. There are two plans: Free, and Workers Paid at a minimum of $5 a month per account. These are from Cloudflare's Workers pricing docs, last updated 8 December 2026.
+Workers is Cloudflare's platform for server code, and since Pages Functions bill as Workers, its prices are the ones that matter. There are two plans: Free, and Workers Paid at a minimum of $5 a month per account. These are from Cloudflare's Workers pricing docs, last updated 21 December 2026.
 
 | | Workers Free | Workers Paid |
 | --- | --- | --- |

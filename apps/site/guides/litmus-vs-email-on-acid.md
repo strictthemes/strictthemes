@@ -3,13 +3,13 @@ title: "Litmus vs Email on Acid in 2027 (and a cheaper third option)"
 description: Litmus is now sold inside Validity Engage on a sales quote. Email on Acid has become Mailgun Inspect, from $99 a month. What each covers, what moving to Inspect means, and when a pay-per-preview tool costs less.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Litmus and Email on Acid have been the two big names in email previews for years. Both show how your email will look in 100+ email clients and devices before you send it. Both are now sold inside larger products. Litmus is now part of Validity Engage, and its pricing page is a contact form. Email on Acid is now Mailgun Inspect, part of Mailgun, which Sinch owns, and its prices are on the page.
 
-This guide compares the two, explains what the move to Mailgun Inspect means for Email on Acid customers, and adds a third option for teams that only test a few emails a month. We read every price and feature on each vendor's own pages on 25 November 2026 and re-read them on 10 December 2026. No price or plan changed. Screenshot captions keep their 25 November date.
+This guide compares the two, explains what the move to Mailgun Inspect means for Email on Acid customers, and adds a third option for teams that only test a few emails a month. We read every price and feature on each vendor's own pages on 25 November 2026 and re-read them on 10 December 2026 and 1 January 2027. No price or plan changed; Mailgun Inspect now states a 30-day free trial, and Unspam's seed list has grown. Screenshot captions keep their 25 November date.
 
 ## TL;DR
 
@@ -27,9 +27,9 @@ This guide compares the two, explains what the move to Mailgun Inspect means for
 | Price | Not published. Contact sales | $99 a month (Basic), $199 a month (Premium) | Free plan, then pay per test from $5 a month |
 | Previews included | Set in your quote | 1,000 or 2,000 a month, then $0.15 each | 3 a month free, then $0.10 each |
 | Clients and devices | 100+, with dark mode | 100+, with dark mode | 55+, with dark mode |
-| Free trial | Not published | Trial with 1,000 previews | Free plan, no card |
+| Free trial | Not published | 30-day trial with 1,000 previews, card required | Free plan, no card |
 | Spam test | 25+ spam filters | Content spam checks on Premium and Contract | Yes, with SPF, DKIM, DMARC and blacklist checks |
-| Inbox placement test | In Validity Engage | No. Sold separately in Mailgun Optimize, from $49 a month | Yes, 10 seed mailboxes at 7 providers |
+| Inbox placement test | In Validity Engage | No. Sold separately in Mailgun Optimize, from $49 a month | Yes, 22 seed mailboxes at 8 providers (11 on the free plan) |
 | Accessibility checks | Yes | Premium and Contract | A basic check in the spam test, no WCAG audit |
 | Testing inside your ESP | Litmus Extension | Not listed | No |
 | Monitoring after the send | Email Guardian watches sent emails for rendering changes | Not listed | Scheduled placement and spam tests (Custom plan) |
@@ -86,7 +86,7 @@ Two features set it apart:
 
 Extra previews cost $0.15 each on Basic and Premium. Each client or device in a test counts as one preview, so one test across 50 clients uses 50 previews. Link validation, accessibility tests and spam testing are not counted against the allowance.
 
-**Free trial:** both Basic and Premium offer one; as of 10 December 2026 the pricing page does not state its length. When we first read it, the trial included 1,000 previews. After that you are billed $0.15 per preview. Mailgun says it pauses usage if you go far over, but some overage may still be charged before the pause. Save a preview profile with only the clients you need before you start.
+**Free trial:** Inspect's FAQ says Basic and Premium both come with a 30-day free trial, and that a credit card is required. The trial includes 1,000 previews. After that you are billed $0.15 per preview. Mailgun says it pauses usage if you go far over, but some overage may still be charged before the pause. Save a preview profile with only the clients you need before you start.
 
 **Campaign Precheck** is a guided checklist before each send: subject line and preheader, accessibility, links, images, spelling, a domain blacklist check, a spam test and previews.
 
@@ -98,7 +98,7 @@ Extra previews cost $0.15 each on Basic and Premium. Each client or device in a 
 
 ## The third option: Unspam
 
-[Unspam](https://unspam.email/) is a smaller, pay-per-test tool. Its device previews cover 55+ real email clients and devices, including dark mode. It also sends your email to 10 seed mailboxes at 7 providers and reports where each copy landed: inbox, a tab, spam or missing. Mailgun Inspect doesn't include that, and with Litmus it comes only as part of Validity Engage. The spam test checks SPF, DKIM and DMARC, content, blacklists and HTML.
+[Unspam](https://unspam.email/) is a smaller, pay-per-test tool. Its device previews cover 55+ real email clients and devices, including dark mode. It also sends your email to 22 seed mailboxes (18 consumer accounts and 4 business tenants) at 8 providers (a free test uses 11) and reports where each copy landed: inbox, a tab, spam or missing. Mailgun Inspect doesn't include that, and with Litmus it comes only as part of Validity Engage. The spam test checks SPF, DKIM and DMARC, content, blacklists and HTML.
 
 ![Unspam's pricing page, with the No account and Free plans, the Free plan including 21 tests a month.](/guides/litmus-vs-email-on-acid/unspam.jpg "Unspam's pricing page, 25 November 2026")
 

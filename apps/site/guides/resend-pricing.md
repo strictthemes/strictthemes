@@ -3,13 +3,13 @@ title: "Resend pricing in 2027: free tier, Pro, Scale and overages"
 description: What Resend costs in 2027 for transactional and marketing email, what the free plan's 100-a-day limit means, how overages work, and what to check before your first send.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Resend is an email API for developers. Its transactional email is free for 3,000 emails a month, at most 100 a day. Pro is $20 a month for 50,000 emails, and Scale starts at $90 a month for 100,000. Marketing email is priced separately, by the number of contacts.
 
-This guide is for developers who send email from an app, including apps built with a coding agent. It covers the plans, the free tier's limits, what happens when you go over, and the account rules that can pause sending. The screenshots below are dated 18 November 2026. We re-read Resend's pricing page and its quota docs on 10 December 2026: no price or limit changed, and we added the full marketing contact tiers, webhook and automation limits.
+This guide is for developers who send email from an app, including apps built with a coding agent. It covers the plans, the free tier's limits, what happens when you go over, and the account rules that can pause sending. The screenshots below are dated 18 November 2026. We re-read Resend's pricing page and its quota docs on 10 December 2026: no price or limit changed, and we added the full marketing contact tiers, webhook and automation limits. On 1 January 2027 every price and limit was the same.
 
 ![Resend's pricing page, with Free at $0, Pro at $20 and Scale at $90 a month for transactional email.](/guides/resend-pricing/resend.jpg "Resend's pricing page, 18 November 2026")
 

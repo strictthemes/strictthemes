@@ -3,19 +3,19 @@ title: "Role-based email addresses: should you send to them?"
 description: What role-based addresses like info@ and support@ are, why Mailchimp and Klaviyo block some of them, when sending to them is fine, and a decision table for flagging, segmenting or removing them.
 kind: Explained
 date: 2026-12-18
-checked: 2026-12-18
+checked: 2027-01-01
 author: andrian
 ---
 
 You can send to role-based addresses such as `info@` or `support@`, but only when the inbox asked for your email or is the right contact for what you send. A role-based address belongs to a job or a team, not a person, so several people may read it and none of them may have agreed to your newsletter. That is why some email platforms block the riskiest ones. Keep role addresses that signed up themselves or that you need for orders and business contact, put them in their own segment, and don't import them in bulk from a list you bought or scraped.
 
-We read the role-based address policies of Mailchimp and Klaviyo, and Unspam's [email verifier](https://unspam.email/email-verifier) page, on 18 December 2026.
+We read the role-based address policies of Mailchimp and Klaviyo, and Unspam's [email verifier](https://unspam.email/email-verifier) page, on 18 December 2026, and re-read them on 1 January 2027: nothing had changed.
 
 ## TL;DR
 
 - **A role-based address is a shared inbox for a function:** `info@`, `support@`, `sales@`, `admin@`, `billing@`.
 - **Some platforms block them.** Mailchimp blocks a list of role addresses when you import contacts. Klaviyo blocks a list of them from marketing emails and says the block can't be lifted.
-- **Neither list covers everything.** On 18 December 2026, neither Mailchimp's nor Klaviyo's list included `info@`, `sales@` or `contact@`.
+- **Neither list covers everything.** On 1 January 2027, neither Mailchimp's nor Klaviyo's list included `info@`, `sales@` or `contact@`.
 - **The risks:** more readers, more spam complaints, nobody who personally opted in, and sometimes a distribution list behind the address.
 - **Sending is fine** for transactional mail, for B2B contact where the role inbox is the right one, and when someone signed up with it.
 - **Flag, don't delete.** Mark role addresses with a verifier, keep them in a separate segment, and use double opt-in for new ones.
@@ -38,7 +38,7 @@ Some of these exist by standard. `postmaster@` is expected on every mail domain,
 
 ## What email platforms do with them
 
-Platforms don't agree on one list or one rule. Two examples, read on 18 December 2026:
+Platforms don't agree on one list or one rule. Two examples, read on 1 January 2027:
 
 ![Mailchimp's help page "Limits on Role-Based Addresses", explaining that some role addresses are blocked from imports, followed by the start of the blocked list: abuse@, admin@, billing@ and others.](/guides/role-based-email-addresses/mailchimp-role-based-limits.jpg "Mailchimp, Limits on Role-Based Addresses, 18 December 2026")
 
@@ -46,7 +46,7 @@ Platforms don't agree on one list or one rule. Two examples, read on 18 December
 
 **Klaviyo** ([Understand role-based email addresses and their impact on deliverability](https://help.klaviyo.com/hc/en-us/articles/17976334449947)) explains that people behind shared inboxes rarely signed up, complain often and bounce more, which hurts your sender reputation. It blocks a fixed list from campaigns and from marketing emails in flows, and skips those recipients with the reason `Skipped: Invalid Email Address`. Flow emails approved as transactional are exempt. The article is firm on one point: "Klaviyo cannot remove blocks for any role-based email addresses." Its list includes `abuse@`, `postmaster@`, `noreply@`, `privacy@` and `unsubscribe@`, but not `support@` or `admin@`.
 
-The gap matters. `info@`, `sales@` and `contact@` were on neither list on 18 December 2026, so both platforms will send to them. Whether you should is your decision, not your platform's.
+The gap matters. `info@`, `sales@` and `contact@` were on neither list on 1 January 2027, so both platforms will send to them. Whether you should is your decision, not your platform's.
 
 ## Why role-based addresses are risky
 
@@ -78,7 +78,7 @@ An email verifier does the marking. Unspam's email verifier runs six checks on e
 
 ![Unspam's email verifier page, with a box for an email address and six checks: syntax, MX records, SMTP probe, disposable, role-based (catches info@, support@, contact@) and catch-all.](/guides/role-based-email-addresses/email-verifier.jpg "Unspam's email verifier, 18 December 2026")
 
-On [Unspam's email verifier](https://unspam.email/email-verifier), as we read it on 18 December 2026:
+On [Unspam's email verifier](https://unspam.email/email-verifier), as we read it on 1 January 2027:
 
 - **Six checks per address:** syntax, MX records, an SMTP probe that asks whether the mailbox exists without sending mail, disposable domains, role-based patterns and catch-all domains.
 - **Results:** each address comes back as deliverable, risky, disposable, undeliverable or unknown, with the reason and an action: keep, review, remove or retry later.
@@ -149,7 +149,7 @@ They can be. Several people read them, nobody in particular opted in, and some f
 
 ### Does Mailchimp block info@ addresses?
 
-Not on 18 December 2026. Mailchimp's list of blocked role addresses for imports includes `support@`, `admin@` and `billing@`, but not `info@`, `sales@` or `contact@`. Even blocked addresses can still join through your signup form.
+Not on 1 January 2027. Mailchimp's list of blocked role addresses for imports includes `support@`, `admin@` and `billing@`, but not `info@`, `sales@` or `contact@`. Even blocked addresses can still join through your signup form.
 
 ### Should I delete all role-based addresses from my list?
 

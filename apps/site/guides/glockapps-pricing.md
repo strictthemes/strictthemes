@@ -3,13 +3,13 @@ title: "GlockApps pricing in 2027: what 360 credits really buys"
 description: GlockApps' Essential plan has 360 spam test credits a year, or 30 a month. What each plan costs monthly and yearly, what one credit buys, the credit packs, and what the same testing costs elsewhere.
 kind: Pricing
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 GlockApps costs $0 on the free plan (2 credits), then $59 a month billed yearly for Essential ($85 billed monthly), $99 for Growth ($142) and $129 for Enterprise ($185). Each plan's credits are tests: Essential includes 30 a month, which is the 360 a year. GlockApps sells email deliverability tests. Its main test, Inbox Insight, sends your email to a seed list and reports where it landed at each mailbox provider: inbox, tabs, spam or missing. Each test uses one spam test credit. The paid plans bundle credits with DMARC reports, uptime monitors and IP reputation monitors.
 
-The number people notice is 360. That is how many credits the Essential plan includes, but only when you pay for a year. It works out to 30 tests a month. This guide explains what each plan costs, what one credit buys, and what the same testing costs with other tools. We read every number on GlockApps' pricing page on 25 November 2026. On 10 December 2026 we read the page again: the yearly prices, credits and plan limits were unchanged. We also read the monthly-billing prices in a browser: $85, $142 and $185 a month for Essential, Growth and Enterprise, with 30, 90 and 150 credits a month. Its pricing page also says the annual discount is 30% until 31 December 2026 and 20% from 1 January 2027, and that existing customers keep their current renewal price. The credit packs stay as read on 25 November.
+The number people notice is 360. That is how many credits the Essential plan includes, but only when you pay for a year. It works out to 30 tests a month. This guide explains what each plan costs, what one credit buys, and what the same testing costs with other tools. We read every number on GlockApps' pricing page on 25 November 2026. On 10 December 2026 we read the page again: the yearly prices, credits and plan limits were unchanged. We also read the monthly-billing prices in a browser: $85, $142 and $185 a month for Essential, Growth and Enterprise, with 30, 90 and 150 credits a month. Its pricing page also announced that the annual discount would drop from 30% to 20% from 1 January 2027, with existing customers keeping their current renewal price. On 1 January 2027 the page still showed annual billing at 30% off and the yearly prices above, with the same banner, so check the page before you buy. The credit packs stay as read on 25 November.
 
 ![GlockApps' pricing page with annual billing, showing Free at $0, Essential at $59, Growth at $99 and Enterprise at $129 a month.](/guides/glockapps-pricing/glockapps-annual.jpg "GlockApps' pricing page, billed annually, 25 November 2026")
 
@@ -86,7 +86,7 @@ Packs suit an occasional check. At about $3.80 a test, packs cost less than mont
 ## Hidden costs and limits
 
 - **The 360 is a yearly number.** Essential gives 30 tests a month, whether you pay yearly or monthly.
-- **Monthly billing costs about 44% more than yearly.** $85 against $59 a month on Essential.
+- **Monthly billing costs about 44% more than yearly** at the 30% annual discount the page showed on 1 January 2027: $85 against $59 a month on Essential.
 - **Essential has one user.** A second person needs Growth, at $99 a month billed yearly.
 - **Automatic tests draw from the same credits** as manual ones.
 - **Pack credits expire** after 1, 2 or 3 months.
@@ -105,19 +105,19 @@ Now an agency running 90 placement tests a month:
 - **GlockApps Growth:** $99 a month billed yearly, or $142 monthly, with 90 credits a month.
 - **Unspam:** 90 placements cost $45 a month in its pricing calculator. 150 placements cost $72.50, because rates drop with volume.
 
-The two tests are not identical. GlockApps doesn't publish its seed list size on its pricing page. Unspam sends each test to 10 seed mailboxes at 7 providers. Compare the providers each one covers before you choose.
+The two tests are not identical. GlockApps doesn't publish its seed list size on its pricing page. Unspam sends each test to up to 22 seed mailboxes (18 consumer accounts and 4 business tenants) at 8 providers; a free test uses 11. Compare the providers each one covers before you choose.
 
 ## GlockApps alternatives on price
 
 ### Unspam
 
-[Unspam](https://unspam.email/) runs inbox placement tests and spam tests, priced per test. A placement test sends your email to 10 seed mailboxes at 7 providers and reports where each copy landed. A spam test checks SPF, DKIM, DMARC, content, blacklists and HTML.
+[Unspam](https://unspam.email/) runs inbox placement tests and spam tests, priced per test. A placement test sends your email to 22 seed mailboxes (18 consumer accounts and 4 business tenants) at 8 providers (11 on the free plan) and reports where each copy landed. A spam test checks SPF, DKIM, DMARC, content, blacklists and HTML.
 
 ![Unspam's pricing page, with the No account and Free plans, the Free plan including 21 tests a month.](/guides/glockapps-pricing/unspam.jpg "Unspam's pricing page, 25 November 2026")
 
 **Pricing:** the free plan includes 5 spam tests a day, plus 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps a month. The Custom plan charges $0.50 per inbox placement and $0.18 per spam test, from a $5 monthly minimum, with rates that drop as volume grows. Its pricing FAQ says payments are final, with no money-back guarantee.
 
-**Limitations:** no uptime monitors. DMARC monitoring, the API and the MCP server need the Custom plan. Check that its 7 providers include the ones your list uses.
+**Limitations:** no uptime monitors. DMARC monitoring, the API and the MCP server need the Custom plan. Check that its 8 providers include the ones your list uses.
 
 **Good for:** teams that test a few campaigns a month and don't want a yearly commitment.
 

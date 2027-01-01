@@ -3,7 +3,7 @@ title: Install a shadcn theme, and what the command changes
 description: One command puts a theme into a shadcn project. This guide runs it on a fresh project, reads the diff line by line, checks the page, and shows how to undo it.
 kind: How to
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
@@ -12,7 +12,7 @@ To install a shadcn theme, run `npx shadcn@latest add` followed by the theme's a
 
 A theme for shadcn/ui installs with one line, and that line edits your project. Most people run it, see the colors change, and never find out what else moved. Then a later install does something odd, and there is no way to tell which command did it.
 
-This guide runs the command on a fresh project under git and reads everything it changed. The theme is Kiln, one of the [themes](/themes/) on this site. The project is a new shadcn project on Vite with Tailwind 4 and shadcn 4.23.0. (On 10 December 2026 the latest release on npm was 4.24.1; the run was not repeated.) The same steps work for any theme that is served as a shadcn registry item, which is a JSON file the shadcn command line tool turns into changes in your project.
+This guide runs the command on a fresh project under git and reads everything it changed. The theme is Kiln, one of the [themes](/themes/) on this site. The project is a new shadcn project on Vite with Tailwind 4 and shadcn 4.23.0. (On 1 January 2027 the latest release on npm was still 4.24.1; the run was not repeated. A fresh install today also gets Fontsource 6 packages rather than the 5.x versions in the diff below; the font names are the same.) The same steps work for any theme that is served as a shadcn registry item, which is a JSON file the shadcn command line tool turns into changes in your project.
 
 ## 1. Start from a clean commit
 

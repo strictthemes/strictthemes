@@ -3,13 +3,13 @@ title: "WordPress to static site in 2027: plugins, costs, hosting"
 description: How to turn a WordPress site into static HTML in 2027. Simply Static and Staatic compared with their prices, what stops working once the site is static, and where to host the files.
 kind: Roundup
 date: 2026-11-20
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 A WordPress site runs PHP and a database on every visit. A static site is a folder of finished HTML, CSS, JavaScript and images that any host can serve. To convert one into the other, you use a plugin that crawls your site and saves each page as a file. Then you upload the files to a static host.
 
-This guide covers the two plugins that do the crawling, Simply Static and Staatic, with the prices on their own pages. It then shows what stops working on a static site, and where to host the result. We read every price below on 20 November 2026 and re-read them on 10 December 2026. One changed: Simply Static Studio is now priced by storage, $4 per GB a month ($12 for 3 GB), with unlimited sites, instead of $12 for one site and 2 GB. Screenshot captions keep their 20 November date. We did not run a conversion for this guide, so we describe what the vendors publish.
+This guide covers the two plugins that do the crawling, Simply Static and Staatic, with the prices on their own pages. It then shows what stops working on a static site, and where to host the result. We read every price below on 20 November 2026 and re-read them on 10 December 2026 and 1 January 2027. On 10 December one had changed: Simply Static Studio is now priced by storage, $4 per GB a month ($12 for 3 GB), with unlimited sites, instead of $12 for one site and 2 GB. By 1 January 2027 Simply Static listed every Pro tier and a lifetime option, and Staatic listed its Premium prices. Screenshot captions keep their 20 November date. We did not run a conversion for this guide, so we describe what the vendors publish.
 
 ## TL;DR
 
@@ -37,10 +37,10 @@ Simply Static lists what its free version does: one-click generation, ZIP export
 | Plugin | Price | Export options | Forms and search |
 | --- | --- | --- | --- |
 | Simply Static (free) | $0 | ZIP file, local directory | Not included |
-| Simply Static Pro | $99 a year per site | GitHub, Netlify, Cloudflare Pages, AWS S3, BunnyCDN, SFTP | Forms and search integrations |
+| Simply Static Pro | $99 a year for 1 site, $199 for 3, up to $999 for 100; $299 lifetime for 1 site | GitHub, Netlify, Cloudflare Pages, AWS S3, BunnyCDN, SFTP | Forms and search integrations |
 | Simply Static Studio | $4 per GB of storage a month ($12 for 3 GB), unlimited sites | Managed WordPress and static hosting | Included with Pro features |
 | Staatic Community | Free | Local directory, S3, GitHub, Netlify, SFTP, ZIP | Not included |
-| Staatic Premium | Per site, yearly; price not on the pages we read | Adds scheduled and change-based publishing | Forms and search integrations |
+| Staatic Premium | €90 or €140 per site a year, excluding VAT | Adds scheduled and change-based publishing | Forms and search integrations |
 | Staatic Cloud | From 28 euros a month, 14-day trial | Managed WordPress and static hosting | Forms and search, with monthly allowances |
 
 ## Plugins that export WordPress to static files
@@ -53,8 +53,6 @@ Simply Static lists what its free version does: one-click generation, ZIP export
 
 The free version exports a ZIP or a local directory, replaces URLs, and works with any theme. Pro is $99 a year per site and adds deploys to GitHub, Netlify, Cloudflare Pages, AWS S3, BunnyCDN and SFTP, incremental exports that update only changed pages, WP-CLI support and email support. Studio is managed WordPress and static hosting on a CDN, priced by storage at $4 per GB a month: 3 GB is $12 a month or $119 a year. Each GB of storage includes 50 GB of monthly bandwidth, so 3 GB comes with 150 GB. Every Studio plan covers unlimited websites, and there is a 14-day free trial.
 
-![Simply Static's pricing page, with the Studio plan at 12 dollars a month for one site.](/guides/wordpress-to-static-site/simply-static-pricing.jpg "Simply Static's pricing page, Studio tab, 20 November 2026")
-
 What it does not do: the free version leaves the upload to you, and anything that needs a server stays broken. Simply Static says forms, search and comments need its Pro version.
 
 **Good for:** a blog, marketing site or portfolio that you update now and then.
@@ -65,7 +63,7 @@ What it does not do: the free version leaves the upload to you, and anything tha
 
 ![Staatic's page in the WordPress plugin directory, headed Staatic, Static Site Generator for WordPress.](/guides/wordpress-to-static-site/staatic.jpg "Staatic in the WordPress plugin directory, 20 November 2026")
 
-The Community edition deploys to a local directory, Amazon S3 or S3-compatible storage, GitHub, Netlify, SFTP or a ZIP archive. It supports redirects, custom 404 pages, exclude rules and HTTP headers, and includes a WP-CLI command. Staatic Premium and Staatic Cloud add forms integration, search integration, scheduled publications and managed hosting. Staatic Cloud starts at 28 euros a month (excluding VAT) for 1 site, with a 14-day trial and 500 form submissions and 1,000 searches a month included. Premium's price is not on the plugin page or the pricing page we read.
+The Community edition deploys to a local directory, Amazon S3 or S3-compatible storage, GitHub, Netlify, SFTP or a ZIP archive. It supports redirects, custom 404 pages, exclude rules and HTTP headers, and includes a WP-CLI command. Staatic Premium and Staatic Cloud add forms integration, search integration, scheduled publications and managed hosting. Staatic Cloud starts at 28 euros a month (excluding VAT) for 1 site, with a 14-day trial and 500 form submissions and 1,000 searches a month included. Cloud Professional is 55 euros a month for up to 3 sites, and extra sites are 19 euros a month each. Staatic's self-hosted pricing page lists Premium Starter at 90 euros and Premium Professional at 140 euros per site a year, excluding VAT, with a 14-day trial.
 
 What it does not do: forms and search are in the paid editions. Staatic lists a ZIP archive among its deploy targets, so the Community edition can also produce a file for a drag-and-drop host.
 
@@ -106,7 +104,7 @@ What it does not do: it runs no PHP, so nothing dynamic from WordPress will work
 
 ### Cloudflare Pages
 
-[Cloudflare Pages](https://pages.cloudflare.com/) has a free plan with 500 builds a month, 20,000 files per site and 25 MiB per file. Its docs say requests for static files are free and unlimited. A large WordPress export can hit the 20,000-file limit, so count your files first.
+[Cloudflare Pages](https://www.cloudflare.com/products/pages/) has a free plan with 500 builds a month, 20,000 files per site and 25 MiB per file. Its docs say requests for static files are free and unlimited. A large WordPress export can hit the 20,000-file limit, so count your files first.
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/wordpress-to-static-site/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
@@ -144,7 +142,7 @@ Yes, as your editor. Both plugins keep WordPress as the place where you edit, th
 
 ### How much does Simply Static cost?
 
-The free version costs nothing. Pro is $99 a year per site, and Studio, which includes hosting, is $4 per GB of storage a month, so $12 for 3 GB, with unlimited sites. Pro's page has a site-count selector with no tiers listed, so check the price for more than one site; a third-party snapshot of the WordPress.org listing showed $129 a year, so confirm before you buy.
+The free version costs nothing. Pro is $99 a year per site, and Studio, which includes hosting, is $4 per GB of storage a month, so $12 for 3 GB, with unlimited sites. Pro's pricing page lists yearly tiers by site count: $99 for 1 site, $199 for 3, $249 for 5, $399 for 10, $599 for 25 and $999 for 100. There is also a lifetime licence at $299 for 1 site, a single payment for plugin use and updates, with 12 months of support.
 
 ### Can I host a static WordPress site on Static.app?
 

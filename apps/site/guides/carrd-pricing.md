@@ -3,13 +3,13 @@ title: "Carrd pricing in 2027: Pro Lite, Standard and Plus"
 description: What Carrd costs in 2027. The free plan, Pro Lite from $9 a year, Pro Standard from $19 and Pro Plus from $49, the price at each number of sites, and what each tier adds.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Carrd builds one-page websites, and it is priced by the year, not the month. The free plan publishes up to 3 sites on Carrd's own addresses, with Carrd branding. Pro Lite is $9 a year, Pro Standard is $19 a year and Pro Plus is $49 a year. Each Pro tier costs more as you add sites: Pro Standard is $19 for 10 sites and $599 for 1,000.
 
-This guide is for anyone building a landing page, link page or small site with Carrd. We read every number below on Carrd's Pro page on 19 November 2026, and re-read it on 10 December 2026. No price changed.
+This guide is for anyone building a landing page, link page or small site with Carrd. We read every number below on Carrd's Pro page on 19 November 2026, and re-read it on 10 December 2026 and 1 January 2027, at carrd.com/pro (carrd.co now redirects to carrd.com). No price changed.
 
 ![Carrd's Compare Plans table, with Pro Lite at $9, Pro Standard at $19 and Pro Plus at $49 a year.](/guides/carrd-pricing/carrd.jpg "Carrd's Pro plans, 19 November 2026")
 
@@ -84,7 +84,7 @@ What it does not do: it has no page builder like Carrd's, so you bring a finishe
 
 ### Cloudflare Pages
 
-[Cloudflare Pages](https://pages.cloudflare.com/) has a free plan with 500 builds a month, 20,000 files per site and 25 MiB per file. Its docs say requests for static files are free and unlimited.
+[Cloudflare Pages](https://www.cloudflare.com/products/pages/) has a free plan with 500 builds a month, 20,000 files per site and 25 MiB per file. Its docs say requests for static files are free and unlimited.
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/carrd-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 

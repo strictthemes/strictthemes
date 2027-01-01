@@ -3,12 +3,12 @@ title: "Keep an agent on your design: Strict Check in CI"
 description: Run Strict Check on every pull request, so a 13px label or a grey that is nearly your grey fails the job before a person has to spot it.
 kind: How to
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
 
-**Quick answer:** Add the `strictthemes/strictthemes@v1` action to a workflow that runs on `pull_request`, after `npm ci` and `npm run build`, with `dist: dist` and the pages in `paths`. The job fails (exit code `1`) when any rendered or source value is off your `DESIGN.md`, and passes with exit code `0`. Get a pass on your machine first, then add the job. The full workflow is in step 5, and GitLab CI is covered too. The action versions below (`checkout`, `setup-node` and `upload-artifact` at v7) were re-read on 10 December 2026 and are the current majors.
+**Quick answer:** Add the `strictthemes/strictthemes@v1` action to a workflow that runs on `pull_request`, after `npm ci` and `npm run build`, with `dist: dist` and the pages in `paths`. The job fails (exit code `1`) when any rendered or source value is off your `DESIGN.md`, and passes with exit code `0`. Get a pass on your machine first, then add the job. The full workflow is in step 5, and GitLab CI is covered too. The action versions below (`checkout`, `setup-node` and `upload-artifact` at v7) were re-read on 1 January 2027 and are the current majors.
 
 A pull request from a coding agent reads well in the diff. `gap-6` became `gap-5`, a label got `text-[13px]`, a border got a hex value. Nothing looks wrong, and a reviewer cannot see 13px against 12px in a line of class names. The drift shows in the browser, a few pixels at a time, and after ten such pull requests the product no longer looks like its design.
 
@@ -253,7 +253,7 @@ strict-check:
 
 ### Is there a browser on the CI runner?
 
-The rendered check uses the Chrome or Edge already on the machine, or the Chromium a Linux system installs from its own packages. It downloads nothing. GitHub's `ubuntu-latest` runner has Chrome: the runner-images repository lists Google Chrome 158 and Chromium 158 on its Ubuntu 26.04 image, which `ubuntu-latest` maps to as of 10 December 2026, and Node 24 among its cached tool versions. A bare `node:24` image has no browser, which is why the GitLab job installs one; the check's README puts that at about a minute. With no browser at all the check exits with `2`.
+The rendered check uses the Chrome or Edge already on the machine, or the Chromium a Linux system installs from its own packages. It downloads nothing. GitHub's `ubuntu-latest` runner has Chrome: the runner-images repository lists Google Chrome 159 and Chromium 159 on its Ubuntu 26.04 image, which `ubuntu-latest` maps to as of 1 January 2027, and Node 24 among its cached tool versions. A bare `node:24` image has no browser, which is why the GitLab job installs one; the check's README puts that at about a minute. With no browser at all the check exits with `2`.
 
 ## 6. How do I fix a failing job?
 
@@ -302,7 +302,7 @@ It passes. Two things give it away: the "Not checked, on request" line, and the 
 
 Everything above happens before a merge. The check tells you the page is on the design when the job runs. It says nothing about the page a week later: whether it is up, how fast it answers, whether its certificate is about to run out.
 
-That is a second kind of watch, and it runs against the live address, not the build. An uptime monitor such as [Pulsetic](https://pulsetic.com/) requests your pages on a schedule, alerts you when one stops answering, and can publish a status page for your users. Its own site says it confirms a failure from a second region before it alerts, so one failed request is not reported as an outage.
+That is a second kind of watch, and it runs against the live address, not the build. An uptime monitor such as [Pulsetic](https://pulsetic.com/) requests your pages on a schedule, alerts you when one stops answering, and can publish a status page for your users. Its own site says it confirms a failure from other regions before it alerts, so one failed request is not reported as an outage.
 
 The two fit together. CI answers "is this change right" once, on the pull request. A monitor answers "is the site still there" all the time.
 

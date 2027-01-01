@@ -3,13 +3,13 @@ title: "Pingdom in 2027: uptime, transaction checks, pricing, limits"
 description: What Pingdom is, its uptime, transaction, page speed and real-user monitoring, slider pricing in euros, security, owner SolarWinds, and who should skip it.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-09
+checked: 2027-01-01
 author: andrian
 ---
 
 Pingdom is SolarWinds' website monitoring service for teams that need scripted browser checks and real-user data, with no free plan, only a 30-day free trial. It checks uptime as often as every minute from a network of 100+ servers, runs scripted transaction checks such as logins and checkouts in a real Chrome browser, measures page speed, and sells real-user monitoring as a separate product. You size each product on a slider, from €14.33 a month billed yearly. SolarWinds itself was acquired by Turn/River Capital in April 2025.
 
-This guide covers what Pingdom does, how its pricing works, its security claims and how it compares with a few alternatives. Every fact about Pingdom comes from Pingdom's and SolarWinds' own pages (pricing, product pages, newsroom and trust center), checked on 9 December 2026. Prices for the alternatives come from their own pricing pages.
+This guide covers what Pingdom does, how its pricing works, its security claims and how it compares with a few alternatives. Every fact about Pingdom comes from Pingdom's and SolarWinds' own pages (pricing, product pages, newsroom and trust center), checked on 9 December 2026. We re-read the pricing page on 1 January 2027, and its prices and allowances were unchanged. Prices for the alternatives come from their own pricing pages.
 
 ## What Pingdom does
 
@@ -29,7 +29,7 @@ Pingdom costs from €14.33 a month billed yearly for either product, and it has
 | Synthetic monitoring | 10 uptime checks, 1 advanced check, 50 SMS | 30,000 uptime, 2,500 advanced, 1,500 SMS | €14.33 a month billed yearly |
 | Real User Monitoring | 100,000 page views | 1 billion page views | €14.33 a month billed yearly |
 
-Pingdom's pricing page showed prices in euros for our location. Its pricing page also lists infrastructure monitoring and APM (powered by SolarWinds AppOptics) and log management (SolarWinds Loggly) without prices, and RUM above roughly 500,000 page views a month is a quote. Both products include unlimited users and a 30-day free trial. Transaction checks use the "advanced" allowance, so a store with several checkout flows needs a bigger tier than its uptime checks alone would suggest.
+Pingdom's pricing page showed prices in euros for our location. Its pricing page also lists "Infrastructure and Application Monitoring" and "Log Management and Analytics" without prices, and RUM above roughly 500,000 page views a month is a quote. Both products include unlimited users and a 30-day free trial. Transaction checks use the "advanced" allowance, so a store with several checkout flows needs a bigger tier than its uptime checks alone would suggest.
 
 ## Security
 

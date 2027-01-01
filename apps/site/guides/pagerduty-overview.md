@@ -3,19 +3,19 @@ title: "PagerDuty in 2027: on-call, incidents, AI, pricing, limits"
 description: What PagerDuty does for on-call, alerting and incident response, its 2026 changes and AI agents, both pricing models, security, outages, user views, and who should skip it.
 kind: Explained
 date: 2026-12-10
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
-PagerDuty is an on-call and incident management platform. It takes alerts from your monitoring tools, decides who is on call, and pages that person by phone, SMS, push or email, escalating if nobody answers. The free plan covers 5 users with 1 on-call schedule and 1 escalation policy. Professional costs $21 per user a month billed yearly, or $25 monthly. Larger teams buy the PD Reliability Platform, which starts at $2,800 a year.
+PagerDuty is an on-call and incident management platform. It takes alerts from your monitoring tools, decides who is on call, and pages that person by phone, SMS, push or email, escalating if nobody answers. Its pricing page no longer shows a Free plan card, though its billing docs still describe free accounts. Professional costs $21 per user a month billed yearly, or $25 monthly. Larger teams buy the PD Reliability Platform, which starts at $2,800 a year.
 
-This guide covers what PagerDuty does, what changed in 2026, its two pricing models, its outage record, its security claims, what users say, and how it compares with a few alternatives. Every fact about PagerDuty comes from its own pages (pricing, security, integrations, status page, engineering blog and investor news), checked on 10 December 2026, unless another source is named.
+This guide covers what PagerDuty does, what changed in 2026, its two pricing models, its outage record, its security claims, what users say, and how it compares with a few alternatives. Every fact about PagerDuty comes from its own pages (pricing, security, integrations, status page, engineering blog and investor news), checked on 10 December 2026 and re-read on 1 January 2027, unless another source is named.
 
 ## What PagerDuty does, and what changed in 2026
 
 - **On-call schedules and escalation policies:** who gets paged, in what order, and what happens if they do not answer.
 - **Notifications** by phone call, SMS, push to the iOS and Android apps, email, and chat in Slack and Microsoft Teams.
-- **750+ integrations,** per its integrations page, so alerts can come from most monitoring, logging and cloud tools.
+- **800+ integrations,** per its integrations page, so alerts can come from most monitoring, logging and cloud tools.
 - **Signal Intelligence** (event grouping and noise reduction), **incident workflows**, **post-incident reviews**, **status pages**, **Live Call Routing** (a phone line that pages the on-call person) and **Runbook Automation.** On Professional, most of these are paid add-ons.
 - **AI agents:** an SRE agent that investigates incidents, a Scribe agent that writes up what happens during an incident, and a Shift agent.
 
@@ -30,26 +30,27 @@ The changes in 2026:
 - **28 August 2025:** a failure in PagerDuty's Kafka message queue disrupted or delayed new incoming events for some customers in its US service regions from 3:53 to 10:10 UTC. Some events were rejected with 502 errors, and notifications, webhooks and chat integrations were degraded. PagerDuty says no accepted events or data were lost, but some customers got delayed notifications and duplicate webhooks during recovery ([PagerDuty engineering blog](https://www.pagerduty.com/eng/august-28-kafka-outages-what-happened-and-how-were-improving/)).
 - **20 October 2025:** during the AWS US-EAST-1 outage, PagerDuty detected elevated notification failures just before 3:00 a.m. ET. It says its core incident notifications stayed resilient while it worked around the AWS problems ([PagerDuty engineering blog](https://www.pagerduty.com/eng/when-the-internet-blinked-how-pagerduty-stayed-resilient-during-the-october-20-outage/)).
 
-Its status page at status.pagerduty.com lists each component separately, including notification delivery, the Events API, Live Call Routing and the mobile app, and showed all of them operational on 10 December 2026.
+Its status page at status.pagerduty.com lists each component separately, including notification delivery, the Events API, Live Call Routing and the mobile app, and showed all of them operational on 1 January 2027.
 
 ## How much does PagerDuty cost?
 
-PagerDuty sells two kinds of plans, read on its pricing page on 10 December 2026.
+PagerDuty sells two kinds of plans, read on its pricing page on 1 January 2027.
 
 **Incident Management plans,** for single teams, priced per user:
 
 | Plan | Price | What it includes |
 | --- | --- | --- |
-| Free | $0 | 5 users, 1 on-call schedule, 1 escalation policy, basic chat, limited email, push, SMS and phone notifications |
-| Professional | $21 per user a month billed yearly, or $25 monthly | Everything in Free, an enhanced chat experience and post-incident reviews |
+| Professional | $21 per user a month billed yearly, or $25 monthly | On-call schedules, escalation policies, chat, post-incident reviews, and email, push, SMS and phone notifications |
 
-On Professional, AIOps, PagerDuty Advance (its generative AI features), Runbook Automation, Status Pages and Live Call Routing are bought separately. Billed yearly, Professional saves $48 per user a year.
+On Professional, Signal Intelligence (sold under the AIOps name before), PagerDuty Advance (its generative AI features), Runbook Automation, Status Pages and Live Call Routing are bought separately.
+
+The pricing page no longer shows a Free plan card, as of 1 January 2027. PagerDuty's billing docs still say free accounts can use 100 SMS and phone notifications a month, so existing free accounts appear to carry on; ask PagerDuty whether a new one can still be opened. Billed yearly, Professional saves $48 per user a year.
 
 **PD Reliability Platform plans,** a yearly platform fee with seats, Signal Intelligence events and AI actions included:
 
 | Plan | Platform fee | Seats | Events | AI actions |
 | --- | --- | --- | --- | --- |
-| Starter | $2,800 a year | 5, plus 5 bonus seats for a limited time, capped at 30 | 5,000 | 1,000 |
+| Starter | $2,800 a year | 10, capped at 30 | 5,000 | 1,000 |
 | Essential | $12,000 a year | 25, no cap | 25,000 | 5,000 |
 | Plus | $48,000 a year | 50, no cap | 150,000 | 16,000 |
 | Ultimate | Custom | 500, no cap | 1,500,000 | 160,000 |
@@ -81,18 +82,18 @@ PagerDuty had no Trustpilot reviews on 10 December 2026, so these come from publ
 
 ## PagerDuty vs alternatives
 
-- **Pulsetic:** monitoring and status pages without on-call schedules. It checks sites from up to 15 regions, confirms each failure from a second region, and alerts by email on every plan, with SMS, calls and chat on paid plans. The free plan covers 10 monitors and 3 status pages on your own domain, and Team is $19 a month for 50 monitors with 100 SMS or call alerts. It does not do escalation policies or rotations, so it suits teams that need to know a site is down rather than route the page. See the [Pulsetic overview](/guides/pulsetic-overview/).
+- **Pulsetic:** monitoring and status pages without on-call schedules. It checks sites from up to 15 regions, confirms each failure from other regions, and alerts by email on every plan, with SMS, calls and chat on paid plans. The free plan covers 10 monitors and 3 status pages on your own domain, and Team is $19 a month for 50 monitors with 100 SMS or call alerts. It does not do escalation policies or rotations, so it suits teams that need to know a site is down rather than route the page. See the [Pulsetic overview](/guides/pulsetic-overview/).
 - **Better Stack:** uptime monitoring, on-call and status pages in one account, priced per responder at $29 a month billed yearly, with unlimited phone and SMS alerts. See the [Better Stack overview](/guides/better-stack-overview/).
-- **Opsgenie users:** Atlassian stopped selling Opsgenie on 4 June 2025 and ends support on 5 April 2027, when unmigrated data is deleted. Atlassian's own path is Jira Service Management or Compass, and its migration tool lets you run Opsgenie in parallel for 120 days ([Atlassian](https://www.atlassian.com/software/opsgenie/migration)). If you are moving anyway, PagerDuty, Better Stack and other on-call tools are the alternatives to compare.
+- **Opsgenie users:** Atlassian stopped selling Opsgenie on 4 June 2025, and its migration page now says Opsgenie can be used without interruption until end of support on 15 December 2027. Atlassian's own path is Jira Service Management, and its migration tool lets you run Opsgenie in parallel for 120 days ([Atlassian](https://www.atlassian.com/software/opsgenie/migration)). If you are moving anyway, PagerDuty, Better Stack and other on-call tools are the alternatives to compare.
 
 For eight alternatives with prices for a 10-person team, see [PagerDuty alternatives in 2027](/guides/pagerduty-alternatives/).
 
 ## Who PagerDuty fits, and who should skip it
 
 - **Fits if** alerts have to reach the right person at 3 a.m. and escalate when they do not answer, across several teams.
-- **Fits if** you already use many monitoring tools: 750+ integrations route them all into one place.
+- **Fits if** you already use many monitoring tools: 800+ integrations route them all into one place.
 - **Fits if** you need FedRAMP Low, or EU data residency.
-- **Skip it if** you are one small team: the Free plan has one schedule and one escalation policy, and add-ons push Professional above $21 a user.
+- **Skip it if** you are one small team: the pricing page shows no Free plan, Professional starts at $21 a user, and add-ons push it higher.
 - **Skip it if** you only need to know when your sites are down: an uptime monitor with SMS and call alerts costs less.
 - **Skip it if** your budget is fixed: per-seat pricing and add-ons grow with your team.
 
@@ -100,7 +101,7 @@ For eight alternatives with prices for a 10-person team, see [PagerDuty alternat
 
 ### Is PagerDuty free?
 
-Yes, for 5 users with 1 on-call schedule and 1 escalation policy, and limited email, push, SMS and phone notifications.
+Not on its pricing page any more. On 1 January 2027 the page showed no Free plan card, only Professional from $21 per user a month billed yearly. PagerDuty's billing docs still mention free accounts with 100 SMS and phone notifications a month, so ask PagerDuty whether you can still open one.
 
 ### How much does PagerDuty cost?
 
@@ -120,4 +121,4 @@ It says it has SOC 2 Type II reports, ISO 27001 certification and FedRAMP Low au
 
 ### What should Opsgenie users do?
 
-Opsgenie support ends on 5 April 2027, and unmigrated data is deleted then. Atlassian offers migration to Jira Service Management or Compass; PagerDuty and Better Stack are alternatives if you would rather switch tools.
+Atlassian's migration page says Opsgenie can be used without interruption until end of support on 15 December 2027. Atlassian offers migration to Jira Service Management; PagerDuty and Better Stack are alternatives if you would rather switch tools.

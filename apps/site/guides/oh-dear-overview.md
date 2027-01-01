@@ -3,7 +3,7 @@ title: "Oh Dear in 2027: every check on every plan, and pricing"
 description: Oh Dear in 2027 from its own pages: uptime, SSL, broken links, Lighthouse, cron and DNS checks, status pages, the MCP server, per-site pricing and limits.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -18,7 +18,7 @@ This guide covers what Oh Dear checks, what changed in 2026, what each plan cost
 - **Scheduled tasks** (cron heartbeats) and **application health** endpoints, with first-class Laravel support.
 - **AI browser checks,** with the first five runs free and then your own OpenAI, Anthropic, Gemini or xAI key.
 - **Unlimited status pages** on your own domain, with email, Slack and RSS subscribers.
-- **16 notification channels,** including email, Slack, Teams, Discord, Telegram, PagerDuty, Opsgenie and webhooks. SMS goes through your own Vonage or Twilio account, and phone calls through Twilio.
+- **About 21 notification channels** (email plus 20 destinations in its docs), including Slack, Teams, Discord, Telegram, PagerDuty, Opsgenie and webhooks. SMS goes through your own Vonage or Twilio account, and phone calls through Twilio.
 - **An API and an MCP server** with OAuth, read access by default and write access opt-in.
 
 ## What changed in 2026
@@ -26,13 +26,16 @@ This guide covers what Oh Dear checks, what changed in 2026, what each plan cost
 According to Oh Dear's changelog:
 
 - **24 July:** pricing moved to agency-focused plans.
-- **2 October:** up to 90 days of uptime history on status pages.
 - **4 September:** the MCP server added ChatGPT support. It now works with ChatGPT, Cursor and other AI assistants.
+- **2 October:** up to 90 days of uptime history on status pages.
 - **6 November:** free standalone checking tools.
 - **13 November:** Core Web Vitals.
 - **20 November:** MCP security and access controls.
 - **27 November:** a higher scheduled task limit.
 - **4 December:** SMS and phone call alerts through Twilio, plus Spike and incident.io as notification destinations.
+- **11 December:** ilert, Matrix, Mattermost and Rocket.Chat destinations, and SC-081 certificate checks.
+- **18 December:** Jira Service Management alerts, plus Raycast, Ansible, WordPress and Statamic integrations.
+- **25 December:** a new crawler, redesigned OAuth consent screens and faster status pages.
 
 ## Pricing
 

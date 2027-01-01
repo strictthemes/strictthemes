@@ -40,11 +40,11 @@ A social profile or a marketplace listing cannot do this for you. You do not con
 
 | Product | Users | Source |
 | --- | --- | --- |
-| ChatGPT | More than 1 billion a week | OpenAI, 31 August 2026 |
+| ChatGPT | More than 1 billion a week | OpenAI's figure, as reported in August and September 2026 |
 | Google AI Overviews | Over 2.5 billion a month | Google I/O, 19 May 2026 |
 | Google AI Mode | 1 billion a month | Google I/O, 19 May 2026 |
-| Gemini app | Over 900 million a month | Google I/O, 19 May 2026 |
-| Perplexity | 780 million queries in May 2025 | Its CEO, reported by TechCrunch |
+| Gemini app | Over 1 billion a month | Alphabet's Q3 2026 results, 28 October 2026 |
+| Perplexity | 780 million queries in May 2025, the latest figure it has given | Its CEO, reported by TechCrunch |
 
 Most of these people still reach a website at the end. The question is whether it is yours.
 
@@ -68,6 +68,7 @@ When someone asks an AI about your business, your prices or how your product wor
 
 Other studies point the same way:
 
+- **Yext, again,** 155.5 million citations for 1,623 brands, collected January to March 2026 and published in July 2026: 80% went to sources a brand can influence, its website and its listings. The website's share alone was 52.0% in Gemini, 50.9% in Perplexity, 48.8% in OpenAI's models and 42.6% in Anthropic's.
 - **Profound,** 11.84 billion citations across 8 AI engines in April to July 2026: about 57% went to company websites, 69% in Gemini and 47% in ChatGPT.
 - **Omniscient Digital,** 240 branded prompts: a brand's own content was 23% of citations overall, but 50% for questions about features and integrations. Reviews and comparisons lean on other sites.
 - **BrightLocal,** local searches in AI Overviews, AI Mode and ChatGPT in 2026: Google Business Profile was 28.5% of citations, and about 93% of the cited domains were individual business websites. Business Profiles were not a top source for ChatGPT.

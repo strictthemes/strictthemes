@@ -3,13 +3,13 @@ title: "Amazon SES pricing in 2027: plans, à la carte, sandbox"
 description: What Amazon SES costs in 2027. The Essentials, Pro and Enterprise plans new accounts now start on, the $0.10 per 1,000 à la carte rate, attachments, dedicated IPs, and the sandbox limits.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Amazon SES costs $0.10 per 1,000 emails on à la carte pricing, the lowest per-email price of the big email services, plus $0.12 per GB of attachments. Its pricing changed in 2026: SES now has three plans, Essentials, Pro and Enterprise. Since 21 July 2026, new accounts start on Essentials at $0.16 per 1,000 emails. The old pay-as-you-go rate of $0.10 per 1,000 still exists as "à la carte" pricing, and you can switch to it at any time.
 
-This guide is for developers who send email from an app on AWS or anywhere else. We read every number below on the Amazon SES pricing page and in the SES developer guide on 19 November 2026, and re-read them on 10 December 2026. None changed.
+This guide is for developers who send email from an app on AWS or anywhere else. We read every number below on the Amazon SES pricing page and in the SES developer guide on 19 November 2026, and re-read them on 10 December 2026 and 1 January 2027. None changed.
 
 ![The Amazon SES pricing page, with the Essentials, Pro and Enterprise plans priced per 1,000 emails.](/guides/amazon-ses-pricing/ses.jpg "Amazon SES pricing plans, 19 November 2026")
 

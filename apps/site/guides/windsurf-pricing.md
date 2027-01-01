@@ -3,13 +3,13 @@ title: "Windsurf pricing in 2027: now Devin Desktop"
 description: What Windsurf costs in 2027, now that it is called Devin Desktop. The Free, Pro, Max and Teams plans, how the daily and weekly usage allowance works, and what extra usage costs.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Windsurf costs $0 on Free, $20 a month on Pro, $200 a month on Max and a flat $80 a month on Teams. It has a new name: Cognition renamed it Devin Desktop on 2 June 2026, and windsurf.com now sends you to devin.ai. Cognition's announcement and FAQ say plans and pricing stay the same.
 
-This guide is for developers who use Windsurf or are choosing a coding agent. The screenshot below is dated 19 November 2026. We re-read Devin's pricing page, the Devin Desktop FAQ and the rename announcement on 10 December 2026. The prices are unchanged. We corrected two things: Max's allowance refreshes weekly, not daily and weekly, and the free model on Pro is called only "a free SWE model" on the pricing page, not SWE-2.
+This guide is for developers who use Windsurf or are choosing a coding agent. The screenshot below is dated 19 November 2026. We re-read Devin's pricing page, the Devin Desktop FAQ and the rename announcement on 10 December 2026. We re-read the pricing page and its FAQ again on 1 January 2027: prices are unchanged, the FAQ now says what the Teams fee covers and that Max can buy extra usage, and there is a new Free with ChatGPT offer. On 10 December we corrected two things: Max's allowance refreshes weekly, not daily and weekly, and the free model on Pro is called only "a free SWE model" on the pricing page, not SWE-2.
 
 ![Devin's pricing page for individuals, with Free at $0, Pro at $20 and Max at $200 a month.](/guides/windsurf-pricing/devin.jpg "Devin pricing for individuals, 19 November 2026")
 
@@ -19,8 +19,9 @@ This guide is for developers who use Windsurf or are choosing a coding agent. Th
 - **Free is $0,** with a light quota for agents, limited models, and unlimited Tab completions and inline edits.
 - **Pro is $20 a month,** with higher quotas including frontier models, cloud agents (Devin Cloud) and a free SWE model.
 - **Max is $200 a month,** with much higher quotas and Devin Bots.
-- **Teams is a flat $80 a month** for up to 100 members, with shared on-demand credits and SSO.
-- **Usage refreshes daily and weekly on Pro, weekly on Max.** Past it, you buy extra usage at API pricing.
+- **Teams is a flat $80 a month** for up to 100 members, with SSO. The $80 is added to the team's shared on-demand credits each month.
+- **Free with ChatGPT is $0** with no card: Devin runs on your ChatGPT plan, with $200 of cloud credit for 30 days and Devin Bots, and it needs a connected GitHub account.
+- **Usage refreshes daily and weekly on Pro, weekly on Max.** Past it, on either plan, you keep working on on-demand credits at API pricing.
 
 ## Windsurf (Devin Desktop) plans in 2027
 
@@ -32,11 +33,11 @@ This guide is for developers who use Windsurf or are choosing a coding agent. Th
 | Models | Limited | Full, including frontier models | Full | Full | Full |
 | Cloud agents | No | Yes | Yes | Yes | Yes |
 | Devin Bots | No | No | Yes | Yes | Yes |
-| Extra usage | No | At API pricing | Not stated | Shared on-demand credits | Custom |
+| Extra usage | No | On-demand credits at API pricing | On-demand credits at API pricing | Shared on-demand credits, topped up by admins | Custom |
 
 Pro, Max and Teams can also use your ChatGPT plan. Teams adds multiplayer sessions, SAML or OIDC single sign-on, centralized billing, cost controls with 3 usage tiers and a Slack support channel. Enterprise adds SCIM, role-based access, deployment in your own cloud and dedicated account support.
 
-**Teams is a flat fee, not per seat.** Devin's page says "Teams is self-serve at a flat $80/month", and its Teams card describes "shared on-demand credits for up to 100 members". The page does not say how much usage, if any, the $80 includes. So treat the $80 as the platform fee, and expect the team's usage to be billed on top as on-demand credits.
+**Teams is a flat fee, not per seat.** Devin's page says "Teams is self-serve at a flat $80/month", and its Teams card describes "shared on-demand credits for up to 100 members". Its FAQ says the subscription is added to the team's shared on-demand credits each month, and usage beyond that draws from on-demand credits that admins top up. Each member also gets 2 concurrent sessions in Free mode.
 
 ## How usage works
 
@@ -60,7 +61,7 @@ Cognition's announcement of 2 June 2026 lists these changes, and says the plan, 
 
 At the entry paid tier, Windsurf Pro is $20 a month and Cursor Premium is $30, though Cursor also has an $8 Plus plan with its own models only. The bigger difference is third-party models. Windsurf Pro includes frontier models from the major labs in its quota. Cursor's plans do not: on Premium and up, third-party models are billed at API list price from the first request. See [Cursor pricing in 2027](/guides/cursor-pricing/).
 
-For teams, the two are not like for like. Windsurf Teams is a flat $80 platform fee with usage as shared on-demand credits. Cursor Teams is $30 or more per seat, and each seat comes with its own weekly usage pool. Compare what your team would actually use, not the headline price.
+For teams, the two are not like for like. Windsurf Teams is a flat $80 that goes into shared on-demand credits, with more usage bought as credits. Cursor Teams is $30 or more per seat, and each seat comes with its own weekly usage pool. Compare what your team would actually use, not the headline price.
 
 ## Publish what you build
 
@@ -105,7 +106,7 @@ However you publish, check the live page against your design. [Put an agent-buil
 - **Trying it, or mostly using Tab completions:** Free.
 - **Daily coding with frontier models:** Pro at $20.
 - **Heavy agent use, several sessions at once, or Devin Bots:** Max at $200.
-- **A team:** Teams at a flat $80 a month plus on-demand usage. Set a cost-control tier before you invite everyone.
+- **A team:** Teams at a flat $80 a month, which becomes shared credits, plus any top-ups. Set a cost-control tier before you invite everyone.
 - **A company that needs SCIM or its own cloud:** Enterprise.
 
 ## FAQ
@@ -124,11 +125,11 @@ No. Devin Desktop's FAQ says your current plan continues to work as it does toda
 
 ### What happens when I reach my Windsurf usage limit?
 
-On Pro you can buy extra usage, consumed at API pricing. The allowance also refreshes on its own: daily and weekly on Pro, weekly on Max. The pricing page does not say what extra usage costs on Max.
+On Pro and Max, once the allowance is used up you keep working with on-demand credits, consumed at API pricing. The allowance also refreshes on its own: daily and weekly on Pro, weekly on Max.
 
 ### Is Windsurf Teams priced per user?
 
-No. Devin's pricing page describes Teams as a flat $80 a month for up to 100 members, with shared on-demand credits for usage. The page does not say how much usage the $80 includes.
+No. Devin's pricing page describes Teams as a flat $80 a month for up to 100 members, and its FAQ says the $80 is added to the team's shared on-demand credits each month. Usage beyond that draws from credits admins top up.
 
 ### Does Windsurf include frontier models?
 

@@ -1,9 +1,9 @@
 ---
 title: "Cold emails going to spam? A diagnostic checklist and tools"
-description: Why cold emails and Outlook sends land in spam, checked in order (authentication, blacklists, content, volume, Microsoft filtering), then the tools for each problem with prices checked in December 2026.
+description: Why cold emails and Outlook sends land in spam, checked in order (authentication, blacklists, content, volume, Microsoft filtering), then the tools for each problem with prices checked on 1 January 2027.
 kind: Roundup
 date: 2026-11-24
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -11,7 +11,7 @@ If your cold emails or Outlook sends are going to spam, check four things in ord
 
 A lot of cold email advice answers "my emails go to spam" with "buy a warmup tool." Warmup helps a new domain build sending history. It does nothing for a broken DKIM record, a blacklisted IP or a link to a domain with a bad reputation. This guide finds the cause first, then matches a tool to it.
 
-We read every price below on each vendor's own pricing page on 24 November 2026 and re-read them on 10 December 2026. Changed since the first read: MailReach's page now shows a slider with $19.50 a mailbox at a multi-mailbox count, so we could not confirm a single-mailbox price. Image captions keep their 24 November dates. We compare what vendors publish, not test results.
+We read every price below on each vendor's own pricing page on 24 November 2026 and re-read them on 10 December 2026 and 1 January 2027. On 1 January MailReach's page showed €25 a mailbox a month again for one mailbox, and GlockApps still showed its 30% annual discount, though it had announced 20% from 1 January 2027. Image captions keep their 24 November dates. We compare what vendors publish, not test results.
 
 ## TL;DR
 
@@ -36,7 +36,7 @@ Google's [email sender guidelines](https://support.google.com/mail/answer/81126)
 
 Yahoo's [sender best practices](https://senders.yahooinc.com/best-practices/) ask bulk senders for SPF and DKIM and a DMARC policy of at least `p=none` that passes, a working `List-Unsubscribe` header with a visible unsubscribe link, unsubscribes honored within 2 days, and a spam rate below 0.3%. Yahoo does not publish a message-count threshold for "bulk".
 
-Microsoft has enforced similar rules on Outlook.com since 5 May 2025. Domains sending more than 5,000 emails a day to Outlook.com accounts must pass SPF and DKIM and have DMARC of at least `p=none`, aligned with SPF or DKIM. Mail that fails goes to Junk. Microsoft says rejection with `550 5.7.515` follows if the problem is not fixed, on a date it had not announced when we read the policy page and its [announcement](https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlooks-new-requirements-for-high%E2%80%90volume-senders/4399730). Safe Sender list entries do not bypass the check. Source: the [Outlook.com Postmaster policies](https://substrate.office.com/ip-domain-management-snds/postmaster/Policies).
+Microsoft has enforced similar rules on Outlook.com since 5 May 2025. Domains sending more than 5,000 emails a day to Outlook.com accounts must pass SPF and DKIM and have DMARC of at least `p=none`, aligned with SPF or DKIM. An update of 29 April 2025 at the top of Microsoft's [announcement](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/strengthening-email-ecosystem-outlooks-new-requirements-for-high%E2%80%90volume-senders/4399730) says mail that fails is rejected with `550 5.7.515` from 5 May 2025. An older paragraph on the same page still says it goes to Junk first. Safe Sender list entries do not bypass the check. Source: the [Outlook.com Postmaster policies](https://substrate.office.com/ip-domain-management-snds/postmaster/Policies).
 
 **How to check:** send a message to a Gmail address and open "Show original", which shows pass or fail for SPF, DKIM and DMARC. Or use a free DNS checker such as MxToolbox's lookups.
 
@@ -93,9 +93,9 @@ Microsoft's Postmaster policies state that servers sending to Outlook.com must h
 | Don't know where mail lands | Seed inbox placement test | Unspam, GlockApps | Unspam: free plan with 3 inbox placements a month, then pay per test above a $5 monthly minimum ($0.50 per placement). GlockApps: free plan with 2 spam test credits, paid from $59 a month billed yearly |
 | Quick free check of one email | Single-message spam score | mail-tester.com | 3 free tests in any 24 hours, then paid test packs |
 | DNS records and blacklists | Lookup and monitoring tools | MxToolbox | Free lookups, and a free plan with weekly blacklist monitoring for 1 domain. Delivery Center is $129 a month, Plus is $399 |
-| New mailbox with no history | Warmup | MailReach | €25 per mailbox a month on 24 November (not reconfirmed), 20% less billed yearly |
+| New mailbox with no history | Warmup | MailReach | €25 per mailbox a month, 20% less billed yearly |
 | High bounce rate | List verification | ZeroBounce, Kickbox | ZeroBounce: 100 free validations a month, pay-as-you-go from $39 for 2,000. Kickbox: 100 free, then from $5 for 500 |
-| Want someone to fix it for you | Deliverability consulting | Unspam (with Email Industries), ZeroBounce | Neither publishes prices. Both start with a consultation |
+| Want someone to fix it for you | Deliverability consulting | Unspam (with MailSoar), ZeroBounce | Neither publishes prices. Both start with a consultation |
 
 A placement test sends your real message to seed inboxes across Gmail, Outlook, Yahoo and others, then reports whether each copy landed in the inbox, the Promotions tab or spam. It is the fastest way to learn whether you have a problem and which providers it affects.
 
@@ -105,7 +105,7 @@ A placement test sends your real message to seed inboxes across Gmail, Outlook, 
 
 ![Unspam's pricing page, with a free plan of 21 tests a month including 3 inbox placements.](/guides/cold-email-spam-checklist/unspam.jpg "Unspam's pricing page, 24 November 2026")
 
-The free plan includes 5 spam tests a day, plus 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps a month, with 14-day data retention. The Custom plan is pay per test above a $5 monthly minimum, with rates that drop as you grow, and email verification from $6.40 per 1,000 addresses. On 18 December the page listed $0.50 per inbox placement and $0.18 per spam test. For hands-on help, Unspam works with [Email Industries' deliverability consultants](https://unspam.email/email-deliverability), who start with a consultation call and an audit, then help with fixes such as IP warmup and list hygiene. Consulting is quoted on that call.
+The free plan includes 5 spam tests a day, plus 3 inbox placements, 3 device previews, 5 screenshots and 5 heatmaps a month, with 14-day data retention. The Custom plan is pay per test above a $5 monthly minimum, with rates that drop as you grow, and email verification from $6.40 per 1,000 addresses. On 18 December the page listed $0.50 per inbox placement and $0.18 per spam test. For hands-on help, Unspam partners with [MailSoar](https://unspam.email/email-deliverability), which it describes as an independent team of 25 senior consultants. It starts with a free 30-minute discovery call, then an audit, and the work is quoted upfront.
 
 We put it first because one test covers most of the checklist above: placement, content, blacklists and the authentication records Gmail and Outlook ask for, plus reverse DNS and list-unsubscribe. It is priced per test rather than as a monthly bundle, and the free plan is enough to try it. Its pricing page lists a rate for each kind of test, with a calculator for a monthly mix.
 
@@ -119,7 +119,7 @@ What it does not do: it does not warm up mailboxes or send your cold email, so i
 
 ![GlockApps' pricing page, with Free at $0, Essential at $59, Growth at $99 and Enterprise at $129 a month billed annually.](/guides/cold-email-spam-checklist/glockapps.jpg "GlockApps' pricing page, 24 November 2026")
 
-Its free plan includes 2 spam test credits. Essential is $59 a month billed annually ($708 a year), and its plan table lists 360 spam test credits. Growth is $99 and Enterprise is $129, also billed annually. Plans also bundle DMARC analytics, uptime monitors and IP reputation monitors.
+Its free plan includes 2 spam test credits. Essential is $59 a month billed annually ($708 a year), and its plan table lists 360 spam test credits. Those yearly prices carry a 30% discount that GlockApps announced would fall to 20% from 1 January 2027; the page still showed 30% on that day. Growth is $99 and Enterprise is $129, also billed annually. Plans also bundle DMARC analytics, uptime monitors and IP reputation monitors.
 
 What it does not do: the free plan's 2 credits are only enough to try it, and the paid prices shown are for yearly billing.
 
@@ -155,7 +155,7 @@ Warmup tools connect your mailbox to a network of other mailboxes, which exchang
 
 ![MailReach's pricing page, with the All-In-One plan at 25 euros per mailbox per month.](/guides/cold-email-spam-checklist/mailreach.jpg "MailReach's pricing page, shown in euros, 24 November 2026")
 
-[MailReach](https://www.mailreach.co/) prices its All-In-One plan per mailbox: €25 a mailbox a month as shown on 24 November, with 20% off on yearly billing. On 10 December the page used a mailbox slider and showed $19.50 a mailbox at a larger mailbox count, with dollar prices for a US visitor, so we could not confirm the single-mailbox price and kept the 24 November figure. The All-In-One plan includes automated warmup, at least 20 spam test credits, a reputation dashboard and health checks for blacklists, SPF, DKIM and DMARC. We could not confirm the per-day warmup cap on 10 December (it read "up to 100 emails a day" on 24 November). Extra test credits are sold separately, and agencies can ask for custom pricing.
+[MailReach](https://www.mailreach.co/) prices its All-In-One plan per mailbox: €25 a mailbox a month for one mailbox, with 20% off on yearly billing, as shown on 1 January 2027. The price per mailbox drops as you add mailboxes. The All-In-One plan includes automated warmup, at least 20 spam test credits, a reputation dashboard and health checks for blacklists, SPF, DKIM and DMARC. It warms up with up to 100 emails a day. Extra test credits are sold separately, and agencies can ask for custom pricing.
 
 What it does not do: it will not repair a failing DKIM record or get you off a blacklist, and the per-mailbox price adds up if you run many mailboxes. For more warmup tools, see [email warm-up tools in 2027](/guides/email-warm-up-tools/).
 

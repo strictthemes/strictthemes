@@ -3,7 +3,7 @@ title: "Contrast for non-designers: 4.5:1, 3:1 and AAA"
 description: What a contrast ratio is, which number applies to which text, where pages fail it, and how to fix a failing pair. With the measured contrast of 23 themes in light and dark.
 kind: Explained
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 

@@ -3,12 +3,12 @@ title: Dark mode with tokens in Tailwind 4
 description: Components name roles, the roles change under one class, and nothing says dark. How to set it up in Tailwind 4, what really changes between modes in 23 themes, and how to catch the usual mistakes.
 kind: How to
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
 
-**Quick answer:** In Tailwind 4, write each color role once under `:root` and again under `.dark`, map the roles with `@theme inline`, and add one `@custom-variant dark` line so `dark:` follows the class. Components then use role names such as `text-ink` and never need a second class. Put a short script in the `<head>` to set the class from the visitor's choice or system setting, then check both modes. The steps are below. Figures from the Tailwind documentation were re-read on 10 December 2026 (it shows v4.3); nothing in this guide changed.
+**Quick answer:** In Tailwind 4, write each color role once under `:root` and again under `.dark`, map the roles with `@theme inline`, and add one `@custom-variant dark` line so `dark:` follows the class. Components then use role names such as `text-ink` and never need a second class. Put a short script in the `<head>` to set the class from the visitor's choice or system setting, then check both modes. The steps are below. Figures from the Tailwind documentation were re-read on 1 January 2027 (it still shows v4.3, and npm's latest is 4.3.5); nothing in this guide changed.
 
 The slow way to build dark mode is to visit every element and add a second class: `text-gray-600 dark:text-gray-300`, a few hundred times. A coding agent does this readily, and misses some. The ones it misses are invisible until someone opens the page at night.
 

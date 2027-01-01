@@ -3,7 +3,7 @@ title: "AI slop in UI: the tells, and how to check for them"
 description: Ten signs that a page was generated and never designed, why coding agents produce them, which ones a machine can measure, and a review checklist that needs no tool.
 kind: Explained
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---

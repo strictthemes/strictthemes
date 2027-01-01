@@ -3,7 +3,7 @@ title: "How to fix email typos at signup (gmial.com and similar)"
 description: Catch gmial.com, hotmial.com and gmail.con at signup with a "Did you mean" hint that never changes the address by itself. With a small JavaScript function, accessible HTML, a server check and email verification.
 kind: How to
 date: 2026-12-18
-checked: 2026-12-18
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -18,7 +18,7 @@ For the last step, Unspam's [email verifier](https://unspam.email/email-verifier
 - **Make the hint accessible.** Put it in an `aria-live` region and use real buttons, so screen readers announce it and keyboard users can reach it.
 - **Check on the server too.** JavaScript can be off or skipped.
 - **Use double opt-in and show the address back.** A person who sees `jane@gmial.com` on the thank-you page can fix it on the spot.
-- **Verify before you send.** An MX check catches domains that take no mail. It won't catch every typo: `gmai.com` had working mail servers on 18 December 2026.
+- **Verify before you send.** An MX check catches domains that take no mail. It won't catch every typo: `gnail.com` had working mail servers on 1 January 2027.
 - **Never put the address in a URL.** Show it from the POST response or the session, not `?email=`.
 
 ## Why typos at signup matter
@@ -29,19 +29,20 @@ A typo in the domain sends everything for that account somewhere else, or nowher
 - **The address may bounce.** Hard bounces are a sign of a careless list to mailbox providers, and too many can push your other mail toward spam.
 - **The address may reach a stranger.** Some typo domains run real mail servers. Anything you send there, such as a login link or an invoice, goes to whoever runs that server.
 
-Here is what the DNS said for common typos on 18 December 2026:
+Here is what the DNS said for common typos on 1 January 2027:
 
-| Typo | Meant | MX record on 18 December 2026 | What it means |
+| Typo | Meant | MX record on 1 January 2027 | What it means |
 | --- | --- | --- | --- |
 | gmial.com | gmail.com | None, but an A record | No mail server named. Some senders try the A record host instead. |
 | gmail.co | gmail.com | Null MX (`0 .`) | The domain says it accepts no mail. Every message bounces. |
-| gmai.com | gmail.com | A real mail server | Mail is accepted. An MX check passes. |
+| gnail.com | gmail.com | A real mail server | Mail is accepted. An MX check passes. |
+| gmai.com | gmail.com | No answer (the lookup fails) | It had working mail servers on 18 December 2026. Typo domains change hands, so check again. |
 | hotmial.com | hotmail.com | None, but an A record | No mail server named |
 | yaho.com | yahoo.com | None, but an A record | No mail server named |
 | outlok.com | outlook.com | None, but an A record | No mail server named |
 | gmail.con | gmail.com | The domain doesn't exist | `.con` is not a real ending. Every message bounces. |
 
-The `gmai.com` row is why a hint at signup matters even if you verify later. A verifier can tell you a domain takes mail. It can't tell you the person meant a different one.
+The `gnail.com` row is why a hint at signup matters even if you verify later. A verifier can tell you a domain takes mail. It can't tell you the person meant a different one.
 
 ## Step 1: Find likely typos with a small function
 
@@ -51,7 +52,7 @@ Three rules keep false alarms down:
 
 - **If two domains are equally close, it says nothing.** A wrong guess is worse than no hint.
 - **Short domains get less room.** A 9-letter domain may be one change off, an 11-letter domain two. Without this, `acme.com` would be read as a typo for `me.com`.
-- **Only known slips count as bad endings.** `.con`, `.cmo` and `.nte` are not real top-level domains (none is on IANA's list of top-level domains, which we read on 18 December 2026). `.co`, `.io` and `.ru` are real, so they are left alone unless the whole domain is close to a popular one.
+- **Only known slips count as bad endings.** `.con`, `.cmo` and `.nte` are not real top-level domains (none is on IANA's list of top-level domains, which we read on 1 January 2027). `.co`, `.io` and `.ru` are real, so they are left alone unless the whole domain is close to a popular one.
 
 ```js
 const POPULAR_DOMAINS = [
@@ -307,7 +308,7 @@ Its maintenance history is uneven:
 
 - **2016 to 2026: no commits.** The last change in the 1.x line was on 7 December 2016.
 - **September 2026: a 2.0 rework.** Commits on 14 and 15 September 2026 added TypeScript types, defaults for Proton, HEY, Fastmail and Tuta, and stricter matching. The latest GitHub release, v2.0.0-beta.2 from 14 September 2026, is marked as a prerelease. The last commit was on 15 September 2026.
-- **npm is still on 1.1.1.** On 18 December 2026 the `latest` version on npm was 1.1.1, published on 5 July 2015. So `npm install mailcheck` gives you the old version, not the 2.0 behavior the README describes.
+- **npm is still on 1.1.1.** On 1 January 2027 the `latest` version on npm was still 1.1.1, published on 5 July 2015. So `npm install mailcheck` gives you the old version, not the 2.0 behavior the README describes.
 
 Mailcheck 2.0 also makes some choices that differ from the function above. It gives no suggestion for `gmail.co`, because `.co` is a real ending, and it says nothing when two domains are equally close. That is a reasonable default for a general library. We suggest `gmail.com` for `gmail.co` because `gmail.co` published a null MX on 18 December 2026, so no address on it can receive mail. Pick the rule that suits your signups.
 
@@ -320,7 +321,7 @@ Mailcheck has no runtime dependencies and makes no network requests, and its REA
 - **A hint only sighted mouse users can use.** Without `aria-live`, screen reader users never hear it. Without real buttons, keyboard users can't accept it.
 - **Inserting the address with `innerHTML`.** The address is user input. Use `textContent`.
 - **Putting the address in a URL.** Pass it in the POST body or the session.
-- **Trusting an MX check alone.** `gmai.com` had working mail servers on 18 December 2026. A typo can pass every domain check.
+- **Trusting an MX check alone.** `gnail.com` had working mail servers on 1 January 2027. A typo can pass every domain check.
 - **Never updating the domain list.** Look at which domains your signups use, and add the common ones.
 
 ## Related guides
@@ -341,7 +342,7 @@ No. Suggest, and let the person choose. A domain that looks like a typo can be a
 
 ### Is mailcheck.js still maintained?
 
-It was quiet from December 2016 until September 2026, when a 2.0 rework landed on GitHub, with the last commit on 15 September 2026. Version 2.0 is a prerelease, and on 18 December 2026 npm still served 1.1.1 from July 2015. Check the repository before you depend on it.
+It was quiet from December 2016 until September 2026, when a 2.0 rework landed on GitHub, with the last commit on 15 September 2026. Version 2.0 is a prerelease, and on 1 January 2027 npm still served 1.1.1 from July 2015. Check the repository before you depend on it.
 
 ### Does an email verifier catch typos?
 

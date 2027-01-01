@@ -3,13 +3,13 @@ title: "StatusCake in 2027: uptime, speed, SSL, domains and pricing"
 description: StatusCake in 2027 from its own pages: uptime, page speed, SSL and domain checks, confirmation servers, plan limits, and status pages sold separately.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
-StatusCake is a UK website monitor that has run since 2012. Beyond uptime, it checks page speed, SSL certificates, domain expiry and servers, and it confirms failures from up to three more servers before alerting. Its free plan has 10 uptime monitors at 5-minute checks. Superior is €16.66 a month billed yearly and Business €58.33. Status pages are a separate product, from €11.63 a month billed yearly.
+StatusCake is a UK website monitor that has run since 2012. Beyond uptime, it checks page speed, SSL certificates, domain expiry and servers, and it confirms failures from up to three more servers before alerting. Its free plan has 3 uptime monitors at 15-minute checks, HTTP(S) only. Superior is €16.66 a month billed yearly and Business €58.33. Status pages are a separate product, from €11.63 a month billed yearly.
 
-This guide covers what StatusCake does, what each plan includes, what status pages cost on top, and how the company handles data. Every fact comes from StatusCake's own pages (pricing, features, locations, status pages, integrations, knowledge base and data processing agreement), checked on 10 December 2026, except the status page prices, which we could not re-read and which date from 9 December. StatusCake's pages showed prices in euros, so we quote them as shown.
+This guide covers what StatusCake does, what each plan includes, what status pages cost on top, and how the company handles data. Every fact comes from StatusCake's own pages (pricing, features, locations, status pages, integrations, knowledge base and data processing agreement), checked on 10 December 2026 and re-read on 1 January 2027, status page prices included. StatusCake's pages showed prices in euros, so we quote them as shown.
 
 ## What StatusCake does
 
@@ -25,15 +25,17 @@ This guide covers what StatusCake does, what each plan includes, what status pag
 | --- | --- | --- | --- |
 | A month, billed yearly | €0 | €16.66 | €58.33 |
 | A month, billed monthly | €0 | €19.99 | €69.99 |
-| Uptime monitors | 10 | 100 | 300 |
-| Fastest uptime check | 5 minutes | 1 minute | 30 seconds |
-| Page speed monitors | 1 | 15 | 30 |
-| SSL monitors | 1 | 50 | 100 |
-| Domain monitors | 1 | 50 | 120 |
-| Server monitors | None listed | 3 | 10 |
-| Page speed check interval | 24 hours | 15 minutes | 5 minutes |
-| SSL check interval | 24 hours | 30 minutes | 10 minutes |
-| Domain check interval | 7 days | 7 days | 5 days |
+| Uptime monitors | 3, HTTP(S) only | 100 | 300 |
+| Fastest uptime check | 15 minutes | 1 minute | 30 seconds |
+| Page speed monitors | None | 15 | 30 |
+| SSL monitors | None | 50 | 100 |
+| Domain monitors | None | 50 | 120 |
+| Server monitors | None | 3 | 10 |
+| Page speed check interval | None | 15 minutes | 5 minutes |
+| SSL check interval | None | 30 minutes | 10 minutes |
+| Domain check interval | None | 7 days | 5 days |
+| SMS credits | None listed | 75 | 400 |
+| Team members | None listed | 2 | 10 |
 
 Status pages are extra:
 
@@ -43,7 +45,7 @@ Status pages are extra:
 | Silver | €36.63 | 5 | 1,500 |
 | Gold | €183.29 | 10 | 7,000 |
 
-Every plan has a 7-day free trial with no card. Invoice payment is only for Business yearly and above, in USD, GBP, EUR, AUD, NZD, SGD or CAD. Multi-year plans save 12.5% for two years, 25% for three and 40% for five. For more detail, see [StatusCake pricing](https://bootstrap.build/articles/statuscake-pricing/) on bootstrap.build.
+Every plan has a 7-day free trial with no card. Invoice payment is only for Business yearly and above, in USD, GBP, EUR, AUD, NZD, SGD or CAD. Yearly billing gives 2 months free, a saving of 16%. For more detail, see [StatusCake pricing](https://bootstrap.build/articles/statuscake-pricing/) on bootstrap.build.
 
 ## Company and data
 
@@ -68,7 +70,7 @@ For a longer list, see the [StatusCake alternatives](https://bootstrap.build/art
 
 ### Is StatusCake free?
 
-Yes. The free plan has 10 uptime monitors checked every 5 minutes, plus one page speed, one SSL and one domain monitor.
+Yes, but it is small: 3 uptime monitors checked every 15 minutes, HTTP(S) only. Page speed, SSL, domain and server monitors start on Superior.
 
 ### How much does StatusCake cost?
 

@@ -3,7 +3,7 @@ title: "Oh Dear alternatives in 2027: uptime, SSL and cron tools"
 description: Five Oh Dear alternatives in 2027, from a free uptime and cron monitor to dedicated cron tools. What each checks, what it costs, and what you lose if you leave Oh Dear.
 kind: Roundup
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
@@ -17,7 +17,7 @@ This guide is for developers who want the same safety net for less, or who only 
 
 - **Best overall Oh Dear alternative for uptime, SSL and cron:** Pulsetic. A free plan with 10 monitors, then $9 a month with 60-second checks. It does not crawl your site for broken links.
 - **Best free plan for many monitors:** UptimeRobot. 50 monitors free at a 5-minute interval. Cron (heartbeat) monitoring needs a paid plan.
-- **Best for cron jobs and websites billed per monitor:** Cronitor. 5 monitors free, then $2 a month per monitor plus $5 per user.
+- **Best for cron jobs and websites billed per monitor:** Monitor.io (formerly Cronitor). 5 monitors free, then $2 a month per monitor, with unlimited users.
 - **Best for cron jobs only:** Healthchecks.io. 20 jobs free, $20 a month for 100, and open source if you want to host it yourself.
 - **Stay on Oh Dear** if you rely on its broken link, mixed content and Lighthouse checks. None of the alternatives here crawl your pages for those.
 
@@ -54,12 +54,12 @@ Prices exclude VAT. Annual billing on Freelance, Studio and Agency gives 2 month
 | Oh Dear | 10-day trial | €15 a month, 2 sites | 1 minute | Yes | Yes | Yes | Yes |
 | Pulsetic | 10 monitors | $9 a month | 30 seconds | Yes | Yes | Yes | No |
 | UptimeRobot | 50 monitors | €9 a month, billed yearly | 15 seconds | Yes | Yes | Paid plans | No |
-| Cronitor | 5 monitors | $2 a month per monitor, plus $5 per user | 30 seconds | Yes | Not listed | Yes | No |
+| Monitor.io (formerly Cronitor) | 5 monitors | $2 a month per monitor, unlimited users | 30 seconds | Yes | Not listed | Yes | No |
 | Healthchecks.io | 20 jobs | $20 a month | Not applicable | No | No | Yes | No |
 
 ## 1. Pulsetic: best overall for uptime, SSL and cron
 
-[Pulsetic](https://pulsetic.com/) (see our [Pulsetic overview](/guides/pulsetic-overview/)) runs uptime, SSL, keyword, port and cron checks, with status pages on a domain you own. When a check fails, it confirms the failure from other regions before it alerts you. SSL monitoring reads the certificate every hour and reminds you 14, 7 and 1 days before it expires, so a renewal that deployed the wrong certificate is caught within the hour.
+[Pulsetic](https://pulsetic.com/) (see our [Pulsetic overview](/guides/pulsetic-overview/)) runs uptime, SSL, keyword, port and cron checks, with status pages on a domain you own. When a check fails, it confirms the failure from other regions before it alerts you. SSL monitoring sends reminders from 14 days before a certificate expires until the day before, so a renewal that deployed the wrong certificate is caught in time.
 
 ![The Pulsetic home page, headed Uptime monitoring and alerts, listing uptime, SSL, keyword, port and cron checks.](/guides/oh-dear-alternatives/pulsetic.jpg "Pulsetic, 25 November 2026")
 
@@ -90,13 +90,11 @@ Extra monitors cost $0.20 a month each on any paid plan. Yearly billing saves 2 
 
 **Good for:** watching many sites for free, or the fastest check interval of the tools here on Scale.
 
-## 3. Cronitor: best for cron jobs and websites, billed per monitor
+## 3. Monitor.io (formerly Cronitor): best for cron jobs and websites, billed per monitor
 
-[Cronitor](https://cronitor.io/) monitors cron jobs, websites and APIs. Every plan includes cron, heartbeat, website and API monitoring.
+[Monitor.io](https://monitor.io/) monitors cron jobs, websites and APIs. It was called Cronitor until December 2026; its docs say "Cronitor (cronitor.io) is now Monitor.io", run by the same company, and cronitor.io now redirects there. Every plan includes cron, heartbeat, website and API monitoring.
 
-![Cronitor's pricing page, with the free Hacker plan, Business at $2 a month per monitor plus $5 per user, and Enterprise from $6,000 a year.](/guides/oh-dear-alternatives/cronitor.jpg "Cronitor's pricing page, 25 November 2026")
-
-**Pricing:** the Hacker plan is free for 5 monitors, with email and Slack alerts and a basic status page. Business is $2 a month per monitor plus $5 per user, with SMS and on-call alerts and 12 months of data. 20 monitors and 3 users cost $55 a month. Business has a 14-day free trial. Enterprise starts at $6,000 a year.
+**Pricing:** the Hacker plan is free for 5 monitors, with email and Slack alerts and a basic status page. Business is $2 a month per monitor with unlimited users (it charged $5 per user until December 2026), with SMS and on-call alerts. 20 monitors cost $40 a month, however many people use them. Add-ons include SSO and SCIM at $100 a month, a branded status page at $25 and synthetic browser checks at $1 per 1,000. Business has a 14-day free trial. Enterprise starts at $6,000 a year.
 
 **Limitations:** the free plan has no SMS alerts and checks at most every 5 minutes. Per-monitor pricing adds up for many sites. Its pricing page does not list SSL certificate monitoring or broken link checks.
 
@@ -122,7 +120,7 @@ Oh Dear crawls your site for broken links and mixed content, runs Lighthouse, an
 
 - **You want uptime, SSL, domain and cron checks for free or for less:** Pulsetic. Free for 10 monitors, $9 a month for 60-second checks.
 - **You watch many sites and want them free:** UptimeRobot's 50 free monitors, at a 5-minute interval.
-- **Your cron jobs matter more than your pages:** Cronitor if you want websites too, Healthchecks.io if you only need jobs.
+- **Your cron jobs matter more than your pages:** Monitor.io (formerly Cronitor) if you want websites too, Healthchecks.io if you only need jobs.
 - **You run agency sites and need broken link and Lighthouse checks:** stay on Oh Dear. Its per-site plans include them.
 
 ## FAQ

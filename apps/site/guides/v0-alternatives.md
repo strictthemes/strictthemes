@@ -3,13 +3,13 @@ title: "v0 alternatives in 2027: five other ways to build with AI"
 description: Five alternatives to Vercel's v0 in 2027, from browser app builders to coding agents and an AI website editor, with prices, free plans, limits, and where to host what you build.
 kind: Roundup
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 v0 is Vercel's AI builder. You describe a page or an app, it writes React and Next.js code, and it deploys to Vercel. It has a free plan with $5 of one-time credits and 7 messages a day, and Plus costs $30 per user a month. Reasons to look elsewhere include the daily message limit on Free, the tie to Vercel, and wanting either more control over the code or less.
 
-This guide covers five alternatives in three groups: app builders that run in the browser, coding agents that work in your editor, and an AI website editor for marketing sites. We read every price below on each tool's own pricing page or docs on 19 November 2026. We re-read them on 10 December 2026: the only change was Lovable's top credit tier, which is 10,000 credits a month, not 3,000. The captions on the screenshots keep their original dates.
+This guide covers five alternatives in three groups: app builders that run in the browser, coding agents that work in your editor, and an AI website editor for marketing sites. We read every price below on each tool's own pricing page or docs on 19 November 2026. We re-read them on 10 December 2026: the only change was Lovable's top credit tier, which is 10,000 credits a month, not 3,000. On 1 January 2027 prices were unchanged; we corrected the Devin Teams fee (it becomes shared usage credits) and where Lovable's SSO sits (every plan). The captions on the screenshots keep their original dates.
 
 ![v0's pricing page, with Free at $0 and Plus at $30 per user a month.](/guides/v0-alternatives/v0.jpg "v0's pricing page, 19 November 2026")
 
@@ -17,7 +17,7 @@ This guide covers five alternatives in three groups: app builders that run in th
 
 - **Best for a full app in the browser with hosting included:** Bolt.new. Free with 1 million tokens a month; Pro from $25 a month with a custom domain.
 - **Best for a team building an app together:** Lovable. Free with daily build credits; Pro from $25 a month for 100 credits.
-- **Best if you want to own and edit the code:** Cursor, a coding agent in an editor. Free, then from $8 a month.
+- **Best if you want to own and edit the code:** Cursor (now Grok Build), a coding agent in an editor. Free, then from $8 a month.
 - **Best for frontier models in a $20 plan:** Devin Desktop, formerly Windsurf. Pro is $20 a month.
 - **Best for a marketing website you edit by hand afterwards:** Siter.io, a visual editor with AI. From $7 a month billed yearly.
 - **To host what you build:** a static site from any of these can go on a flat-price host such as Static.app, or a free one such as Cloudflare Pages.
@@ -63,7 +63,7 @@ What it does not do: tokens run faster on a large project, because Bolt reads yo
 
 ![Lovable's pricing page, with Free, Pro at 25 and Business at 50 a month, shown in euros for our location.](/guides/v0-alternatives/lovable.jpg "Lovable's pricing page, shown in euros, 19 November 2026")
 
-Lovable's docs list prices in US dollars: Pro is $25 a month for 100 credits, or $250 a year, and Business is $50 a month for 100 credits, adding SSO and a team workspace. Larger credit tiers go up to 10,000 credits a month. The free plan gives 5 build credits a day, capped at 30 a month. Free apps run on lovable.app addresses with Lovable's badge; Pro adds custom domains, removes the badge and lets unused credits roll over. Its pricing page showed us euros, so check the currency for where you are.
+Lovable's docs list prices in US dollars: Pro is $25 a month for 100 credits, or $250 a year, and Business is $50 a month for 100 credits, adding a team workspace. SSO is on every plan, per Lovable's docs. Larger credit tiers go up to 10,000 credits a month. The free plan gives 5 build credits a day, capped at 30 a month. Free apps run on lovable.app addresses with Lovable's badge; Pro adds custom domains, removes the badge and lets unused credits roll over. Its pricing page showed us euros, so check the currency for where you are.
 
 What it does not do: credits are the whole budget, so check your balance as you go. The free plan's 30 build credits a month is enough to try it, not to build much.
 
@@ -75,7 +75,7 @@ These work on code on your computer, so you own the project, choose any framewor
 
 ### 3. Cursor: best if you want to own and edit the code
 
-[Cursor](https://cursor.com/) is an editor with a coding agent. It is now sold as part of The X Subscription, with X and Grok features included. Free has limited usage. Plus is $8 a month with Cursor's own models only. Premium is $30 a month, with 4 times Plus's usage, cloud agents, and third-party models at their API list price.
+[Cursor](https://cursor.com/), renamed Grok Build on 30 November 2026, is an editor with a coding agent. It is now sold as part of The X Subscription, with X and Grok features included. Free has limited usage. Plus is $8 a month with Cursor's own models only. Premium is $30 a month, with 4 times Plus's usage, cloud agents, and third-party models at their API list price.
 
 ![Cursor's pricing page, with Free at $0, Plus at $8, Premium at $30 and Super at $100 a month.](/guides/v0-alternatives/cursor.jpg "Cursor's pricing page, 19 November 2026")
 
@@ -85,7 +85,7 @@ What it does not do: it does not host anything, and you need to know enough to r
 
 ### 4. Devin Desktop (Windsurf): best for frontier models in a $20 plan
 
-[Devin Desktop](https://devin.ai/pricing) is the new name for Windsurf, from Cognition. Free has a light quota, limited models and unlimited Tab completions. Pro is $20 a month with frontier models from the major labs and cloud agents. Max is $200 a month. Teams is a flat $80 a month for up to 100 members, plus usage, billed as shared on-demand credits. The page does not say how much usage the $80 includes.
+[Devin Desktop](https://devin.ai/pricing) is the new name for Windsurf, from Cognition. Free has a light quota, limited models and unlimited Tab completions. Pro is $20 a month with frontier models from the major labs and cloud agents. Max is $200 a month. Teams is a flat $80 a month for up to 100 members, and the $80 is added to the team's shared on-demand credits each month; usage beyond it draws on credits that admins top up.
 
 ![Devin's pricing page for individuals, with Free at $0, Pro at $20 and Max at $200 a month.](/guides/v0-alternatives/devin.jpg "Devin pricing for individuals, 19 November 2026")
 

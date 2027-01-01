@@ -3,13 +3,13 @@ title: "Uptime.com in 2027: check types, SLA reports and pricing"
 description: Uptime.com in 2027 from its own pages: basic and advanced check types, probe locations, alerts, SLA reporting, pricing, add-on modules and SOC 2 status.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Uptime.com is a website monitor with one of the longest lists of check types: HTTP, SSL, DNS, ports, mail servers, malware, blacklists, APIs, transactions and more, from 80+ locations. Pricing starts at $9 a month, or $7 a month billed yearly ($84 a year), for 10 basic checks, 1 advanced check and 25 SMS alerts, and status pages and real-user monitoring are separate modules.
 
-This guide covers what Uptime.com checks, where it checks from, how it alerts, what it costs and what it says about security. Every fact comes from Uptime.com's own pages (pricing, home page, probe locations and trust center), last read on 10 December 2026. The add-on module prices come from our [Uptime.com alternatives guide](/guides/uptime-com-alternatives/), checked on 25 November 2026.
+This guide covers what Uptime.com checks, where it checks from, how it alerts, what it costs and what it says about security. Every fact comes from Uptime.com's own pages (pricing, home page, probe locations and trust center), last read on 1 January 2027, add-on module prices included.
 
 ## What Uptime.com does
 
@@ -22,7 +22,7 @@ This guide covers what Uptime.com checks, where it checks from, how it alerts, w
 
 ## Pricing
 
-Uptime.com sells one plan, Website Monitoring, priced on a calculator. On 10 December 2026 its pricing page showed "starting at" $9 a month on monthly billing and $7 a month ($84 a year) on yearly billing, which it marks as saving 20%, for 10 basic checks, 1 advanced check and 25 SMS alerts. It shows no free plan or free trial and offers a 30-day guarantee. The page does not list what the larger tiers add. Every plan includes uptime, transaction, API and page speed monitoring, email and SMS alerts, maintenance windows, customisable reporting, unlimited group checks and unlimited users. Status pages and real-user monitoring are priced as separate modules; on 25 November 2026 a status page added $13 a month and real-user monitoring started at $7, as we noted in [Uptime.com alternatives in 2027](/guides/uptime-com-alternatives/).
+Uptime.com sells one plan, Website Monitoring, priced on a calculator. On 1 January 2027 its pricing page showed "starting at" $9 a month on monthly billing and $7 a month ($84 a year) on yearly billing, which it marks as saving 20%, for 10 basic checks, 1 advanced check and 25 SMS alerts. It shows no free plan or free trial and offers a 30-day guarantee. The page does not list what the larger tiers add. Every plan includes uptime, transaction, API and page speed monitoring, email and SMS alerts, maintenance windows, customisable reporting, unlimited group checks and unlimited users. Status pages and real-user monitoring are priced as separate modules; a status page adds $13 a month and real-user monitoring starts at $7, as we noted in [Uptime.com alternatives in 2027](/guides/uptime-com-alternatives/).
 
 Uptime.com says a yearly plan saves over 20% and offers a 30-day money-back guarantee for new users. After that, it does not refund unused parts of a billing period. Enterprise pricing is custom.
 

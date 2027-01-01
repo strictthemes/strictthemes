@@ -3,7 +3,7 @@ title: Give your coding agent a design skill
 description: A skill tells a coding agent how to build UI in your design, step by step, and loads only when it is needed. Three ways to get one, and what one test of a skill taught.
 kind: How to
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---

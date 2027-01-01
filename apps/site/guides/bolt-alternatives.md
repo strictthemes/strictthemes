@@ -3,13 +3,13 @@ title: "Bolt.new alternatives in 2027: six tools on price and limits"
 description: Six alternatives to Bolt.new in 2027 with prices, free plans, limits and hosting. Lovable, Base44, v0, Cursor, Devin Desktop and Siter.io, and where to host what you build.
 kind: Roundup
 date: 2026-11-20
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Bolt.new builds an app from a prompt in the browser. It prices that work in tokens: the free plan gives 1 million a month, at most 300,000 a day, and Pro is $25 a month with a custom domain. Reasons to look elsewhere include the daily limit ending a session, wanting to pay by credits or a flat plan, and wanting to own the code in an editor.
 
-This guide covers six alternatives: three browser builders like Bolt (Lovable, Base44 and v0), two coding agents for your editor (Cursor and Devin Desktop), and one visual website editor (Siter.io). We read every price below on each tool's own pricing page on 19 and 20 November 2026. We re-read them on 10 December 2026: the only change was Lovable's top credit tier, which is 10,000 credits a month, not 3,000. The captions on the screenshots keep their original dates.
+This guide covers six alternatives: three browser builders like Bolt (Lovable, Base44 and v0), two coding agents for your editor (Cursor, now called Grok Build, and Devin Desktop), and one visual website editor (Siter.io). We read every price below on each tool's own pricing page on 19 and 20 November 2026. We re-read them on 10 December 2026: the only change was Lovable's top credit tier, which is 10,000 credits a month, not 3,000. On 1 January 2027 prices were unchanged; we corrected the Devin Teams fee (it becomes shared usage credits) and where Lovable's SSO sits (every plan). The captions on the screenshots keep their original dates.
 
 ![Bolt.new's pricing page, with Free at $0 and Pro at $25 a month billed monthly.](/guides/bolt-alternatives/bolt.jpg "Bolt.new's pricing page, 19 November 2026")
 
@@ -53,7 +53,7 @@ Unused paid tokens roll over for up to two months. Free tokens do not. For the f
 
 ![Lovable's pricing page, with Free, Pro at 25 and Business at 50 a month, shown in euros for our location.](/guides/bolt-alternatives/lovable.jpg "Lovable's pricing page, shown in euros, 19 November 2026")
 
-Lovable's docs list prices in US dollars. Pro is $25 a month for 100 credits, or $250 a year, and Business is $50 a month for 100 credits, adding SSO and a team workspace. Credit tiers go up to 10,000 a month. The free plan gives 5 build credits a day, capped at 30 a month. Free apps run on lovable.app addresses with Lovable's badge; Pro adds custom domains, removes the badge and lets unused credits roll over. Its pricing page showed us euros, so check the currency for where you are.
+Lovable's docs list prices in US dollars. Pro is $25 a month for 100 credits, or $250 a year, and Business is $50 a month for 100 credits, adding a team workspace. SSO is on every plan, per Lovable's docs. Credit tiers go up to 10,000 a month. The free plan gives 5 build credits a day, capped at 30 a month. Free apps run on lovable.app addresses with Lovable's badge; Pro adds custom domains, removes the badge and lets unused credits roll over. Its pricing page showed us euros, so check the currency for where you are.
 
 What it does not do: credits are the whole budget, so check your balance as you go. The free plan's 30 build credits a month is enough to try it, not to build much.
 
@@ -89,7 +89,7 @@ These work on code on your computer. You own the project and host it anywhere, b
 
 ### 4. Cursor: best if you want to own and edit the code
 
-[Cursor](https://cursor.com/) is an editor with a coding agent, now sold as part of The X Subscription. Free has limited usage, Plus is $8 a month with Cursor's own models only, and Premium is $30 a month with third-party models billed at API list price.
+[Cursor](https://cursor.com/), renamed Grok Build on 30 November 2026, is an editor with a coding agent, now sold as part of The X Subscription. Free has limited usage, Plus is $8 a month with Cursor's own models only, and Premium is $30 a month with third-party models billed at API list price.
 
 ![Cursor's pricing page, with Free at $0, Plus at $8, Premium at $30 and Super at $100 a month.](/guides/bolt-alternatives/cursor.jpg "Cursor's pricing page, 19 November 2026")
 
@@ -99,7 +99,7 @@ What it does not do: it does not host anything, and you need to know enough to r
 
 ### 5. Devin Desktop (Windsurf): best for frontier models in a $20 plan
 
-[Devin Desktop](https://devin.ai/pricing) is the new name for Windsurf, from Cognition. Free has a light quota. Pro is $20 a month with frontier models and cloud agents. Max is $200 a month. Teams is a flat $80 a month for up to 100 members, plus usage billed as shared on-demand credits.
+[Devin Desktop](https://devin.ai/pricing) is the new name for Windsurf, from Cognition. Free has a light quota. Pro is $20 a month with frontier models and cloud agents. Max is $200 a month. Teams is a flat $80 a month for up to 100 members, and the $80 is added to the team's shared on-demand credits each month; usage beyond it draws on credits that admins top up.
 
 ![Devin's pricing page for individuals, with Free at $0, Pro at $20 and Max at $200 a month.](/guides/bolt-alternatives/devin.jpg "Devin pricing for individuals, 19 November 2026")
 

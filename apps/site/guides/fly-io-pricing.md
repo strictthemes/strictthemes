@@ -1,17 +1,15 @@
 ---
 title: "Fly.io pricing in 2027: machines, volumes and the free plan"
-description: What Fly.io costs in 2027. Machine prices by size, volumes, bandwidth by region, IP addresses, the Free plan with $5 of monthly usage, support plans, and how to keep a bill low.
+description: What Fly.io costs in 2027. Its Free, Developer and Team plans, machine prices by size, volumes, bandwidth by region, IP addresses, support, and how to keep a bill low.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
-Fly.io has no plans to pick from. You pay for what you run: machines by the second, volumes by the GB you provision, and bandwidth by the GB that leaves Fly. The smallest machine, shared-cpu-1x with 256 MB of memory, is $2.19 a month if it runs all month. New accounts start on a Free plan: $1 of credit with no card, which expires after 7 days, and $5 of usage a month once you add a card.
+Fly.io has four plans: Free, Developer (no fee, usage only), Team at $250 a month with $150 of usage included, and Enterprise. On every plan you pay for what you run: machines by the second, volumes by the GB you provision, and bandwidth by the GB that leaves Fly. The smallest machine, shared-cpu-1x with 256 MB of memory, is $2.19 a month if it runs all month. New accounts start on a Free plan: $1 of credit with no card, which expires after 7 days, and $5 of usage a month once you add a card.
 
-This guide is for developers who deploy an app or an API to Fly, including apps built with a coding agent. We read every number below on Fly's pricing page and in its docs on 19 November 2026, and re-read them on 10 December 2026. What changed: the old "waived if under $5" rule is now a Free plan with $5 of usage a month, the free-trial limits are different, and reservation discounts are 10% to 30%. Machine, volume and bandwidth prices are the same. Prices are for Fly's default region, Ashburn in the United States. Other regions can cost a little more.
-
-![Fly.io's pricing page, headed Start for free, pay as you grow, with the line $1 free to start, no credit card needed.](/guides/fly-io-pricing/fly.jpg "Fly.io's pricing page, 19 November 2026")
+This guide is for developers who deploy an app or an API to Fly, including apps built with a coding agent. We read every number below on Fly's pricing page and in its docs on 19 November 2026, and re-read them on 10 December 2026 and 1 January 2027. What changed by 10 December: the old "waived if under $5" rule is now a Free plan with $5 of usage a month, the free-trial limits are different, and reservation discounts are 10% to 30%. By 1 January Fly also had named plans (Free, Developer, Team and Enterprise), and the Free plan's overflow now lands on Developer. Machine, volume and bandwidth prices are the same. Prices are for Fly's default region, Ashburn in the United States. Other regions can cost a little more.
 
 ## TL;DR
 
@@ -19,7 +17,8 @@ This guide is for developers who deploy an app or an API to Fly, including apps 
 - **Stopped machines cost almost nothing.** You pay $0.15 per GB a month for their root filesystem, not for CPU or memory. Fly's auto-stop feature uses this.
 - **Volumes are $0.15 per GB a month,** billed on the size you provision, even when no machine uses them.
 - **Bandwidth out is $0.02 per GB in North America and Europe,** and up to $0.12 in Africa and India. Inbound is free.
-- **The Free plan gives $5 of usage a month once you add a card.** A very small app can stay inside it. Past $5, the organization moves to Pay As You Go and the whole month is billed at standard rates.
+- **The Free plan gives $5 of usage a month once you add a card.** A very small app can stay inside it. Past $5, the organization moves to the Developer plan and the whole month is billed at standard rates.
+- **Team is $250 a month with $150 of usage included,** Standard support, up to 2,500 machines and unlimited users. Developer has no fee, no spending cap, up to 100 machines and 3 users.
 - **Without a card you get $1 of credit for 7 days,** and machines stop after 5 minutes of continuous running. When the credit runs out you cannot create new resources until you add a card.
 
 ## Fly.io machine prices
@@ -41,7 +40,7 @@ These are the monthly prices on Fly's pricing page for a machine that runs all m
 | performance-8x | 8 dedicated | 16 GB | $264.01 |
 | performance-16x | 16 dedicated | 32 GB | $528.02 |
 
-Fly also lists shared-cpu-6x and the even performance sizes in between. On 10 December 2026 Fly's page showed the rows for shared-cpu-1x, shared-cpu-2x 2 GB, performance-1x and performance-2x; the other rows are from our 19 November read. You can add memory to any machine at $6 per GB a month, up to 128 GB.
+Fly also lists shared-cpu-6x and the even performance sizes in between. On 1 January 2027 Fly's page showed every row at the prices above. You can add memory to any machine at $6 per GB a month, up to 128 GB.
 
 Shared CPUs are fine for most web apps and small APIs. Performance CPUs are dedicated cores, for work that keeps the CPU busy.
 
@@ -68,19 +67,19 @@ Fly's free plan docs set these terms:
 
 - **No card:** a one-time $1 credit that expires after 7 days. Machines stop after 5 minutes of continuous running. When the credit runs out, you cannot create new resources until you add a card.
 - **With a card:** $5 of usage each month, with a fresh $5 on the 1st. It covers machines, volumes, data transfer and the $4 Managed Postgres Developer plan.
-- **Limits:** 1 member, up to 3 machines with no performance machines, volumes up to 5 GB each, and community support only.
-- **When the $5 runs out,** the organization moves to Pay As You Go automatically, and the whole month is billed at standard rates from the first cent. The Free plan limits are lifted.
+- **Limits:** 1 member, a personal organization only, up to 3 machines and 3 Sprites with no performance machines, volumes up to 5 GB each, and community support only.
+- **When the $5 runs out,** the organization moves to the Developer plan automatically, and the whole month is billed at standard rates from the first cent. The Free plan limits are lifted.
 - **Some things are free on every plan:** the first 10 GB of volume snapshots, the first 10 single-hostname SSL certificates, inbound data, a shared IPv4 address and IPv6.
 
-The Free plan does not expire, but the $1 credit does. Fly's docs say accounts on its older plans, which it stopped offering in October 2024, keep the allowances those plans included; we did not find that line again on 10 December.
+The Free plan does not expire, but the $1 credit does. Fly's docs say accounts on its older plans, which it stopped offering in October 2024, keep the free allowances those plans included.
 
 ## Support, reservations and credits
 
-**Support** is a separate monthly plan: Standard at $29, Premium at $199, and Enterprise from $2,500. Community support is free.
+**Support** is a separate monthly plan: Standard at $29, Premium at $199, and Enterprise from $2,500. Community support is free. The Team plan includes Standard support.
 
 **Reservations** are a 12-month commitment. A regional reservation, paid 12 months upfront, is 30% off. A global reservation is 20% off if you pay upfront, or 10% off if you pay monthly. They make sense once you know what you run every month.
 
-**Startups** can apply for up to $15,000 in credits.
+**Startups** can apply for credits. Fly's pricing page does not give an amount.
 
 ## How to keep a Fly.io bill low
 
@@ -133,7 +132,7 @@ For other app hosts, see the [Heroku alternatives](https://bootstrap.build/artic
 - **A small API or a side project:** yes. One shared-cpu-1x machine with auto-stop can stay inside the Free plan's $5.
 - **An app with users in many regions:** yes, it is what Fly is built for. Budget for higher bandwidth outside North America and Europe.
 - **A database you run yourself:** possible on a volume. Remember volumes bill on provisioned size and you manage backups.
-- **A team that wants a support contract:** add Standard at $29 or Premium at $199.
+- **A team that wants a support contract:** add Standard at $29 or Premium at $199, or take the Team plan at $250 a month, which includes Standard support and $150 of usage.
 - **A site that is only static files:** a static host, such as Static.app or Cloudflare Pages, costs less and needs no machine.
 
 Wherever you deploy, check the live page, not only the build. [Put an agent-built page online, then check the live address](/guides/publish-and-check-live-page/) shows how.
@@ -142,7 +141,7 @@ Wherever you deploy, check the live page, not only the build. [Put an agent-buil
 
 ### Is Fly.io free?
 
-Partly. New accounts start on a Free plan: $1 of credit with no card, which expires after 7 days, then $5 of usage a month once you add a card. The Free plan allows up to 3 machines and volumes up to 5 GB each. If usage passes $5, the organization moves to Pay As You Go and the whole month is billed at standard rates.
+Partly. New accounts start on a Free plan: $1 of credit with no card, which expires after 7 days, then $5 of usage a month once you add a card. The Free plan allows up to 3 machines and volumes up to 5 GB each. If usage passes $5, the organization moves to the Developer plan and the whole month is billed at standard rates.
 
 ### How much does Fly.io cost per month?
 

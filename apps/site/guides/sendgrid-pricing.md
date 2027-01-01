@@ -3,13 +3,13 @@ title: "SendGrid pricing in 2027: trial, Essentials and Pro"
 description: What Twilio SendGrid costs in 2027. The free plan is now a 60-day trial that stops sending, Email API prices from 50,000 to 2.5 million emails, what Pro adds, overages.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 SendGrid has no permanent free plan for new accounts. Twilio SendGrid gives new accounts a 60-day trial with 100 emails a day, and when it ends, sending through the API or SMTP stops until you pay. Paid Email API plans start at $19.95 a month for 50,000 emails on Essentials, and $89.95 a month for 100,000 on Pro. Marketing email is a separate product, Marketing Campaigns, from $15 a month.
 
-This guide is for developers who send email from an app, including apps built with a coding agent. The screenshots below are dated 18 and 19 November 2026. We re-read SendGrid's Email API and Marketing Campaigns pricing pages on twilio.com, and its support articles and changelog, on 10 December 2026. The change in our text: we now say what happens after day 60, which we could not settle in November. Twilio's pages still do not show a price for each volume tier, so the volume prices in the table below are from our 19 November reading.
+This guide is for developers who send email from an app, including apps built with a coding agent. The screenshots below are dated 18 and 19 November 2026. We re-read SendGrid's Email API and Marketing Campaigns pricing pages on twilio.com, and its support articles and changelog, on 10 December 2026. The change in our text: we now say what happens after day 60, which we could not settle in November. On 1 January 2027 the prices and limits were the same. Twilio's pages still do not show a price for each volume tier, so the volume prices in the table below are from our 19 November reading.
 
 ![Twilio SendGrid's Email API pricing, with the Free Trial at $0 a month for 60 days and Essentials starting at $19.95 a month.](/guides/sendgrid-pricing/sendgrid.jpg "SendGrid Email API pricing, 19 November 2026")
 
@@ -93,7 +93,7 @@ At 50,000 emails a month, compared with the other developer email services we ha
 | --- | --- | --- |
 | SendGrid Essentials | $19.95 | 60-day trial, 100 a day |
 | Resend Pro | $20 | 3,000 a month, 100 a day |
-| Mailgun Foundation | $35 | 100 a day |
+| Mailgun Foundation | $35 | 100 a day, 3,000 a month |
 | Postmark Basic | $55 | 100 a month |
 | Amazon SES | $5 to $8 | Sandbox only, 200 a day to verified addresses |
 

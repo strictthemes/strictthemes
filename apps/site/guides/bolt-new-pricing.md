@@ -3,13 +3,13 @@ title: "Bolt.new pricing in 2027: Free, Pro, Teams and tokens"
 description: What Bolt.new costs in 2027. The free plan's daily and monthly token limits, Pro at $25 a month with 10 million tokens, Teams per member, token rollover, hosting limits and yearly prices.
 kind: Pricing
 date: 2026-11-19
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Bolt.new builds apps and websites from prompts, and it prices that work in tokens. The free plan gives 1 million tokens a month, at most 300,000 a day. Pro is $25 a month and starts at 10 million tokens, with no daily limit and a custom domain. Teams is $30 per member a month. Yearly billing brings Pro down to $18 a month.
 
-This guide is for anyone building with Bolt.new, from a first prototype to a site for a client. We read every number below on Bolt's pricing page and its pricing FAQ on 19 November 2026, and re-read the pricing page on 10 December 2026. Monthly prices, token allowances and hosting limits are unchanged. The page now shows only "up to 28%" for yearly billing and no yearly dollar amounts, so the yearly prices below are from 19 November.
+This guide is for anyone building with Bolt.new, from a first prototype to a site for a client. We read every number below on Bolt's pricing page and its pricing FAQ on 19 November 2026, and re-read the pricing page on 10 December 2026 and 1 January 2027. Monthly and yearly prices, token allowances and hosting limits are unchanged. The plan features listed on the page changed, as noted below.
 
 ![Bolt.new's pricing page, with Free at $0 and Pro at $25 a month billed monthly.](/guides/bolt-new-pricing/bolt.jpg "Bolt.new's pricing page, 19 November 2026")
 
@@ -35,7 +35,7 @@ This guide is for anyone building with Bolt.new, from a first prototype to a sit
 | Bolt branding | Yes | No | No | No |
 | File upload limit | 10 MB | 100 MB | As Pro | Custom |
 
-Every plan includes public and private projects and unlimited databases. Pro adds more database capacity, a choice of database provider, AI image editing and SEO features. Teams adds centralized billing, admin controls, user provisioning, private npm registries and design system knowledge. Enterprise adds SSO, audit logs, compliance support and 24/7 support.
+Every plan includes public and private projects and unlimited databases. Pro adds more database capacity, a choice of database provider, and connectors and MCPs. Teams adds centralized billing, admin controls, single sign-on (SSO), private npm registries and design system knowledge. Enterprise adds audit logs, compliance support and 24/7 support.
 
 Yearly billing saves 28% on Pro: $216 a year against $300 billed monthly.
 

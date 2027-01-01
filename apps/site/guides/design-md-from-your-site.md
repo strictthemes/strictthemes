@@ -3,7 +3,7 @@ title: Make a DESIGN.md from a site you already have
 description: Measure the colors, type, spacing and corners your site uses, write them into a DESIGN.md with rules, and give a coding agent a skill that holds it to them.
 kind: How to
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---
@@ -31,7 +31,7 @@ We ran it on this site's home page and its kit page. This is what it printed:
 ```
 Measuring https://strictthemes.com/, https://strictthemes.com/kit/
 Wrote DESIGN.md
-Wrote .claude/skills/strict-design/SKILL.md
+Wrote .claude/skills/strictthemes-com-design/SKILL.md
 
   colors      8
   typography  5 sizes

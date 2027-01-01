@@ -3,13 +3,13 @@ title: "Vercel pricing in 2027: Hobby, Pro and commercial use"
 description: What Vercel's Hobby and Pro plans cost in 2027, what Hobby's personal, non-commercial rule means for client sites, and how Pro's seats, credit and CDN tiers add up.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Vercel has three plans: Hobby is free but only for personal, non-commercial use, Pro is $20 a month for each seat that can deploy, and Enterprise is priced on request. The parts that catch people out are that line in the terms, and the way Pro adds seats, a $20 usage credit and CDN tiers on top of the $20. For what Vercel is and what changed in 2026, see [Vercel in 2027](/guides/vercel-overview/).
 
-This guide is for anyone who deploys to Vercel, including sites built with v0 or a coding agent and pushed from a repository. If you are weighing v0 itself, see [v0 alternatives in 2027](/guides/v0-alternatives/). The screenshots below are dated 18 November 2026. We re-read Vercel's pricing page, its Hobby and Flat Rate CDN docs and its changelog on 10 December 2026. Prices did not change. What changed is that Vercel's changelog now says Flat Rate CDN is on by default for new Pro teams, which settles a point we could not confirm in November.
+This guide is for anyone who deploys to Vercel, including sites built with v0 or a coding agent and pushed from a repository. If you are weighing v0 itself, see [v0 alternatives in 2027](/guides/v0-alternatives/). The screenshots below are dated 18 November 2026. We re-read Vercel's pricing page, its Hobby, Pro and Flat Rate CDN docs and its changelog on 10 December 2026 and again on 1 January 2027. Prices did not change. What changed: Vercel's changelog says Flat Rate CDN is on by default for new Pro teams, the pricing page now lists Pro's CDN requests and transfer as included in Flat Rate CDN, and downgrading no longer means moving stores and domains first.
 
 ![Vercel's pricing page, with Hobby at $0, Pro at $20 a month and Enterprise at a custom price.](/guides/vercel-pricing/vercel.jpg "Vercel's pricing page, 18 November 2026")
 
@@ -61,8 +61,8 @@ Pro is $20 a month. That buys one seat that can deploy, and $20 of usage credit 
 
 **CDN traffic.** Vercel's CDN docs describe two ways for a Pro team to pay for requests and data transfer.
 
-- **On demand.** You pay for what visitors use, per request and per GB, at rates that vary by region. The Markdown version of Vercel's pricing page lists 10 million CDN requests and 1 TB of data transfer a month as included with Pro, then from $2 per million requests and from $0.15 per GB.
-- **Flat Rate CDN.** You pay for a capacity tier instead of per unit, so a spike on one day does not change the bill. Vercel's changelog of 8 September 2026 says it is on by default for new Pro teams, and existing teams switch it on from the billing page. Vercel's Flat Rate CDN docs, last updated 14 September 2026, list these tiers:
+- **On demand.** You pay for what visitors use, per request and per GB, at rates that vary by region. Vercel's regional pricing docs list rates from $2 per million requests and from $0.15 per GB.
+- **Flat Rate CDN.** You pay for a capacity tier instead of per unit, so a spike on one day does not change the bill. Vercel's changelog of 8 September 2026 says it is on by default for new Pro teams, and existing teams switch it on from the billing page. Vercel's Flat Rate CDN docs, last updated 16 December 2026, list these tiers:
 
 | Tier | CDN requests a month | Data transfer a month |
 | --- | --- | --- |
@@ -73,11 +73,11 @@ Pro is $20 a month. That buys one seat that can deploy, and $20 of usage credit 
 
 On Flat Rate CDN, if a month's usage goes over your tier, Vercel moves you to a higher tier from the next billing cycle. The docs exclude some uses from the flat rate, such as bulk file downloads and using the CDN as file storage.
 
-The pricing page still lists 10 million CDN requests and 1 TB of transfer as included with Pro, while the docs and changelog say the included Flat Rate tier is 1 million requests and 1 TB. The 1 TB matches; the request count does not, and Vercel has not explained the difference. Check the CDN section of your billing page before you plan around either number. If a team's usage outgrows the top tier, Vercel moves it to on-demand pricing from the next cycle, and you cannot switch Flat Rate CDN on if your usage already exceeds the top tier.
+The pricing page lists Pro's CDN requests and data transfer as "Included in Flat Rate CDN", and the docs put that included tier at 1 million requests and 1 TB. Check the CDN section of your billing page to see which model your team is on. If a team's usage outgrows the top tier, Vercel moves it to on-demand pricing from the next cycle, and you cannot switch Flat Rate CDN on if your usage already exceeds the top tier.
 
 **Functions and other usage.** Compute is billed on demand once the credit is spent: active CPU from $0.128 an hour, function invocations at $0.60 per million, and image transformations at $0.05 per thousand.
 
-**Add-ons worth knowing.** Password protection for a deployment is $20 a month per protected project. Extra build speed is billed by the minute: the pricing page lists standard build machines at $0.014 a minute and Vercel CI at $0.0035 per CPU minute.
+**Add-ons worth knowing.** Password protection for a deployment is $20 a month per protected project. Extra build speed is billed by the minute: the pricing page lists standard build machines at $0.014 a minute and Vercel CI, in beta with 200 CPU minutes a month included, at $0.0035 per CPU minute.
 
 ## How to keep a Pro bill under control
 
@@ -131,7 +131,7 @@ For more hosts, see the Vercel alternatives compared on [bootstrap.build](https:
 | --- | --- | --- |
 | Price | $0 | $20 a month per deploying seat |
 | Commercial use | Not allowed | Allowed |
-| CDN requests | 1 million a month | 10 million listed on the pricing page |
+| CDN requests | 1 million a month | 1 million a month in the included Flat Rate CDN tier |
 | Fast data transfer | 100 GB | 1 TB |
 | Deployments a day | 100 | 6,000 |
 | Projects | 200 | Unlimited |
@@ -142,7 +142,7 @@ Hobby figures are from Vercel's Hobby plan docs, last updated 12 November 2026.
 
 ## How do I cancel or downgrade Vercel Pro?
 
-Open Settings, then Billing, then Downgrade Plan. Vercel's docs say it removes every member except the owner who downgrades, and you must first move connected stores and domains. An account can have only one Hobby team. The downgrade steps are also in [Vercel in 2027](/guides/vercel-overview/).
+Open Settings, then Billing, then Cancel Pro, then Cancel Pro Now. Vercel's docs say that if the account has no other Hobby team, the team is downgraded in place and keeps its projects, stores and domains, so nothing needs moving first. If a Hobby team already exists, it is merged into the team you downgrade and deleted. Every member except the owner who downgrades is removed. The downgrade steps are also in [Vercel in 2027](/guides/vercel-overview/).
 
 ## Vercel or Netlify: which costs less?
 

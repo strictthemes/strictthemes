@@ -3,19 +3,19 @@ title: "Hostinger renewal prices in 2027 vs flat static hosting"
 description: What Hostinger's web hosting costs after the first term, worked out over 1, 2 and 4 years, and when a flat-priced static host costs less for a simple site.
 kind: Pricing
 date: 2026-11-25
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
-Hostinger Premium renews at $10.99 a month, or $131.88 a year, while its advertised price is for the first term only, paid up front. On 10 December 2026 the page showed $1.99 a month for a 48-month Premium term ($95.52 up front), renewing at $10.99. Static.app Starter is $60 a year, so after the first term Hostinger costs more than twice as much for a plain static site. That is normal for shared hosting, but the first bill and the fifth-year bill are very different.
+Hostinger Premium renews at $10.99 a month, or $131.88 a year, while its advertised price is for the first term only, paid up front. On 1 January 2027 the page showed $1.99 a month for a 48-month Premium term ($95.52 up front), renewing at $10.99. Static.app Starter is $60 a year, so after the first term Hostinger costs more than twice as much for a plain static site. That is normal for shared hosting, but the first bill and the fifth-year bill are very different.
 
-This guide sets out what Hostinger's web hosting plans cost at sign-up and at renewal, then compares them with flat-priced static hosting for a simple site. We read every price on each vendor's own page on 25 November 2026, and read Hostinger's page again on 10 December 2026. The captions on the screenshots keep their 25 November date. Hostinger runs sales (a Cyber Week banner was on its page on 10 December), so first-term prices change with each promotion: treat the ones below as a snapshot. The renewal prices are the ones to plan around. What changed since 25 November: the third plan, Cloud Startup, is now called Pro, with 100 GB NVMe storage and the same $25.99 renewal price.
+This guide sets out what Hostinger's web hosting plans cost at sign-up and at renewal, then compares them with flat-priced static hosting for a simple site. We read every price on each vendor's own page on 25 November 2026, and read Hostinger's page again on 10 December 2026 and 1 January 2027. The captions on the screenshots keep their 25 November date. Hostinger runs sales (a Cyber Week banner was on its page on 10 December, and "The Hostinger sale is on" on 1 January), so first-term prices change with each promotion: treat the ones below as a snapshot. The renewal prices are the ones to plan around. What changed since 25 November: the third plan, Cloud Startup, is now called Pro, with 100 GB NVMe storage and the same $25.99 renewal price. On 1 January the renewal prices were unchanged, while the 48-month prices for Unlimited and Pro and the 1-month price for Unlimited had moved.
 
 ## TL;DR
 
-- **Hostinger Premium renews at $10.99 a month,** or $131.88 a year. On 25 November the page showed this for 12, 24 and 48-month terms, and the 1-month plan was $12.99 a month; on 10 December it showed the renewal line for the 48-month term only, "Renews at $10.99/mo for 12 months". The low advertised price covers the first term only, paid up front.
+- **Hostinger Premium renews at $10.99 a month,** or $131.88 a year. On 1 January 2027 the 12-month and 48-month terms both showed "Renews at $10.99/mo for 12 months", and the 1-month plan was $12.99 a month. The low advertised price covers the first term only, paid up front.
 - **Static.app Starter is $60 a year, every year,** for 2 sites with unlimited traffic. That is less than half of Hostinger Premium's renewal price.
-- **A long first term can still win early on.** On 10 December, Premium's 48-month price was $95.52 up front, under the $240 that Static.app Starter costs over four years. From the first renewal, Static.app costs less every year. Check the price on the day you buy.
+- **A long first term can still win early on.** On 1 January 2027, Premium's 48-month price was $95.52 up front, under the $240 that Static.app Starter costs over four years. From the first renewal, Static.app costs less every year. Check the price on the day you buy.
 - **Cloudflare Pages and GitHub Pages are free** for static sites, with limits. GitHub Pages is not allowed for business or ecommerce sites.
 - **Choose Hostinger** if you need WordPress, PHP, a database or email at the host. **Choose a static host** if your site is plain HTML, CSS and JavaScript and you want the same bill every year.
 
@@ -23,17 +23,15 @@ This guide sets out what Hostinger's web hosting plans cost at sign-up and at re
 
 Hostinger shows three web hosting plans. The price per month is the plan price divided by the months in the term, and you pay for the whole term at sign-up.
 
-![Hostinger's web hosting page, showing the Premium, Unlimited and Cloud Startup plans, with a sale price on top and the renewal price under each plan.](/guides/hostinger-renewal-prices/hostinger.jpg "Hostinger's web hosting page during its November sale. The renewal line under each plan is the price to plan around. 25 November 2026")
-
-| Plan | Renews at | Per year at renewal | 1-month plan (25 November) | 48-month term, 10 December |
+| Plan | Renews at | Per year at renewal | 1-month plan | 12-month term | 48-month term |
 | --- | --- | --- | --- | --- |
-| Premium | $10.99 a month | $131.88 | $12.99 a month | $1.99 a month, $95.52 up front |
-| Unlimited | $16.99 a month | $203.88 | $18.99 a month | $2.79 a month, $133.92 up front |
-| Pro (was Cloud Startup) | $25.99 a month | $311.88 | $27.99 a month | $7.99 a month, $383.52 up front |
+| Premium | $10.99 a month | $131.88 | $12.99 a month | $23.88 up front | $1.99 a month, $95.52 up front |
+| Unlimited | $16.99 a month | $203.88 | $19.49 a month | $35.88 up front | $2.99 a month, $143.52 up front |
+| Pro (was Cloud Startup) | $25.99 a month | $311.88 | $27.99 a month | $83.88 up front | $6.99 a month, $335.52 up front |
 
-The 1-month prices could not be confirmed on 10 December, because the page did not show them labelled; they are from 25 November. The renewal prices were the same on both dates.
+All prices in the table are from Hostinger's page on 1 January 2027. The renewal prices were the same on 25 November, 10 December and 1 January. Of the first-term prices, Premium's 48-month price is under the $240 that Static.app Starter costs over four years; Unlimited's and Pro's are not.
 
-On 25 November the renewal line under every term said "Renews at $10.99/mo for the same term" for Premium; on 10 December it said "for 12 months". The first-term price is lower and is paid up front for the whole term. It changes with Hostinger's promotions, so check it on the day you buy.
+On 25 November the renewal line under every term said "Renews at $10.99/mo for the same term" for Premium; on 10 December and 1 January it said "for 12 months". The first-term price is lower and is paid up front for the whole term. It changes with Hostinger's promotions, so check it on the day you buy.
 
 **What the plans include:** Premium covers 3 websites and 20 GB of SSD storage, with weekly backups and a CDN. Unlimited covers unlimited websites and 50 GB of NVMe storage, with daily backups. Pro has 100 GB of NVMe storage and on-demand backups. Mailboxes and a domain are free for the first year on 12-month and longer terms. Hostinger's FAQ says the free domain comes with eligible plans of 12 months or longer. Its renewal price is not on the hosting page, so check it before the first year ends.
 
@@ -74,7 +72,7 @@ A static host serves files: HTML, CSS, JavaScript and images. There is no PHP, n
 
 ### 2. Cloudflare Pages
 
-[Cloudflare Pages](https://pages.cloudflare.com/) hosts static sites on Cloudflare's network. The free plan allows 500 builds a month, one build at a time, according to Cloudflare's limits page.
+[Cloudflare Pages](https://www.cloudflare.com/products/pages/) hosts static sites on Cloudflare's network. The free plan allows 500 builds a month, one build at a time, according to Cloudflare's limits page.
 
 **Pricing:** free for most small sites. Paid Cloudflare plans raise the build and file limits. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) has the details.
 
@@ -110,11 +108,11 @@ A static host serves files: HTML, CSS, JavaScript and images. There is no PHP, n
 
 ### How much does Hostinger cost after the first term?
 
-Premium renews at $10.99 a month, Unlimited at $16.99 and Pro (formerly Cloud Startup) at $25.99, on Hostinger's page on 25 November and 10 December 2026. On 25 November the 1-month plans were $12.99, $18.99 and $27.99 a month.
+Premium renews at $10.99 a month, Unlimited at $16.99 and Pro (formerly Cloud Startup) at $25.99, on Hostinger's page on 25 November 2026, 10 December 2026 and 1 January 2027. On 1 January the 1-month plans were $12.99, $19.49 and $27.99 a month.
 
 ### Is Hostinger's advertised monthly price real?
 
-Yes, for the first term, paid up front for the whole term: on 10 December 2026 that was $1.99 a month for Premium on 48 months, or $95.52 in all. After that term, Premium renews at $10.99 a month.
+Yes, for the first term, paid up front for the whole term: on 1 January 2027 that was $1.99 a month for Premium on 48 months, or $95.52 in all. After that term, Premium renews at $10.99 a month.
 
 ### Why do hosting renewal prices go up?
 

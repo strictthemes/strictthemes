@@ -3,21 +3,21 @@ title: "AWS Amplify pricing in 2027: Basic, Pro and Pro Plus plans"
 description: What AWS Amplify costs in 2027. The new Basic ($0), Pro ($20) and Pro Plus ($45) plans, allowances, overage rates, what happens at the limits, and cheaper ways to host a static site.
 kind: Pricing
 date: 2026-11-18
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 AWS Amplify now costs $0 on the Basic plan, $20 a month on Pro and $45 a month on Pro Plus. Each plan is a flat price with no per-seat charge and includes allowances for hosting, server compute and a Postgres backend. Pro and Pro Plus can bill usage above the allowances, but only if you turn overage on.
 
-This guide is for developers who deploy a front end to Amplify, from a Git repository or a coding agent. It changed a lot in December 2026. We first read the AWS Amplify pricing page on 18 November 2026, when it listed pay-as-you-go rates ($0.01 per build minute, $0.15 per GB served). On 10 December 2026 we re-read it and the Amplify user guide, and they list plans instead. The screenshot below is the older page, as of its caption date.
+This guide is for developers who deploy a front end to Amplify, from a Git repository or a coding agent. It changed a lot in December 2026. We first read the AWS Amplify pricing page on 18 November 2026, when it listed pay-as-you-go rates ($0.01 per build minute, $0.15 per GB served). On 10 December 2026 we re-read it and the Amplify user guide, and they list plans instead. We re-read both, and AWS's separate Amplify Hosting pricing page, on 1 January 2027. The two main pages now disagree on a few points, which we flag below. The screenshot below is the older page, as of its caption date.
 
 ![The AWS Amplify pricing page as it was on 18 November 2026, before the plans, with a news note about AWS Free Tier credits for new customers.](/guides/aws-amplify-pricing/amplify.jpg "The AWS Amplify pricing page, 18 November 2026")
 
 ## TL;DR
 
 - **Basic is $0, Pro is $20 a month and Pro Plus is $45 a month.** No seat fees: AWS says you can share one plan with your team.
-- **Overage is off by default.** On Pro and Pro Plus you can turn it on and set a cap, at $0.0159 per GB-hour of memory and $0.12 per vCPU-hour of compute.
-- **Data transfer has no overage.** Basic includes 100 GB, Pro 1 TB and Pro Plus 50 TB. Past the limits, Amplify stops serving the site.
+- **Overage is off by default.** On Pro and Pro Plus you can turn it on and set a cap, at $0.0159 per GB-hour of memory (the pricing page rounds it to $0.016) and $0.12 per vCPU-hour of compute.
+- **Data transfer has no overage.** Basic includes 100 GB, Pro 1 TB and Pro Plus 50 TB. Past the limits, Basic pauses delivery until the next billing cycle. For Pro and Pro Plus, AWS's pages disagree: the pricing page says delivery may be slowed, the user guide says Amplify stops serving the site.
 - **Builds share the compute allowance** with server rendering, so they are no longer billed per minute.
 - **Other AWS services are billed separately,** including S3, Bedrock, Route 53 and CloudWatch Logs.
 
@@ -31,12 +31,13 @@ This guide is for developers who deploy a front end to Amplify, from a Git repos
 | CDN requests | 1 million | 1 million | 10 million |
 | Data transfer | 100 GB | 1 TB | 50 TB |
 | Backend compute | 100 BCU-hours per backend | 300 BCU-hours | 600 BCU-hours |
-| Database storage | 2 GB-months for the account | 10 GB-months | 20 GB-months |
+| Database storage | 2 GB-months for the account (the user guide; the pricing page says 1 GB-month per backend) | 10 GB-months | 20 GB-months |
 | Apps | Up to 25 | Up to 50 | Up to 100 |
 | Backends | Up to 2 | Up to 10 | Up to 20 |
 | Concurrent backend branches | Up to 10 | Up to 40 | Up to 60 |
 | Point-in-time recovery | None | 7 days | 14 days |
 | Custom firewall rules | None | Up to 5 web ACLs | Up to 10 web ACLs |
+| Environments per app | Up to 2 | Up to 5 | Up to 10 |
 
 Pro adds gradual deployment, VPC connectivity and OIDC access control. Pro Plus adds advanced layer 7 DDoS protection and bot and AI-scraper control. An Enterprise plan is listed as coming soon, with no fixed allowances.
 
@@ -48,7 +49,7 @@ AWS's docs say each allowance is tracked separately, and they behave differently
 
 - **Server compute and builds:** server-side compute pauses, new builds are blocked and you cannot create apps until the allowance resets, unless overage is on.
 - **Backend compute:** Amplify pauses the backend and its API stops serving. It stays paused until you run a resume command, after the allowance resets, you upgrade or you turn on overage.
-- **Data transfer and CDN requests:** no overage rate. On Basic, the site stops serving when usage passes 1 million requests or 100 GB. On Pro it stops past 3 million requests or 3 TB, or after 3 billing cycles in a row above the allowance. On Pro Plus the figures are 30 million requests or 150 TB.
+- **Data transfer and CDN requests:** no overage rate, and the bill does not change. On Basic, delivery pauses until the next billing cycle when usage passes 1 million requests or 100 GB. For Pro and Pro Plus the two AWS pages disagree. The pricing page, read on 1 January 2027, says spikes up to 3 times the allowance are covered for up to three billing cycles, and that after that delivery above the allowance may be slowed. The user guide still says Amplify "doesn't slow your website down" and instead stops serving it past 3 million requests or 3 TB on Pro, or 30 million requests or 150 TB on Pro Plus, or after 3 billing cycles in a row above the allowance.
 
 So a flat plan trades a surprise bill for a possible outage. Watch the usage page in the Amplify console.
 
@@ -58,7 +59,7 @@ Overage is available only on Pro and Pro Plus, at the same rates:
 
 | Dimension | Rate |
 | --- | --- |
-| Compute memory | $0.0159 per GB-hour |
+| Compute memory | $0.0159 per GB-hour in the user guide, $0.016 on the pricing page |
 | Active CPU | $0.12 per vCPU-hour |
 | Backend capacity | $0.10 per BCU-hour |
 | Backend database storage | $0.125 per GB-month |
@@ -78,11 +79,11 @@ You change plans only in the Amplify console. The billing cycle is the calendar 
 
 AWS's docs list what is billed on top: AWS resources you connect, such as an S3 bucket or a Bedrock model, Amazon Route 53 if you use it for your domain, and CloudWatch Logs for runtime and access logs (the free tier is 5 GB a month). Premium firewall rule groups on Pro Plus are billed at AWS WAF rates.
 
-You can pay for a plan with AWS credits. New AWS customers get up to $200 in Free Tier credits, on a free account plan that lasts 6 months, and credits must be used within 12 months of creating the account.
+You can pay for a plan with AWS credits. New AWS customers get up to $200 in Free Tier credits over 6 months. AWS's Free Tier page says the free account plan closes on its own 6 months after you open it, or when your credits run out.
 
 ## What about the old pay-per-use rates?
 
-On 18 November 2026 AWS listed $0.01 a build minute, $0.023 per GB a month of storage, $0.15 per GB served, $0.30 per million server-rendering requests and $0.20 per GB-hour. On 10 December none of these appear on the pricing page. InfoQ reported on 7 December 2026 that AWS relaunched Amplify with Postgres and that existing apps "keep running without code changes", and that an AWS commenter said there is no deprecation timeline for Amplify Hosting and Gen 2 apps. The Amplify Hosting user guide still says AWS charges only for what you use and points to the same pricing page. We could not confirm which rates apply to apps created before the relaunch. If you run an older app, check its bill and AWS's notices.
+On 18 November 2026 AWS listed $0.01 a build minute, $0.023 per GB a month of storage, $0.15 per GB served, $0.30 per million server-rendering requests and $0.20 per GB-hour. They no longer appear on the main pricing page. On 1 January 2027 AWS's separate [Amplify Hosting pricing page](https://aws.amazon.com/amplify/amplifyhosting/) still listed the old rates, under a header saying there is a new AWS Amplify with plans from $0 a month: $0.01 per build minute with 1,000 free (Large $0.025, XLarge $0.10), $0.023 per GB a month of storage with 5 GB free, $0.15 per GB served with 15 GB free, $0.30 per million server-rendering requests with 500,000 free, $0.20 per GB-hour with 100 free, and $15 a month for a firewall. InfoQ reported on 7 December 2026 that AWS relaunched Amplify with Postgres and that existing apps "keep running without code changes", and that an AWS commenter said there is no deprecation timeline for Amplify Hosting and Gen 2 apps. The Amplify Hosting user guide still says AWS charges only for what you use and points to the same pricing page. Neither page says which apps those old rates apply to. If you run an older app, check its bill and AWS's notices.
 
 ## If your site is only static files
 
@@ -94,11 +95,11 @@ Amplify makes sense when you use the rest of AWS, or render pages on the server.
 | Static.app | From $6 a month, or $60 a year | Yes, from the first paid plan | No, unlimited traffic | No |
 | GitHub Pages | Free with public repositories | Yes | Soft limit of 100 GB a month | Yes |
 
-At 439 GB a month of static files, the example AWS used on its old pricing page, the new Amplify Pro plan at $20 covers the traffic (it includes 1 TB). Cloudflare charges nothing for those requests, and Static.app lists unlimited traffic on its $6 plan. The difference is that Amplify now stops serving a site that passes its limits instead of billing for the extra.
+At 439 GB a month of static files, the example AWS used on its old pricing page, the new Amplify Pro plan at $20 covers the traffic (it includes 1 TB). Cloudflare charges nothing for those requests, and Static.app lists unlimited traffic on its $6 plan. The difference is that Amplify now pauses or slows a site that passes its limits instead of billing for the extra.
 
 ### Cloudflare Pages and Workers
 
-[Cloudflare](https://pages.cloudflare.com/) serves static files free and without a bandwidth limit, on Pages or on Workers, which Cloudflare now recommends for new projects. The free plan allows 20,000 files per site and 25 MiB per file. Server code is billed separately, from a $5 monthly minimum. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) has the details.
+[Cloudflare](https://www.cloudflare.com/products/pages/) serves static files free and without a bandwidth limit, on Pages or on Workers, which Cloudflare now recommends for new projects. The free plan allows 20,000 files per site and 25 MiB per file. Server code is billed separately, from a $5 monthly minimum. [Cloudflare Pages pricing in 2027](/guides/cloudflare-pages-pricing/) has the details.
 
 ![The Cloudflare Pages home page, headed Build and deploy full-stack applications instantly.](/guides/aws-amplify-pricing/cloudflare-pages.jpg "Cloudflare Pages, 18 November 2026")
 
@@ -129,7 +130,7 @@ For more hosts, see the AWS Amplify alternatives on [bootstrap.build](https://bo
 - **A prototype or a first app:** Basic, at $0. It pauses at its allowances instead of billing you.
 - **A production app with a database, sign-in or server rendering:** Pro at $20 a month. Leave overage off to cap the bill at the plan price, or turn it on with a cap.
 - **A revenue-generating app with heavy traffic:** Pro Plus at $45 a month, with 50 TB of transfer and 10 million CDN requests.
-- **A static site you do not want to be switched off at a traffic limit:** a host without a traffic limit, such as Cloudflare or Static.app.
+- **A static site you do not want paused or slowed at a traffic limit:** a host without a traffic limit, such as Cloudflare or Static.app.
 - **A new AWS account:** AWS Free Tier credits can pay for an Amplify plan, so check your credit balance before upgrading.
 
 ## FAQ
@@ -148,11 +149,11 @@ No. AWS's docs say you can share a single plan with your team and the price does
 
 ### What happens if I go over my Amplify allowance?
 
-It depends on the allowance. Compute and backend usage is billed at overage rates if you turned overage on, and otherwise server compute pauses, new builds are blocked or the backend stops until you resume it. Data transfer and CDN requests have no overage rate: Amplify stops serving your site when usage passes the limits in AWS's table.
+It depends on the allowance. Compute and backend usage is billed at overage rates if you turned overage on, and otherwise server compute pauses, new builds are blocked or the backend stops until you resume it. Data transfer and CDN requests have no overage rate. On Basic, delivery pauses until the next billing cycle. On Pro and Pro Plus the pricing page says delivery may be slowed, while the user guide says Amplify stops serving the site.
 
 ### What are the Amplify overage rates?
 
-On Pro and Pro Plus: $0.0159 per GB-hour of compute memory, $0.12 per vCPU-hour of active CPU, $0.10 per BCU-hour of backend capacity and $0.125 per GB-month of database storage. Overage is off by default and you set a cap.
+On Pro and Pro Plus: $0.0159 per GB-hour of compute memory ($0.016 on the pricing page), $0.12 per vCPU-hour of active CPU, $0.10 per BCU-hour of backend capacity and $0.125 per GB-month of database storage. Overage is off by default and you set a cap.
 
 ### Can I cancel an Amplify plan?
 
@@ -160,7 +161,7 @@ Plans have no cancel button. To stop paying, downgrade to Basic, which is free. 
 
 ### What happened to the old pay-per-use Amplify pricing?
 
-AWS's pricing page on 10 December 2026 lists only the plans, not the earlier $0.01 per build minute and $0.15 per GB rates. InfoQ reported on 7 December 2026 that existing apps keep running without code changes. We could not confirm from AWS's pages whether existing apps stay on the old rates.
+AWS's main pricing page lists only the plans. Its separate Amplify Hosting pricing page, on 1 January 2027, still listed the earlier $0.01 per build minute and $0.15 per GB rates, but neither page says which apps they apply to. InfoQ reported on 7 December 2026 that existing apps keep running without code changes. Check your bill and AWS's notices if you run an older app.
 
 ### What is cheaper than AWS Amplify for a static site?
 

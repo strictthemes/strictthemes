@@ -3,19 +3,19 @@ title: "Web design trends for 2027: what browsers actually support"
 description: Ten web design trends for 2027, each checked against MDN's browser data on 26 November 2026. What works in every browser, what is still Chrome only, and what to skip.
 kind: Explained
 date: 2026-11-26
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 The web design trends you can use in every major browser in 2027 are container queries, `:has()`, modern colour functions, entry animations, popovers, scroll-driven animations, anchor positioning, balanced headings and, since Firefox 162 on 8 December 2026, view transitions between pages. A styled `<select>`, `text-wrap: pretty` in Firefox, `interpolate-size`, `if()` and `@function` are not ready. Each has a support status you can look up.
 
-We read every MDN page, its browser compatibility data, web.dev's Baseline page and the European Accessibility Act on EUR-Lex on 26 November 2026. We read the support data again on 10 December 2026, using MDN's browser-compat-data release 8.1.12 of 3 December 2026, the web-features Baseline data and the MDN notes for Firefox 162. What changed: Firefox 162 shipped cross-document view transitions on 8 December 2026, so that feature now works in Chrome, Edge, Safari and Firefox. `light-dark()` and `text-wrap: balance` became widely available on 13 November 2026, and `:has()` on 19 June 2026. The EUR-Lex pages did not load on 10 December, so the accessibility section is as of 26 November. Image captions keep their 26 November date, because a caption is true as of its date. Browser support moves every month, so check the linked page before you rely on a feature.
+We read every MDN page, its browser compatibility data, web.dev's Baseline page and the European Accessibility Act on EUR-Lex on 26 November 2026. We read the support data again on 10 December 2026 and on 1 January 2027, the second time using MDN's browser-compat-data release 8.1.14 and web-features 3.51.0, both of 17 December 2026. What changed: Firefox 162 shipped cross-document view transitions on 8 December 2026, so that feature now works in Chrome, Edge, Safari and Firefox. `light-dark()` and `text-wrap: balance` became widely available on 13 November 2026, and `:has()` on 19 June 2026. The EUR-Lex pages did not load on 10 December, so the accessibility section is as of 26 November. Image captions keep their 26 November date, because a caption is true as of its date. Browser support moves every month, so check the linked page before you rely on a feature.
 
 ## TL;DR
 
 - **Ready in every major browser:** container queries, `:has()`, modern colour (`light-dark()`, `oklch()`, `color-mix()`), entry animations with `@starting-style`, popovers and button commands, and balanced headings.
 - **New in every major browser in 2026:** anchor positioning (13 January 2026) and scroll-driven animations (27 October 2026). Use them with a fallback for older browsers.
-- **New this month:** view transitions between pages. Chrome, Edge and Safari have had them for a while, and Firefox 162 added them on 8 December 2026. The Baseline label had not updated in the data we read.
+- **New in December 2026:** view transitions between pages. Chrome, Edge and Safari have had them for a while, and Firefox 162 added them on 8 December 2026. They are now Baseline 2026, newly available.
 - **Not ready:** a fully styled `<select>`, `text-wrap: pretty` in Firefox, `interpolate-size`, `if()` and `@function`. Use them only as an extra that can fail quietly.
 - **Not a browser feature, but real:** the European Accessibility Act has applied to many consumer services since 28 June 2025. Accessibility is a requirement now, not a trend.
 - **For teams that build with a coding agent:** write your design down as tokens in a `DESIGN.md` file, so every page uses the same values.
@@ -48,14 +48,14 @@ The dates below come from the web-features data that feeds the labels, as read o
 | Style queries for custom properties | 19 May 2026 | November 2028 (30 months) |
 | Scroll-driven animations | 27 October 2026 | April 2029 (30 months) |
 
-The "widely available" dates in months are our arithmetic from the 30-month rule, not dates in the data. The web-features data lists the whole anchor positioning feature set as not yet Baseline, because a few of its newer parts are not in every browser. The core properties, such as `anchor-name`, reached Baseline on the date above.
+The "widely available" dates in months are our arithmetic from the 30-month rule, not dates in the data. The core properties, such as `anchor-name`, reached Baseline on the date above. The web-features data lists the whole anchor positioning feature set, newer parts included, as Baseline newly available from 8 December 2026.
 
 ## The trends at a glance
 
 | Trend | Support today | Effort | Adopt in 2027? |
 | --- | --- | --- | --- |
 | View transitions in one page | Baseline 2025, newly available | Low | Yes |
-| View transitions between pages | Chrome, Edge 126, Safari 18.2, Firefox 162 (8 December 2026). Baseline label not yet updated | Low | Yes, as an extra |
+| View transitions between pages | Chrome, Edge 126, Safari 18.2, Firefox 162 (8 December 2026). Baseline 2026, newly available | Low | Yes, as an extra |
 | Scroll-driven animations | Baseline 2026, newly available | Medium | Yes, with a fallback |
 | Anchor positioning | Baseline 2026, newly available | Medium | Yes, with a fallback |
 | Entry animations with `@starting-style` | Baseline 2024, newly available | Low | Yes |
@@ -81,7 +81,7 @@ A view transition animates the change from one state of a page to the next. The 
 document.startViewTransition(() => showNextSlide());
 ```
 
-**Between pages:** a normal link from one page to another can animate too, with one rule in the CSS of both pages. MDN's data shows Chrome and Edge 126 and Safari 18.2. Firefox 162, released on 8 December 2026, added it too: MDN's Firefox 162 notes say cross-document view transitions are now supported using the `@view-transition` at-rule. When we read MDN's page on 26 November it was marked limited availability, and the web-features data we read on 10 December had not yet changed that label.
+**Between pages:** a normal link from one page to another can animate too, with one rule in the CSS of both pages. MDN's data shows Chrome and Edge 126 and Safari 18.2. Firefox 162, released on 8 December 2026, added it too: MDN's Firefox 162 notes say cross-document view transitions are now supported using the `@view-transition` at-rule. When we read MDN's page on 26 November it was marked limited availability. On 1 January 2027 MDN showed it as Baseline 2026, newly available.
 
 ```css
 @view-transition {
@@ -122,7 +122,7 @@ MDN marks `animation-timeline` as Baseline 2026, newly available. Firefox was th
 
 **Example:** Stripe's stylesheets use `animation-timeline: scroll(inline self)` with an animation named `detect-scroll`, which ties a style to a row's sideways scroll. Its dialog overlay uses a named scroll timeline inside `@supports (animation-timeline: scroll())`, the same safe pattern as above.
 
-**Worth it?** Yes, for small touches. It replaces scroll listeners in JavaScript. Firefox support is only a month old, so wrap it in `@supports (animation-timeline: scroll())` and make sure the page reads fine without the animation.
+**Worth it?** Yes, for small touches. It replaces scroll listeners in JavaScript. Firefox support only arrived in October 2026, so wrap it in `@supports (animation-timeline: scroll())` and make sure the page reads fine without the animation.
 
 ## 3. Anchor positioning
 
@@ -347,7 +347,7 @@ These appeared in 2025 and 2026 but are not ready for most sites. MDN's data on 
 
 - **`interpolate-size`** (animating to `height: auto`): marked experimental. Chrome and Edge only. Safari has it only in a preview build.
 - **`interestfor`** (open a popover on hover or focus): marked experimental. Chrome and Edge only.
-- **`if()` and `@function` in CSS:** Chrome and Edge only among released browsers. MDN's data lists them for Safari 27.3, which was in beta on 10 December 2026. Firefox has neither.
+- **`if()` and `@function` in CSS:** Chrome, Edge and Safari 27.3, released on 14 December 2026. Firefox has neither.
 - **`reading-flow`** (keyboard order that follows a grid layout): marked experimental. Chrome and Edge only.
 - **A fully styled `<select>`** as a core part of a design. Chrome and Edge 135 and Safari 27 have it, and Firefox 149 has it behind a flag. Use it only as an extra until Firefox ships it.
 
@@ -363,7 +363,7 @@ Yes, in all four core browsers. Chrome and Edge have supported it since version 
 
 ### What does "Baseline" mean?
 
-It is a label defined by the WebDX Community Group and shown on MDN and web.dev. "Newly available" means the feature works in Chrome, Edge, Firefox and Safari. "Widely available" means 30 months have passed since then. The data behind the label can lag a release by days, as with view transitions between pages and Firefox 162.
+It is a label defined by the WebDX Community Group and shown on MDN and web.dev. "Newly available" means the feature works in Chrome, Edge, Firefox and Safari. "Widely available" means 30 months have passed since then. The data behind the label can lag a release by days: view transitions between pages shipped in Firefox 162 before the label caught up.
 
 ### Do I need JavaScript for tooltips and menus in 2027?
 
