@@ -3,7 +3,7 @@ title: Put an agent-built page online, then check the live address
 description: Take a page from a dist folder to a public address, then measure the live page against its DESIGN.md, because what a host serves is not always what you built.
 kind: How to
 date: 2026-11-13
-checked: 2026-12-10
+checked: 2027-01-01
 tool: "@strictthemes/check 0.7.1"
 author: andrian
 ---

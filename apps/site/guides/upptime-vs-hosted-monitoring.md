@@ -9,7 +9,7 @@ author: andrian
 
 [Upptime](https://upptime.js.org/) is an open-source uptime monitor with no server to run. GitHub Actions checks your sites on a schedule, GitHub Issues records each outage, and GitHub Pages hosts the status page. In a public repository it costs nothing.
 
-That design is also where its limits come from. Checks run when GitHub's scheduler runs them, and GitHub's own docs say scheduled runs can be late or dropped. This guide covers what those limits mean in practice, and compares Upptime with three hosted monitors. We read every fact on the project's and vendors' own pages on 25 November 2026, and re-read the GitHub docs, Upptime docs and prices on 10 December 2026. None of the figures in this guide changed.
+That design is also where its limits come from. Checks run when GitHub's scheduler runs them, and GitHub's own docs say scheduled runs can be late or dropped. This guide covers what those limits mean in practice, and compares Upptime with three hosted monitors. We read every fact on the project's and vendors' own pages on 25 November 2026, and re-read the GitHub docs, Upptime docs and prices on 10 December 2026 and 1 January 2027. None of the figures in this guide changed.
 
 If you'd rather run a monitor on your own server, see [Gatus vs Uptime Kuma vs hosted monitoring](/guides/gatus-vs-uptime-kuma/).
 

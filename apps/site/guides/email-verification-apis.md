@@ -3,13 +3,13 @@ title: "Best email verification APIs in 2027: price per 1,000"
 description: Eight email verification APIs compared on what 1,000 and 10,000 checks cost, free checks, real-time and bulk endpoints, what unknown and catch-all results cost, and SDKs.
 kind: Roundup
 date: 2026-12-18
-checked: 2026-12-18
+checked: 2027-01-01
 author: andrian
 ---
 
 The cheapest email verification API at volume is MillionVerifier: $39 for 10,000 checks and $449 for 1 million, with unknown results free. For 1,000 checks, Bouncer and NeverBounce both sell a $8 pack. For a check inside a signup form, pick an API with a real-time (synchronous) endpoint, such as Bouncer, Kickbox, ZeroBounce or Emailable. For cleaning lists and checking signups after the fact, Unspam's [email verifier](https://unspam.email/email-verifier) API costs $6.40 for 1,000 checks a month and $42.40 for 10,000 a month on its Custom plan, but it is asynchronous: you start a check and collect the result.
 
-We read every price, free allowance and API detail below on each vendor's own pricing pages and API docs on 18 December 2026. Prices are in US dollars unless we say otherwise.
+We read every price, free allowance and API detail below on each vendor's own pricing pages and API docs on 18 December 2026, and re-read them on 1 January 2027. No price changed. MillionVerifier's developer docs did not load on 1 January 2027, so its timeout and code samples are as of 18 December. Prices are in US dollars unless we say otherwise.
 
 ## TL;DR
 
@@ -30,7 +30,7 @@ We read every price, free allowance and API detail below on each vendor's own pr
 | Kickbox | $10 pack | $70 pack | 100 | Yes, timeout 6 s default | Yes, up to 1 million per batch | Refunded | Node.js, PHP, Python, Ruby |
 | Emailable | $38 or €38 (smallest pack is 5,000) | €60 pack (shown to us in euros) | 250 credits | Yes, timeout 5 s default | Yes, up to 50,000 per batch | Refunded | Ruby, Node.js, Python, CLI |
 | NeverBounce | $8 pack | $50 pack, or $49 a month on Growth | Free test credits, amount not stated | Yes, timeout you set | Yes, async jobs | Not stated | PHP, Ruby, Node.js, Python, Go, .NET, Java |
-| Abstract API | $19 a month (5,000 a month) | $39 a month (15,000 a month) | 100 requests | Yes, 3 requests a second | Bulk CSV upload on paid plans | Not stated | None listed |
+| Abstract API | $19 a month (5,000 a month) | $39 a month (15,000 a month) | 100 requests | Yes, 3 to 5 requests a second on Starter | Bulk CSV upload on paid plans | Not stated | None listed |
 | Unspam | $6.40 a month on the Custom plan | $42.40 a month on the Custom plan | 10 a day, no sign-up | No, async only | Yes, up to 100,000 per list | Free | None listed, OpenAPI document |
 
 A "pack" is a one-time purchase of credits. "A month" is a subscription allowance. The timeouts are how long the API will wait for a mail server before it answers, not how fast it usually is.
@@ -114,11 +114,11 @@ We looked at what a developer adding verification to an app needs to know:
 
 ## 7. Abstract API: monthly plans with a speed claim
 
-[Abstract API](https://www.abstractapi.com/api/email-verification-validation-api) is a subscription. The free plan has 100 requests. Starter costs $19 a month for 5,000 requests, or $39 a month for 15,000. Billed annually, Starter is $17 a month for 60,000 requests a year. Plans allow 3 requests a second.
+[Abstract API](https://www.abstractapi.com/api/email-verification-validation-api) is a subscription. The free plan has 100 requests. Starter costs $19 a month for 5,000 requests, or $39 a month for 15,000. Billed annually, Starter is $17 a month for 60,000 requests a year. Starter allows 3 requests a second at 5,000 a month and 5 at 15,000.
 
 **API:** Abstract says a full validation returns "in under 300ms", which is its own figure. Catch-all domains are flagged with an `is_catchall` field rather than guessed. Paid plans add bulk CSV upload.
 
-**What it doesn't do:** the page doesn't say whether unknown results use a request, and we found no SDKs or EU hosting statement. The 3 requests a second limit is low for bulk work through the API.
+**What it doesn't do:** the page doesn't say whether unknown results use a request, and we found no SDKs or EU hosting statement. A limit of 3 to 5 requests a second is low for bulk work through the API.
 
 ## 8. Unspam: list cleaning and checks after signup
 

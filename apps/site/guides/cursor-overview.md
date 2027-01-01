@@ -30,7 +30,7 @@ Third-party models, from Anthropic, OpenAI, Google and others, are never in the 
 
 ## How much does Cursor cost?
 
-Cursor costs $0 on the free plan, then $8 a month for Plus, $30 for Premium, $100 for Super and $200 for Ultra, or $80, $300, $1,000 and $2,000 billed yearly. The monthly prices were re-read on Grok's pricing page on 10 December 2026; that page does not show yearly prices, so treat the yearly figures as from Cursor's earlier pages. Teams seats are $30, $100 or $200 a month per person (Plus is not available for teams), and eligible third-party models on teams and Enterprise carry an extra Grok Build Token Rate of $0.25 per million tokens on top of API pricing. Each plan also includes Grok and X features, and existing Cursor plans, such as Pro and Pro+, continue unless you change them.
+Cursor costs $0 on the free plan, then $8 a month for Plus, $30 for Premium, $100 for Super and $200 for Ultra, or $80, $300, $1,000 and $2,000 billed yearly. The monthly prices were re-read on Grok's pricing page on 1 January 2027; that page does not show yearly prices, so treat the yearly figures as from Cursor's earlier pages. Teams seats are $30, $100 or $200 a month per person (Plus is not available for teams), and eligible third-party models on teams and Enterprise carry an extra Grok Build Token Rate of $0.25 per million tokens on top of API pricing. Each plan also includes Grok and X features, and existing Cursor plans, such as Pro and Pro+, continue unless you change them.
 
 The free plan has limited Agent and Chat usage and no third-party models. Plus adds Grok Chat and the Grok Build agent with its own models; Premium adds cloud agents, automations and code hosting, with 4 times Plus's usage.
 

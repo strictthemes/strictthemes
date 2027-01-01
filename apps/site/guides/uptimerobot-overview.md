@@ -9,7 +9,7 @@ author: andrian
 
 UptimeRobot is a hosted uptime monitor for websites, servers and cron jobs, for anyone who wants many sites checked cheaply. The free plan covers 50 monitors at 5-minute checks and allows commercial use. Paid plans start at €9 a month billed yearly and add faster checks, more monitor types, status pages on your own domain and more alert integrations.
 
-This guide covers its monitor types, what changed in 2026, the free plan, the paid plans and their prices, and how it compares with a few alternatives. Every fact about UptimeRobot comes from its own pages (pricing, terms, fair use policy, MCP page and announcements blog), checked on 10 December 2026. Prices for the alternatives come from their own pricing pages.
+This guide covers its monitor types, what changed in 2026, the free plan, the paid plans and their prices, and how it compares with a few alternatives. Every fact about UptimeRobot comes from its own pages (pricing, terms, fair use policy, MCP page and announcements blog), checked on 1 January 2027. Prices for the alternatives come from their own pricing pages.
 
 ## What UptimeRobot does, and what changed in 2026
 
@@ -29,7 +29,7 @@ Yes, the free plan costs €0 and covers 50 monitors with no time limit. It has 
 
 ## How much does UptimeRobot cost?
 
-Paid plans start at €9 a month billed yearly (Solo, 10 monitors) and reach €65 a month for Scale, as shown in euros on 10 December 2026.
+Paid plans start at €9 a month billed yearly (Solo, 10 monitors) and reach €65 a month for Scale, as shown in euros on 1 January 2027.
 
 | | Free | Solo | Team | Scale |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Yes. Its terms say it is available for any use, including commercial and busines
 
 ### How much does UptimeRobot cost?
 
-The free plan is €0 for 50 monitors. Solo starts at €9 a month billed yearly, Team is €35 and Scale €65, as shown in euros on 10 December 2026.
+The free plan is €0 for 50 monitors. Solo starts at €9 a month billed yearly, Team is €35 and Scale €65, as shown in euros on 1 January 2027.
 
 ### How often does UptimeRobot check on the free plan?
 

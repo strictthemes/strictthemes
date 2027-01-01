@@ -9,7 +9,7 @@ author: andrian
 
 Uptime Kuma is a free, open-source monitoring tool you host yourself, usually in Docker, for people who already run a server and want unlimited monitors without a subscription. It costs nothing beyond that server. It has a dashboard, a long list of monitor types, more than 90 notification services and status pages, with no limit on monitors other than your server. It is MIT licensed and has about 96,000 stars on GitHub.
 
-This guide covers what Uptime Kuma monitors, how it is installed, the security advisories published in 2026, the 3.0 beta and how it compares with a few hosted monitors. Every fact about Uptime Kuma comes from its own pages (the GitHub repository, README, wiki, releases and security advisories), checked on 10 December 2026. Prices for the alternatives come from their own pricing pages.
+This guide covers what Uptime Kuma monitors, how it is installed, the security advisories published in 2026, the 3.0 beta and how it compares with a few hosted monitors. Every fact about Uptime Kuma comes from its own pages (the GitHub repository, README, wiki, releases and security advisories), checked on 1 January 2027. Prices for the alternatives come from their own pricing pages.
 
 ## What Uptime Kuma does
 

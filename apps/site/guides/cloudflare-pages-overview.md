@@ -3,13 +3,13 @@ title: "Cloudflare Pages in 2027: features, limits and Workers"
 description: What Cloudflare Pages is in 2027, what changed in 2026, why Cloudflare now points new projects to Workers, what stays free, the limits, reliability and security.
 kind: Explained
 date: 2026-12-09
-checked: 2026-12-10
+checked: 2027-01-01
 author: andrian
 ---
 
 Cloudflare Pages hosts static sites and full-stack apps on Cloudflare's network, from Git, from a direct upload or from the command line. It is free for static files: requests are free and unlimited on every plan, with 500 builds a month on the free plan. Server code is billed as Cloudflare Workers, free up to 100,000 requests a day and from $5 a month beyond that. The change that matters most for 2027 is not a price. Cloudflare's Pages docs now say: "For new static sites and full-stack applications, start with Cloudflare Workers."
 
-This guide covers what Pages is, what changed in 2026, how Pages and Workers compare, what stays free, the limits, reliability, security and the main alternatives. Every fact below comes from Cloudflare's own pages: its docs, changelog, blog and status page, which we read on 10 December 2026.
+This guide covers what Pages is, what changed in 2026, how Pages and Workers compare, what stays free, the limits, reliability, security and the main alternatives. Every fact below comes from Cloudflare's own pages: its docs, changelog, blog and status page, which we read on 1 January 2027.
 
 ## What Cloudflare Pages is, and what changed in 2026
 
@@ -42,7 +42,7 @@ For the full list of limits and the Workers, KV and D1 rates, see [Cloudflare Pa
 
 ## Reliability and security
 
-Cloudflare publishes detailed post-mortems. In 2026 it wrote them for a DNS resolver change in January, a route leak in January, and an outage on 20 February, when a cleanup task withdrew about 1,100 customer IP prefixes for around five hours. That post lists the CDN and other network products, not Pages or Workers. Its status page also shows smaller regional incidents, such as errors for Durable Objects and Workers Assets in Paris on 9 December, resolved in about 20 minutes.
+Cloudflare publishes detailed post-mortems. In 2026 it wrote them for a DNS resolver change in January, a route leak in January, and an outage on 20 February, when a cleanup task withdrew about 1,100 customer IP prefixes. Cloudflare puts the whole incident at 6 hours and 7 minutes. That post lists the CDN and other network products, not Pages or Workers. Its status page also shows smaller regional incidents, such as errors for Durable Objects and the services that depend on them in Paris on 9 December, resolved in about 20 minutes.
 
 Cloudflare's Trust Hub names ISO 27001, ISO 27701, PCI DSS and SOC 2 Type II among its compliance programmes. Reports are available from the dashboard.
 

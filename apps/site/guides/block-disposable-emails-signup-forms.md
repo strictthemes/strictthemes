@@ -9,7 +9,7 @@ author: andrian
 
 To block disposable emails on a signup form, check the part of the address after the @ against a list of disposable email domains on your server, before you create the account. Load the list once a day, keep it in memory, and check each parent domain too, because many throwaway services hand out subdomains. Refuse domains confirmed as disposable with a short message asking for a permanent address. Then verify the mailbox itself before your first campaign, which catches the invalid addresses a domain list can't.
 
-The simplest free source for that list is Unspam's [disposable email domains list](https://unspam.email/disposable-email-domains), rebuilt every night and free to download as TXT, CSV or JSON. For the mailbox check, Unspam's [email verifier](https://unspam.email/email-verifier) checks syntax, MX records, the mailbox, disposable providers, role addresses and catch-all domains. We read both pages on 18 December 2026.
+The simplest free source for that list is Unspam's [disposable email domains list](https://unspam.email/disposable-email-domains), rebuilt every night and free to download as TXT, CSV or JSON. For the mailbox check, Unspam's [email verifier](https://unspam.email/email-verifier) checks syntax, MX records, the mailbox, disposable providers, role addresses and catch-all domains. We read both pages on 18 December 2026 and again on 1 January 2027.
 
 ## TL;DR
 
